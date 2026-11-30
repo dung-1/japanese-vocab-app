@@ -1,0 +1,133 @@
+[
+  {
+    "word": "ぐらぐら",
+    "hiragana": "ぐらぐら",
+    "meaning": "lung lay, lắc lư",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "地震で棚がぐらぐら揺れた。",
+        "reading": "",
+        "meaning": "Cái kệ rung lắc dữ dội vì động đất."
+      }
+    ]
+  },
+  {
+    "word": "ざあざあ",
+    "hiragana": "ざあざあ",
+    "meaning": "ào ào (tiếng mưa lớn hoặc nước chảy mạnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "外では雨がざあざあ降っている。",
+        "reading": "",
+        "meaning": "Ngoài trời mưa ào ào."
+      }
+    ]
+  },
+  {
+    "word": "ずきずき",
+    "hiragana": "ずきずき",
+    "meaning": "đau nhức nhối, đau giật từng cơn",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "頭がずきずき痛む。",
+        "reading": "",
+        "meaning": "Đầu tôi đau nhức nhối."
+      }
+    ]
+  },
+  {
+    "word": "だぶだぶ",
+    "hiragana": "だぶだぶ",
+    "meaning": "rộng thùng thình",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "このズボンは大きすぎてだぶだぶだ。",
+        "reading": "",
+        "meaning": "Chiếc quần này quá rộng, mặc thùng thình."
+      }
+    ]
+  },
+  {
+    "word": "ちかちか",
+    "hiragana": "ちかちか",
+    "meaning": "nhấp nháy; chói mắt (tùy ngữ cảnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "明かりがちかちかしている。",
+        "reading": "",
+        "meaning": "Ánh đèn đang nhấp nháy."
+      }
+    ]
+  },
+  {
+    "word": "べこべこ",
+    "hiragana": "べこべこ",
+    "meaning": "móp méo, lõm bẹp",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "空き缶がべこべこになった。",
+        "reading": "",
+        "meaning": "Cái lon rỗng đã bị móp méo."
+      }
+    ],
+    "note": "「べこべこ」は「móp méo, lõm bẹp」の意味です。「đói meo」は「ぺこぺこ」と言います。"
+  },
+  {
+    "word": "ぐうぐう",
+    "hiragana": "ぐうぐう",
+    "meaning": "ngủ khò khò; bụng réo ùng ục (tùy ngữ cảnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "子どもはぐうぐう眠っている。",
+        "reading": "",
+        "meaning": "Đứa trẻ đang ngủ khò khò."
+      }
+    ]
+  },
+  {
+    "word": "こんこん",
+    "hiragana": "こんこん",
+    "meaning": "tiếng gõ cốc cốc; ho liên tục (tùy ngữ cảnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "誰かがドアをこんこんとたたいた。",
+        "reading": "",
+        "meaning": "Có ai đó gõ cốc cốc vào cửa."
+      }
+    ]
+  },
+  {
+    "word": "さらさら",
+    "hiragana": "さらさら",
+    "meaning": "suôn mượt; chảy róc rách (tùy ngữ cảnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "彼女の髪はさらさらしている。",
+        "reading": "",
+        "meaning": "Tóc cô ấy suôn mượt."
+      }
+    ]
+  },
+  {
+    "word": "どっと",
+    "hiragana": "どっと",
+    "meaning": "ồ ạt, đột ngột dồn đến",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "観客がどっと笑った。",
+        "reading": "",
+        "meaning": "Khán giả đồng loạt bật cười."
+      }
+    ]
+  }
+]

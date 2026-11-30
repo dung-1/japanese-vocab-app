@@ -1,1 +1,132 @@
-[]
+[
+  {
+    "word": "ふらふら",
+    "hiragana": "ふらふら",
+    "meaning": "lảo đảo, loạng choạng",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "疲れていて、駅までふらふら歩いた。",
+        "reading": "",
+        "meaning": "Vì mệt nên tôi đi loạng choạng đến nhà ga."
+      }
+    ]
+  },
+  {
+    "word": "がっかり",
+    "hiragana": "がっかり",
+    "meaning": "thất vọng, chán nản",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "試験に落ちてがっかりした。",
+        "reading": "",
+        "meaning": "Tôi thất vọng vì trượt kỳ thi."
+      }
+    ]
+  },
+  {
+    "word": "がらがら",
+    "hiragana": "がらがら",
+    "meaning": "vắng tanh, trống không",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "朝の電車はがらがらだった。",
+        "reading": "",
+        "meaning": "Chuyến tàu buổi sáng vắng tanh."
+      }
+    ]
+  },
+  {
+    "word": "そっくり",
+    "hiragana": "そっくり",
+    "meaning": "giống hệt, giống như đúc",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "この子はお父さんにそっくりだ。",
+        "reading": "",
+        "meaning": "Đứa bé này giống hệt bố."
+      }
+    ]
+  },
+  {
+    "word": "どきどき",
+    "hiragana": "どきどき",
+    "meaning": "hồi hộp, tim đập thình thịch",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "発表の前はどきどきした。",
+        "reading": "",
+        "meaning": "Trước buổi thuyết trình tôi đã rất hồi hộp."
+      }
+    ]
+  },
+  {
+    "word": "べらべら",
+    "hiragana": "べらべら",
+    "meaning": "nói lưu loát; nói huyên thuyên (tùy ngữ cảnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "彼女は英語をべらべら話す。",
+        "reading": "",
+        "meaning": "Cô ấy nói tiếng Anh rất lưu loát."
+      }
+    ]
+  },
+  {
+    "word": "とんとん",
+    "hiragana": "とんとん",
+    "meaning": "tiếng gõ cốc cốc; đều đặn",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "ドアをとんとんとたたいた。",
+        "reading": "",
+        "meaning": "Tôi gõ cốc cốc vào cửa."
+      }
+    ]
+  },
+  {
+    "word": "ばらばら",
+    "hiragana": "ばらばら",
+    "meaning": "rời rạc, tản mát; không đồng đều",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "みんなの意見はばらばらだった。",
+        "reading": "",
+        "meaning": "Ý kiến của mọi người không thống nhất."
+      }
+    ]
+  },
+  {
+    "word": "うろうろ",
+    "hiragana": "うろうろ",
+    "meaning": "đi đi lại lại, đi loanh quanh (thường vì bối rối)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "道が分からず、駅の周りをうろうろした。",
+        "reading": "",
+        "meaning": "Không biết đường nên tôi đi loanh quanh gần nhà ga."
+      }
+    ]
+  },
+  {
+    "word": "からから",
+    "hiragana": "からから",
+    "meaning": "khô khốc; khát khô cổ",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "のどがからからで、水を飲んだ。",
+        "reading": "",
+        "meaning": "Tôi khát khô cổ nên đã uống nước."
+      }
+    ]
+  }
+]
