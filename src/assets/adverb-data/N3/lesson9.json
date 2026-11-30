@@ -1,0 +1,41 @@
+[
+  {
+    "word": "はらはら",
+    "hiragana": "はらはら",
+    "meaning": "hồi hộp, lo lắng theo dõi",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "試合の最後ははらはらした。",
+        "reading": "",
+        "meaning": "Đoạn cuối trận đấu khiến tôi hồi hộp lo lắng."
+      }
+    ]
+  },
+  {
+    "word": "びっくり",
+    "hiragana": "びっくり",
+    "meaning": "ngạc nhiên, giật mình",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "突然の知らせにびっくりした。",
+        "reading": "",
+        "meaning": "Tôi giật mình trước tin tức bất ngờ."
+      }
+    ]
+  },
+  {
+    "word": "ぶらぶら",
+    "hiragana": "ぶらぶら",
+    "meaning": "đi dạo thong thả; đung đưa (tùy ngữ cảnh)",
+    "level": "N3",
+    "examples": [
+      {
+        "sentence": "午後、町をぶらぶら歩いた。",
+        "reading": "",
+        "meaning": "Buổi chiều tôi đi dạo thong thả trong phố."
+      }
+    ]
+  }
+]
