@@ -10,8 +10,12 @@
       <option value="20">20 câu</option>
     </select>
   </div>
-  <button class="btn-primary" (click)="start()" [disabled]="items.length === 0">
-    {{ items.length === 0 ? 'Chọn bài học trước' : 'Bắt đầu kiểm tra' }}
+  <p class="quiz-unavailable" *ngIf="items.length === 1">
+    Bài học này chỉ có một nội dung, chưa đủ để tạo câu hỏi trắc nghiệm có đáp án phân biệt.
+    Hãy ôn bằng Flashcard nhé.
+  </p>
+  <button class="btn-primary" (click)="start()" [disabled]="!canStart">
+    {{ items.length === 0 ? 'Chọn bài học trước' : items.length === 1 ? 'Chưa đủ nội dung để kiểm tra' : 'Bắt đầu kiểm tra' }}
   </button>
 </div>
 

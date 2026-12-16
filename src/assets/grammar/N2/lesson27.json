@@ -1,0 +1,101 @@
+[
+  {
+    "id": "N2-L27-G01",
+    "domain": "grammar",
+    "pattern": "決まった接続の形",
+    "meaning": "Nhận diện các cụm từ có cách kết hợp cố định",
+    "connection": {
+      "formula": "名詞・動詞・形容詞 + 決まった助詞/形式名詞",
+      "note": "Một số biểu thức chỉ tự nhiên khi kết hợp với đúng dạng từ và trợ từ đi kèm."
+    },
+    "core_nuance": "Khi làm bài sắp xếp câu, cần nhận diện cụm cố định trước rồi mới sắp vị trí các thành phần.",
+    "mnemonic": {
+      "concept": "Trọng tâm 決まった接続の形",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Anh ấy đến Nhật để học tiếng Nhật."
+    },
+    "examples": [
+      {
+        "japanese": "彼は日本語を勉強するために、日本へ来た。",
+        "reading": "かれはにほんごをべんきょうするために、にほんへきた。",
+        "romaji": "Kare wa Nihongo o benkyō suru tame ni, Nihon e kita.",
+        "vietnamese": "Anh ấy đến Nhật để học tiếng Nhật.",
+        "highlight_keyword": "勉強するために"
+      },
+      {
+        "japanese": "健康のために、毎朝歩いている。",
+        "reading": "けんこうのために、まいあさあるいている。",
+        "romaji": "Kenkō no tame ni, maiasa aruite iru.",
+        "vietnamese": "Vì sức khỏe, tôi đi bộ mỗi sáng.",
+        "highlight_keyword": "健康のために"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 決まった接続の形, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L27-G02",
+    "domain": "grammar",
+    "pattern": "助詞と述語の対応",
+    "meaning": "Ghép đúng trợ từ với vị ngữ",
+    "connection": {
+      "formula": "N + が/を/に/で + 述語",
+      "note": "Xác định vị ngữ cần thành phần nào: đối tượng, nơi chốn, đích đến, chủ thể."
+    },
+    "core_nuance": "Không chọn trợ từ chỉ dựa vào danh từ đứng trước; phải xét động từ/tính từ cuối câu.",
+    "mnemonic": {
+      "concept": "Trọng tâm 助詞と述語の対応",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Tôi đã tặng quà cho bạn."
+    },
+    "examples": [
+      {
+        "japanese": "私は友達にプレゼントを渡した。",
+        "reading": "わたしはともだちにプレゼントをわたした。",
+        "romaji": "Watashi wa tomodachi ni purezento o watashita.",
+        "vietnamese": "Tôi đã tặng quà cho bạn.",
+        "highlight_keyword": "友達に"
+      },
+      {
+        "japanese": "彼は日本語が上手だ。",
+        "reading": "かれはにほんごがじょうずだ。",
+        "romaji": "Kare wa Nihongo ga jōzu da.",
+        "vietnamese": "Anh ấy giỏi tiếng Nhật.",
+        "highlight_keyword": "日本語が"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 助詞と述語の対応, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L27-G03",
+    "domain": "grammar",
+    "pattern": "文末表現から逆算する",
+    "meaning": "Sắp xếp câu bằng cách xác định phần cuối trước",
+    "connection": {
+      "formula": "述語・文末表現 → 必要な補語 → 修飾語",
+      "note": "Bắt đầu từ vị ngữ cuối câu để xác định những thành phần bắt buộc cần đứng trước."
+    },
+    "core_nuance": "Đây là chiến lược giải câu sắp xếp: xác định kết thúc, ghép cụm, rồi mới đặt trạng ngữ.",
+    "mnemonic": {
+      "concept": "Trọng tâm 文末表現から逆算する",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Bài này khó hơn tôi nghĩ."
+    },
+    "examples": [
+      {
+        "japanese": "この問題は思ったより難しかった。",
+        "reading": "このもんだいはおもったよりむずかしかった。",
+        "romaji": "Kono mondai wa omotta yori muzukashikatta.",
+        "vietnamese": "Bài này khó hơn tôi nghĩ.",
+        "highlight_keyword": "難しかった"
+      },
+      {
+        "japanese": "駅の近くに新しい店ができた。",
+        "reading": "えきのちかくにあたらしいみせができた。",
+        "romaji": "Eki no chikaku ni atarashii mise ga dekita.",
+        "vietnamese": "Một cửa hàng mới đã mở gần nhà ga.",
+        "highlight_keyword": "店ができた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 文末表現から逆算する, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

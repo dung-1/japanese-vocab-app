@@ -1,0 +1,68 @@
+[
+  {
+    "id": "N2-L28-G01",
+    "domain": "grammar",
+    "pattern": "連体修飾節",
+    "meaning": "Mệnh đề bổ nghĩa cho danh từ",
+    "connection": {
+      "formula": "普通形 + N",
+      "note": "Mệnh đề đứng trước danh từ để bổ nghĩa, không dùng の giữa mệnh đề và danh từ."
+    },
+    "core_nuance": "Cần xác định danh từ trung tâm trước, sau đó tìm mệnh đề giải thích danh từ đó.",
+    "mnemonic": {
+      "concept": "Trọng tâm 連体修飾節",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Cuốn sách tôi mua hôm qua rất thú vị."
+    },
+    "examples": [
+      {
+        "japanese": "昨日買った本はとても面白い。",
+        "reading": "きのうかったほんはとてもおもしろい。",
+        "romaji": "Kinō katta hon wa totemo omoshiroi.",
+        "vietnamese": "Cuốn sách tôi mua hôm qua rất thú vị.",
+        "highlight_keyword": "買った本"
+      },
+      {
+        "japanese": "日本で働いている友人が遊びに来た。",
+        "reading": "にほんではたらいているゆうじんがあそびにきた。",
+        "romaji": "Nihon de hataraite iru yūjin ga asobi ni kita.",
+        "vietnamese": "Người bạn đang làm việc ở Nhật đã đến chơi.",
+        "highlight_keyword": "働いている友人"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 連体修飾節, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L28-G02",
+    "domain": "grammar",
+    "pattern": "名詞を説明する「の」",
+    "meaning": "Dùng の để nối/bổ nghĩa danh từ",
+    "connection": {
+      "formula": "N + の + N",
+      "note": "Dùng の để biểu thị sở hữu, loại, nội dung hoặc quan hệ giữa hai danh từ."
+    },
+    "core_nuance": "Phân biệt の nối hai danh từ với mệnh đề bổ nghĩa trực tiếp bằng thể thông thường.",
+    "mnemonic": {
+      "concept": "Trọng tâm 名詞を説明する「の」",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Đây là máy tính bố tôi đang dùng."
+    },
+    "examples": [
+      {
+        "japanese": "これは父のパソコンです。",
+        "reading": "これはちちのパソコンです。",
+        "romaji": "Kore wa chichi no pasokon desu.",
+        "vietnamese": "Đây là máy tính của bố tôi.",
+        "highlight_keyword": "父のパソコン"
+      },
+      {
+        "japanese": "日本語の勉強に役立つ本を探している。",
+        "reading": "にほんごのべんきょうにやくだつほんをさがしている。",
+        "romaji": "Nihongo no benkyō ni yakudatsu hon o sagashite iru.",
+        "vietnamese": "Tôi đang tìm sách hữu ích cho việc học tiếng Nhật.",
+        "highlight_keyword": "日本語の勉強"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 名詞を説明する「の」, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

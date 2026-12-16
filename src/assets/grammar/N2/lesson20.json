@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L20-G01",
+    "domain": "grammar",
+    "pattern": "～たところ",
+    "meaning": "Sau khi thử/làm… thì phát hiện…",
+    "connection": {
+      "formula": "Vた + ところ",
+      "note": "Sau khi thực hiện hành động, kết quả thực tế được phát hiện."
+    },
+    "core_nuance": "Thường dẫn đến kết quả mới biết, đôi khi bất ngờ.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～たところ",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～たところ.",
+      "story": "Tình huống ghi nhớ: Sau khi đi khám bác sĩ thì hóa ra chỉ là cảm lạnh."
+    },
+    "examples": [
+      {
+        "japanese": "医者に診てもらったところ、ただの風邪だった。",
+        "reading": "いしゃにみてもらったところ、ただのかぜだった。",
+        "romaji": "Isha ni mite moratta tokoro, tada no kaze datta.",
+        "vietnamese": "Sau khi đi khám bác sĩ thì hóa ra chỉ là cảm lạnh.",
+        "highlight_keyword": "たところ"
+      },
+      {
+        "japanese": "店に電話したところ、今日は休みだと分かった。",
+        "reading": "みせにでんわしたところ、きょうはやすみだとわかった。",
+        "romaji": "Mise ni denwa shita tokoro, kyō wa yasumi da to wakatta.",
+        "vietnamese": "Sau khi gọi cho cửa hàng thì tôi biết hôm nay họ nghỉ.",
+        "highlight_keyword": "たところ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～たところ; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L20-G02",
+    "domain": "grammar",
+    "pattern": "～きり",
+    "meaning": "Từ khi… rồi không… nữa; chỉ…",
+    "connection": {
+      "formula": "Vた + きり\nN + きり",
+      "note": "Một sự việc xảy ra lần cuối và trạng thái không thay đổi từ đó; hoặc chỉ có số lượng đó."
+    },
+    "core_nuance": "Thường có っきり trong hội thoại; chú ý nghĩa phụ thuộc ngữ cảnh.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～きり",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～きり.",
+      "story": "Tình huống ghi nhớ: Tôi chỉ gặp anh ấy một lần rồi từ đó không liên lạc nữa."
+    },
+    "examples": [
+      {
+        "japanese": "彼とは一度会ったきり、連絡していない。",
+        "reading": "かれとはいちどあったきり、れんらくしていない。",
+        "romaji": "Kare to wa ichido atta kiri, renraku shite inai.",
+        "vietnamese": "Tôi chỉ gặp anh ấy một lần rồi từ đó không liên lạc nữa.",
+        "highlight_keyword": "たきり"
+      },
+      {
+        "japanese": "息子は部屋に入ったきり、出てこない。",
+        "reading": "むすこはへやにはいったきり、でてこない。",
+        "romaji": "Musuko wa heya ni haitta kiri, dete konai.",
+        "vietnamese": "Con trai tôi vào phòng rồi không ra nữa.",
+        "highlight_keyword": "たきり"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～きり; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L20-G03",
+    "domain": "grammar",
+    "pattern": "～あげく",
+    "meaning": "Cuối cùng sau khi… (kết quả thường xấu)",
+    "connection": {
+      "formula": "Vた / Nの + あげく",
+      "note": "Sau một quá trình dài/phiền phức, cuối cùng dẫn đến kết quả."
+    },
+    "core_nuance": "Thường mang sắc thái tiêu cực hoặc đáng tiếc.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～あげく",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～あげく.",
+      "story": "Tình huống ghi nhớ: Sau thời gian dài trăn trở, cuối cùng tôi quyết định nghỉ việc."
+    },
+    "examples": [
+      {
+        "japanese": "長い間悩んだあげく、会社を辞めることにした。",
+        "reading": "ながいあいだなやんだあげく、かいしゃをやめることにした。",
+        "romaji": "Nagai aida nayanda ageku, kaisha o yameru koto ni shita.",
+        "vietnamese": "Sau thời gian dài trăn trở, cuối cùng tôi quyết định nghỉ việc.",
+        "highlight_keyword": "あげく"
+      },
+      {
+        "japanese": "何時間も話し合ったあげく、結論は出なかった。",
+        "reading": "なんじかんもはなしあったあげく、けつろんはでなかった。",
+        "romaji": "Nan-jikan mo hanashiatta ageku, ketsuron wa denakatta.",
+        "vietnamese": "Sau nhiều giờ thảo luận, cuối cùng vẫn không có kết luận.",
+        "highlight_keyword": "あげく"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～あげく; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L20-G04",
+    "domain": "grammar",
+    "pattern": "～末（に）",
+    "meaning": "Sau cùng…; sau một quá trình…",
+    "connection": {
+      "formula": "Vた / Nの + 末（に）",
+      "note": "Sau quá trình cân nhắc/nỗ lực/thảo luận, cuối cùng đạt kết quả."
+    },
+    "core_nuance": "Kết quả có thể tốt hoặc xấu; nhấn mạnh quá trình kéo dài.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～末（に）",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～末（に）.",
+      "story": "Tình huống ghi nhớ: Sau nhiều lần bàn bạc, cuối cùng tôi quyết định du học."
+    },
+    "examples": [
+      {
+        "japanese": "何度も相談した末に、留学を決めた。",
+        "reading": "なんどもそうだんしたすえに、りゅうがくをきめた。",
+        "romaji": "Nando mo sōdan shita sue ni, ryūgaku o kimeta.",
+        "vietnamese": "Sau nhiều lần bàn bạc, cuối cùng tôi quyết định du học.",
+        "highlight_keyword": "末に"
+      },
+      {
+        "japanese": "長い研究の末、新しい薬が開発された。",
+        "reading": "ながいけんきゅうのすえ、あたらしいくすりがかいはつされた。",
+        "romaji": "Nagai kenkyū no sue, atarashii kusuri ga kaihatsu sareta.",
+        "vietnamese": "Sau quá trình nghiên cứu dài, một loại thuốc mới đã được phát triển.",
+        "highlight_keyword": "末"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～末（に）; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L20-G05",
+    "domain": "grammar",
+    "pattern": "～ところだった",
+    "meaning": "Suýt nữa thì…",
+    "connection": {
+      "formula": "Vる + ところだった",
+      "note": "Diễn tả việc gần xảy ra nhưng cuối cùng không xảy ra."
+    },
+    "core_nuance": "Thường dùng với 危うく・もう少しで để nhấn mạnh suýt gặp việc xấu.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ところだった",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ところだった.",
+      "story": "Tình huống ghi nhớ: Tôi suýt nữa thì lỡ chuyến tàu."
+    },
+    "examples": [
+      {
+        "japanese": "もう少しで電車に乗り遅れるところだった。",
+        "reading": "もうすこしででんしゃにのりおくれるところだった。",
+        "romaji": "Mō sukoshi de densha ni noriokureru tokoro datta.",
+        "vietnamese": "Tôi suýt nữa thì lỡ chuyến tàu.",
+        "highlight_keyword": "ところだった"
+      },
+      {
+        "japanese": "危うく大切な書類を捨てるところだった。",
+        "reading": "あやうくたいせつなしょるいをすてるところだった。",
+        "romaji": "Ayauku taisetsu na shorui o suteru tokoro datta.",
+        "vietnamese": "Tôi suýt nữa đã vứt mất tài liệu quan trọng.",
+        "highlight_keyword": "ところだった"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ところだった; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L20-G06",
+    "domain": "grammar",
+    "pattern": "～ずじまいだ",
+    "meaning": "Cuối cùng đã không…; rốt cuộc không làm được…",
+    "connection": {
+      "formula": "Vない bỏ ない + ずじまいだ（する→せず）",
+      "note": "Kết thúc một khoảng thời gian mà việc định làm vẫn không được thực hiện."
+    },
+    "core_nuance": "Thường có tiếc nuối hoặc hoàn cảnh cản trở.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ずじまいだ",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ずじまいだ.",
+      "story": "Tình huống ghi nhớ: Vì bận nên cuối cùng tôi đã không đi du lịch được."
+    },
+    "examples": [
+      {
+        "japanese": "忙しくて、旅行に行かずじまいだった。",
+        "reading": "いそがしくて、りょこうにいかずじまいだった。",
+        "romaji": "Isogashikute, ryokō ni ikazu jimai datta.",
+        "vietnamese": "Vì bận nên cuối cùng tôi đã không đi du lịch được.",
+        "highlight_keyword": "ずじまい"
+      },
+      {
+        "japanese": "買おうと思っていた本を、結局買わずじまいだった。",
+        "reading": "かおうとおもっていたほんを、けっきょくかわずじまいだった。",
+        "romaji": "Kaō to omotte ita hon o, kekkyoku kawazu jimai datta.",
+        "vietnamese": "Cuối cùng tôi đã không mua cuốn sách định mua.",
+        "highlight_keyword": "ずじまい"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ずじまいだ; nêu cấu trúc và phân biệt sắc thái."
+  }
+]

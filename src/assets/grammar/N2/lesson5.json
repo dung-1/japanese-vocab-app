@@ -1,0 +1,134 @@
+[
+  {
+    "id": "N2-L05-G01",
+    "domain": "grammar",
+    "pattern": "～に限り",
+    "meaning": "Chỉ riêng…; giới hạn ở…",
+    "connection": {
+      "formula": "N + に限り",
+      "note": "Giới hạn đối tượng hoặc trường hợp áp dụng; thường gặp trong thông báo."
+    },
+    "core_nuance": "Trang trọng, thường dùng trong quy định/ưu đãi.",
+    "mnemonic": {
+      "concept": "Ngoại lệ dành riêng",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に限り.",
+      "story": "Chỉ hôm nay, khách hàng được giảm giá."
+    },
+    "examples": [
+      {
+        "japanese": "本日に限り、全商品が二割引きです。",
+        "reading": "ほんじつにかぎり、ぜんしょうひんがにわりびきです。",
+        "romaji": "Honjitsu ni kagiri, zen-shōhin ga niwaribiki desu.",
+        "vietnamese": "Chỉ riêng hôm nay, tất cả sản phẩm giảm 20%.",
+        "highlight_keyword": "に限り"
+      },
+      {
+        "japanese": "学生に限り、この施設を無料で利用できます。",
+        "reading": "がくせいにかぎり、このしせつをむりょうでりようできます。",
+        "romaji": "Gakusei ni kagiri, kono shisetsu o muryō de riyō dekimasu.",
+        "vietnamese": "Chỉ sinh viên mới được sử dụng cơ sở này miễn phí.",
+        "highlight_keyword": "に限り"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に限り; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L05-G02",
+    "domain": "grammar",
+    "pattern": "～限り（は）",
+    "meaning": "Chừng nào còn… thì…",
+    "connection": {
+      "formula": "Vる / Vない / Nである + 限り（は）",
+      "note": "Điều kiện ở vế trước còn đúng thì tình trạng/kết luận ở vế sau còn tiếp tục."
+    },
+    "core_nuance": "Nhấn mạnh mối quan hệ điều kiện duy trì.",
+    "mnemonic": {
+      "concept": "Điều kiện còn tồn tại",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～限り（は）.",
+      "story": "Chừng nào còn là thành viên, bạn vẫn được dùng dịch vụ."
+    },
+    "examples": [
+      {
+        "japanese": "会員である限り、このサービスを利用できます。",
+        "reading": "かいいんであるかぎり、このサービスをりようできます。",
+        "romaji": "Kaiin de aru kagiri, kono sābisu o riyō dekimasu.",
+        "vietnamese": "Chừng nào còn là hội viên, bạn vẫn có thể sử dụng dịch vụ.",
+        "highlight_keyword": "である限り"
+      },
+      {
+        "japanese": "努力し続ける限り、成長する可能性はある。",
+        "reading": "どりょくしつづけるかぎり、せいちょうするかのうせいはある。",
+        "romaji": "Doryoku shi tsuzukeru kagiri, seichō suru kanōsei wa aru.",
+        "vietnamese": "Chừng nào còn tiếp tục nỗ lực, vẫn có khả năng tiến bộ.",
+        "highlight_keyword": "限り"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～限り（は）; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L05-G03",
+    "domain": "grammar",
+    "pattern": "～限りでは",
+    "meaning": "Trong phạm vi…; theo những gì…",
+    "connection": {
+      "formula": "Vた / Vている + 限りでは\nN + の + 限りでは",
+      "note": "Giới hạn nhận định dựa trên thông tin, kinh nghiệm hoặc quan sát hiện có."
+    },
+    "core_nuance": "Người nói chủ động giới hạn độ chắc chắn của nhận định.",
+    "mnemonic": {
+      "concept": "Nhận định có giới hạn",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～限りでは.",
+      "story": "Theo những gì tôi điều tra được, không có vấn đề gì."
+    },
+    "examples": [
+      {
+        "japanese": "私が調べた限りでは、問題は見つからなかった。",
+        "reading": "わたしがしらべたかぎりでは、もんだいはみつからなかった。",
+        "romaji": "Watashi ga shirabeta kagiri de wa, mondai wa mitsukaranakatta.",
+        "vietnamese": "Theo những gì tôi điều tra được, tôi không tìm thấy vấn đề nào.",
+        "highlight_keyword": "限りでは"
+      },
+      {
+        "japanese": "聞いた限りでは、彼は来月帰国するそうだ。",
+        "reading": "きいたかぎりでは、かれはらいげつきこくするそうだ。",
+        "romaji": "Kiita kagiri de wa, kare wa raigetsu kikoku suru sō da.",
+        "vietnamese": "Theo những gì tôi nghe được, có vẻ anh ấy sẽ về nước tháng sau.",
+        "highlight_keyword": "限りでは"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～限りでは; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L05-G04",
+    "domain": "grammar",
+    "pattern": "～に限って",
+    "meaning": "Riêng… thì lại…; đúng vào lúc… thì…",
+    "connection": {
+      "formula": "N + に限って",
+      "note": "Nhấn mạnh một trường hợp đặc biệt trái với dự đoán hoặc thường xảy ra đúng lúc không mong muốn."
+    },
+    "core_nuance": "Thường mang cảm xúc bất ngờ, than phiền hoặc tin tưởng đặc biệt.",
+    "mnemonic": {
+      "concept": "Đúng người/đúng lúc đặc biệt",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に限って.",
+      "story": "Đúng hôm cần thì xe buýt lại đến muộn."
+    },
+    "examples": [
+      {
+        "japanese": "急いでいる日に限って、電車が遅れる。",
+        "reading": "いそいでいるひにかぎって、でんしゃがおくれる。",
+        "romaji": "Isoide iru hi ni kagitte, densha ga okureru.",
+        "vietnamese": "Cứ đúng những hôm đang vội thì tàu lại trễ.",
+        "highlight_keyword": "日に限って"
+      },
+      {
+        "japanese": "あの人に限って、うそをつくはずがない。",
+        "reading": "あのひとにかぎって、うそをつくはずがない。",
+        "romaji": "Ano hito ni kagitte, uso o tsuku hazu ga nai.",
+        "vietnamese": "Riêng người đó thì chắc chắn không thể nói dối.",
+        "highlight_keyword": "に限って"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に限って; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

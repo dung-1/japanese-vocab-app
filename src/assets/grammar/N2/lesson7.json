@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L07-G01",
+    "domain": "grammar",
+    "pattern": "～に関して",
+    "meaning": "Liên quan đến…; về…",
+    "connection": {
+      "formula": "N + に関して（は） / に関する + N",
+      "note": "Chỉ chủ đề hoặc lĩnh vực có liên quan; văn phong trang trọng."
+    },
+    "core_nuance": "に関する đứng trước danh từ để bổ nghĩa.",
+    "mnemonic": {
+      "concept": "Chủ đề nghiên cứu",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に関して.",
+      "story": "Tôi muốn hỏi về lịch thi."
+    },
+    "examples": [
+      {
+        "japanese": "試験の日程に関して、質問があります。",
+        "reading": "しけんのにっていにかんして、しつもんがあります。",
+        "romaji": "Shiken no nittei ni kanshite, shitsumon ga arimasu.",
+        "vietnamese": "Tôi có câu hỏi liên quan đến lịch thi.",
+        "highlight_keyword": "に関して"
+      },
+      {
+        "japanese": "環境問題に関する記事を読んだ。",
+        "reading": "かんきょうもんだいにかんするきじをよんだ。",
+        "romaji": "Kankyō mondai ni kansuru kiji o yonda.",
+        "vietnamese": "Tôi đã đọc một bài báo về vấn đề môi trường.",
+        "highlight_keyword": "に関する"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に関して; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L07-G02",
+    "domain": "grammar",
+    "pattern": "～をめぐって",
+    "meaning": "Xoay quanh…; liên quan đến tranh luận về…",
+    "connection": {
+      "formula": "N + をめぐって",
+      "note": "Chỉ chủ đề đang có nhiều ý kiến, tranh luận hoặc xung đột."
+    },
+    "core_nuance": "Thường đi với 議論・争い・問題・対立.",
+    "mnemonic": {
+      "concept": "Tranh luận xoay quanh một vấn đề",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～をめぐって.",
+      "story": "Các bên tranh luận xoay quanh kế hoạch xây dựng."
+    },
+    "examples": [
+      {
+        "japanese": "新しい計画をめぐって、住民の間で意見が分かれている。",
+        "reading": "あたらしいけいかくをめぐって、じゅうみんのあいだでいけんがわかれている。",
+        "romaji": "Atarashii keikaku o megutte, jūmin no aida de iken ga wakarete iru.",
+        "vietnamese": "Ý kiến người dân đang chia rẽ xoay quanh kế hoạch mới.",
+        "highlight_keyword": "をめぐって"
+      },
+      {
+        "japanese": "その土地の利用をめぐる問題が起きている。",
+        "reading": "そのとちのりようをめぐるもんだいがおきている。",
+        "romaji": "Sono tochi no riyō o meguru mondai ga okite iru.",
+        "vietnamese": "Một vấn đề liên quan đến việc sử dụng mảnh đất đó đang xảy ra.",
+        "highlight_keyword": "をめぐる"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～をめぐって; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L07-G03",
+    "domain": "grammar",
+    "pattern": "～にかけては",
+    "meaning": "Riêng về… thì; xét về…",
+    "connection": {
+      "formula": "N + にかけては",
+      "note": "Nêu lĩnh vực mà một người/vật đặc biệt giỏi hoặc nổi bật."
+    },
+    "core_nuance": "Thường đi với đánh giá năng lực, thường tích cực.",
+    "mnemonic": {
+      "concept": "Lĩnh vực sở trường",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～にかけては.",
+      "story": "Về nấu ăn thì chị tôi là số một."
+    },
+    "examples": [
+      {
+        "japanese": "料理にかけては、姉が一番上手だ。",
+        "reading": "りょうりにかけては、あねがいちばんじょうずだ。",
+        "romaji": "Ryōri ni kakete wa, ane ga ichiban jōzu da.",
+        "vietnamese": "Riêng về nấu ăn, chị tôi là người giỏi nhất.",
+        "highlight_keyword": "にかけては"
+      },
+      {
+        "japanese": "記憶力にかけては、彼にかなう人はいない。",
+        "reading": "きおくりょくにかけては、かれにかなうひとはいない。",
+        "romaji": "Kiokuryoku ni kakete wa, kare ni kanau hito wa inai.",
+        "vietnamese": "Xét về trí nhớ, không ai sánh được với anh ấy.",
+        "highlight_keyword": "にかけては"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～にかけては; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L07-G04",
+    "domain": "grammar",
+    "pattern": "～に対して",
+    "meaning": "Đối với…; trái lại…",
+    "connection": {
+      "formula": "N + に対して\n普通形 + のに対して",
+      "note": "Chỉ đối tượng hướng tới hoặc đối chiếu hai sự việc."
+    },
+    "core_nuance": "Có hai cách: đối tượng chịu tác động và đối lập/so sánh.",
+    "mnemonic": {
+      "concept": "Hướng tới đối tượng",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に対して.",
+      "story": "Anh ấy thân thiện với khách, ngược lại khá nghiêm khắc với nhân viên."
+    },
+    "examples": [
+      {
+        "japanese": "店長は客に対して、とても丁寧に話す。",
+        "reading": "てんちょうはきゃくにたいして、とてもていねいにはなす。",
+        "romaji": "Tenchō wa kyaku ni taishite, totemo teinei ni hanasu.",
+        "vietnamese": "Quản lý nói chuyện rất lịch sự với khách hàng.",
+        "highlight_keyword": "に対して"
+      },
+      {
+        "japanese": "兄は社交的なのに対して、弟は静かな性格だ。",
+        "reading": "あにはしゃこうてきなのにたいして、おとうとはしずかなせいかくだ。",
+        "romaji": "Ani wa shakōteki na no ni taishite, otōto wa shizuka na seikaku da.",
+        "vietnamese": "Anh trai hướng ngoại, trong khi em trai có tính cách trầm lặng.",
+        "highlight_keyword": "のに対して"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に対して; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L07-G05",
+    "domain": "grammar",
+    "pattern": "～にこたえて",
+    "meaning": "Đáp lại…; đáp ứng…",
+    "connection": {
+      "formula": "N + にこたえて / にこたえ",
+      "note": "Đáp ứng kỳ vọng, yêu cầu hoặc sự ủng hộ từ người khác."
+    },
+    "core_nuance": "Thường đi với 期待・要望・声援・要求.",
+    "mnemonic": {
+      "concept": "Đáp lại mong đợi",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～にこたえて.",
+      "story": "Công ty cải thiện dịch vụ để đáp ứng mong đợi khách hàng."
+    },
+    "examples": [
+      {
+        "japanese": "お客様の期待にこたえて、サービスを改善した。",
+        "reading": "おきゃくさまのきたいにこたえて、サービスをかいぜんした。",
+        "romaji": "Okyakusama no kitai ni kotaete, sābisu o kaizen shita.",
+        "vietnamese": "Để đáp lại kỳ vọng của khách hàng, công ty đã cải thiện dịch vụ.",
+        "highlight_keyword": "にこたえて"
+      },
+      {
+        "japanese": "応援にこたえられるよう、最後まで頑張ります。",
+        "reading": "おうえんにこたえられるよう、さいごまでがんばります。",
+        "romaji": "Ōen ni kotaerareru yō, saigo made ganbarimasu.",
+        "vietnamese": "Tôi sẽ cố gắng đến cùng để không phụ sự cổ vũ của mọi người.",
+        "highlight_keyword": "にこたえ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～にこたえて; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

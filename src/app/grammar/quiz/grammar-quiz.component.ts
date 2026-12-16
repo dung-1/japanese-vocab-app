@@ -24,6 +24,10 @@ export class GrammarQuizComponent implements OnInit, OnDestroy {
   timeLeft = 30;
   private timer: ReturnType<typeof setInterval> | null = null;
 
+  get canStart(): boolean {
+    return this.items.length >= 2;
+  }
+
   get current(): GrammarQuizQuestion | null {
     return this.questions[this.currentIndex] ?? null;
   }
@@ -43,7 +47,7 @@ export class GrammarQuizComponent implements OnInit, OnDestroy {
   ngOnDestroy(): void { this.clearTimer(); }
 
   start(): void {
-    if (!this.items.length) return;
+    if (!this.canStart) return;
     const count = Math.min(Number(this.totalCount), this.items.length);
     this.questions = this.grammarService.generateQuiz(this.items, count);
     this.currentIndex = 0;

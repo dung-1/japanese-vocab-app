@@ -1,0 +1,35 @@
+[
+  {
+    "id": "N2-L31-G01",
+    "domain": "grammar",
+    "pattern": "文末の時制",
+    "meaning": "Thì của vị ngữ cuối câu",
+    "connection": {
+      "formula": "Vる / Vた / Vている / Vていた",
+      "note": "Thì trong văn bản phải phù hợp với mốc thời gian và trình tự sự việc."
+    },
+    "core_nuance": "Không phải mọi câu trong đoạn đều cùng một thì; cần xác định thời điểm tham chiếu.",
+    "mnemonic": {
+      "concept": "Trọng tâm 文末の時制",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Hồi nhỏ, tuần nào tôi cũng bơi ở đây."
+    },
+    "examples": [
+      {
+        "japanese": "子どものころ、毎週ここで泳いでいた。",
+        "reading": "こどものころ、まいしゅうここでおよいでいた。",
+        "romaji": "Kodomo no koro, maishū koko de oyoide ita.",
+        "vietnamese": "Hồi nhỏ, tuần nào tôi cũng bơi ở đây.",
+        "highlight_keyword": "泳いでいた"
+      },
+      {
+        "japanese": "明日、会議が終わったら連絡します。",
+        "reading": "あした、かいぎがおわったられんらくします。",
+        "romaji": "Ashita, kaigi ga owattara renraku shimasu.",
+        "vietnamese": "Ngày mai, khi cuộc họp kết thúc tôi sẽ liên lạc.",
+        "highlight_keyword": "終わったら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 文末の時制, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

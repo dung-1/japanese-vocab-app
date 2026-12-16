@@ -1,0 +1,35 @@
+[
+  {
+    "id": "N2-L41-G01",
+    "domain": "grammar",
+    "pattern": "文体の統一",
+    "meaning": "Giữ thống nhất văn phong trong một đoạn",
+    "connection": {
+      "formula": "です・ます体 / だ・である体",
+      "note": "Không tùy tiện trộn văn phong lịch sự です・ます với văn viết だ・である trong cùng một đoạn."
+    },
+    "core_nuance": "Trong bài đọc, nhận diện văn phong chính rồi hiểu các câu theo cùng mức độ trang trọng.",
+    "mnemonic": {
+      "concept": "Trọng tâm 文体の統一",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Thành phố này có thiên nhiên phong phú. Hơn nữa, giao thông cũng thuận tiện."
+    },
+    "examples": [
+      {
+        "japanese": "この町は自然が豊かである。また、交通も便利だ。",
+        "reading": "このまちはしぜんがゆたかである。また、こうつうもべんりだ。",
+        "romaji": "Kono machi wa shizen ga yutaka de aru. Mata, kōtsū mo benri da.",
+        "vietnamese": "Thành phố này có thiên nhiên phong phú. Hơn nữa, giao thông cũng thuận tiện.",
+        "highlight_keyword": "である"
+      },
+      {
+        "japanese": "この町は自然が豊かです。また、交通も便利です。",
+        "reading": "このまちはしぜんがゆたかです。また、こうつうもべんりです。",
+        "romaji": "Kono machi wa shizen ga yutaka desu. Mata, kōtsū mo benri desu.",
+        "vietnamese": "Thành phố này có thiên nhiên phong phú. Hơn nữa, giao thông cũng thuận tiện.",
+        "highlight_keyword": "です"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 文体の統一, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

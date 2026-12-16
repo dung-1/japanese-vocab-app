@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L14-G01",
+    "domain": "grammar",
+    "pattern": "～にもかかわらず",
+    "meaning": "Mặc dù… nhưng…",
+    "connection": {
+      "formula": "普通形 + にもかかわらず\nN / ナ形 + である + にもかかわらず",
+      "note": "Diễn tả kết quả trái với điều đáng lẽ được dự đoán từ vế trước."
+    },
+    "core_nuance": "Trang trọng; vế sau thường là sự thật trái kỳ vọng.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～にもかかわらず",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～にもかかわらず.",
+      "story": "Liên tưởng tình huống: Mặc dù trời đang mưa, trận đấu vẫn tiếp tục."
+    },
+    "examples": [
+      {
+        "japanese": "雨が降っているにもかかわらず、試合は続けられた。",
+        "reading": "あめがふっているにもかかわらず、しあいはつづけられた。",
+        "romaji": "Ame ga futte iru ni mo kakawarazu, shiai wa tsuzukerareta.",
+        "vietnamese": "Mặc dù trời đang mưa, trận đấu vẫn tiếp tục.",
+        "highlight_keyword": "にもかかわらず"
+      },
+      {
+        "japanese": "彼は病気にもかかわらず、仕事に来た。",
+        "reading": "かれはびょうきにもかかわらず、しごとにきた。",
+        "romaji": "Kare wa byōki ni mo kakawarazu, shigoto ni kita.",
+        "vietnamese": "Mặc dù bị bệnh, anh ấy vẫn đến làm việc.",
+        "highlight_keyword": "にもかかわらず"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にもかかわらず, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L14-G02",
+    "domain": "grammar",
+    "pattern": "～ものの・～とはいうものの",
+    "meaning": "Tuy… nhưng…; mặc dù nói là…",
+    "connection": {
+      "formula": "普通形 + ものの / とはいうものの",
+      "note": "Thừa nhận sự thật ở vế trước nhưng kết quả/thực tế không như mong đợi."
+    },
+    "core_nuance": "Vế sau thường nêu hạn chế hoặc tình hình trái với dự đoán.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～ものの・～とはいうものの",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ものの・～とはいうものの.",
+      "story": "Liên tưởng tình huống: Tuy đã lấy chứng chỉ nhưng tôi vẫn chưa có kinh nghiệm thực tế."
+    },
+    "examples": [
+      {
+        "japanese": "資格は取ったものの、まだ実務経験がない。",
+        "reading": "しかくはとったものの、まだじつむけいけんがない。",
+        "romaji": "Shikaku wa totta mono no, mada jitsumu keiken ga nai.",
+        "vietnamese": "Tuy đã lấy chứng chỉ nhưng tôi vẫn chưa có kinh nghiệm thực tế.",
+        "highlight_keyword": "ものの"
+      },
+      {
+        "japanese": "春になったとはいうものの、まだ寒い日が続いている。",
+        "reading": "はるになったとはいうものの、まださむいひがつづいている。",
+        "romaji": "Haru ni natta to wa iu mono no, mada samui hi ga tsuzuite iru.",
+        "vietnamese": "Tuy đã sang xuân nhưng những ngày lạnh vẫn tiếp diễn.",
+        "highlight_keyword": "とはいうものの"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものの・～とはいうものの, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L14-G03",
+    "domain": "grammar",
+    "pattern": "～ながら（も）",
+    "meaning": "Mặc dù… nhưng…; vừa… vừa…",
+    "connection": {
+      "formula": "Vます bỏ ます / イ形 / ナ形 + な / N + ながら（も）",
+      "note": "Có thể diễn tả hai trạng thái trái ngược hoặc hai hành động đồng thời."
+    },
+    "core_nuance": "Trong bài này chú ý nghĩa nhượng bộ: dù là… nhưng…",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～ながら（も）",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ながら（も）.",
+      "story": "Liên tưởng tình huống: Dù biết là sai nhưng tôi đã lỡ nói dối."
+    },
+    "examples": [
+      {
+        "japanese": "悪いと知りながら、うそをついてしまった。",
+        "reading": "わるいとしりながら、うそをついてしまった。",
+        "romaji": "Warui to shirinagara, uso o tsuite shimatta.",
+        "vietnamese": "Dù biết là sai nhưng tôi đã lỡ nói dối.",
+        "highlight_keyword": "ながら"
+      },
+      {
+        "japanese": "狭いながらも、住みやすい部屋だ。",
+        "reading": "せまいながらも、すみやすいへやだ。",
+        "romaji": "Semai nagara mo, sumiyasui heya da.",
+        "vietnamese": "Dù nhỏ nhưng đây là căn phòng dễ sống.",
+        "highlight_keyword": "ながらも"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ながら（も）, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L14-G04",
+    "domain": "grammar",
+    "pattern": "～つつ（も）",
+    "meaning": "Mặc dù… nhưng…",
+    "connection": {
+      "formula": "Vます bỏ ます + つつ（も）",
+      "note": "Thừa nhận hành động/trạng thái ở vế trước nhưng vế sau trái với điều đó."
+    },
+    "core_nuance": "Văn viết/trang trọng hơn ながらも.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～つつ（も）",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～つつ（も）.",
+      "story": "Liên tưởng tình huống: Dù biết nguy hiểm, anh ấy vẫn một mình vào núi."
+    },
+    "examples": [
+      {
+        "japanese": "危険だと知りつつ、彼は一人で山に入った。",
+        "reading": "きけんだとしりつつ、かれはひとりでやまにはいった。",
+        "romaji": "Kiken da to shiritsutsu, kare wa hitori de yama ni haitta.",
+        "vietnamese": "Dù biết nguy hiểm, anh ấy vẫn một mình vào núi.",
+        "highlight_keyword": "つつ"
+      },
+      {
+        "japanese": "健康に悪いと分かりつつ、夜更かしをしてしまう。",
+        "reading": "けんこうにわるいとわかりつつ、よふかしをしてしまう。",
+        "romaji": "Kenkō ni warui to wakari tsutsu, yofukashi o shite shimau.",
+        "vietnamese": "Dù biết không tốt cho sức khỏe, tôi vẫn thức khuya.",
+        "highlight_keyword": "つつ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～つつ（も）, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L14-G05",
+    "domain": "grammar",
+    "pattern": "～といっても",
+    "meaning": "Nói là… nhưng thực ra…",
+    "connection": {
+      "formula": "普通形 + といっても\nN + といっても",
+      "note": "Điều chỉnh mức độ/ý nghĩa của từ vừa nói, cho biết thực tế không lớn như người nghe tưởng."
+    },
+    "core_nuance": "Thường giảm nhẹ hoặc bổ sung giới hạn cho phát biểu trước.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～といっても",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～といっても.",
+      "story": "Liên tưởng tình huống: Nói là biết nấu ăn nhưng tôi chỉ nấu được món đơn giản."
+    },
+    "examples": [
+      {
+        "japanese": "料理ができるといっても、簡単なものだけです。",
+        "reading": "りょうりができるといっても、かんたんなものだけです。",
+        "romaji": "Ryōri ga dekiru to itte mo, kantan na mono dake desu.",
+        "vietnamese": "Nói là biết nấu ăn nhưng tôi chỉ nấu được món đơn giản.",
+        "highlight_keyword": "といっても"
+      },
+      {
+        "japanese": "近いといっても、歩いて三十分かかる。",
+        "reading": "ちかいといっても、あるいてさんじゅっぷんかかる。",
+        "romaji": "Chikai to itte mo, aruite sanjuppun kakaru.",
+        "vietnamese": "Nói là gần nhưng đi bộ cũng mất 30 phút.",
+        "highlight_keyword": "といっても"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～といっても, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L14-G06",
+    "domain": "grammar",
+    "pattern": "～からといって",
+    "meaning": "Chỉ vì… mà… (không có nghĩa là…)",
+    "connection": {
+      "formula": "普通形 + からといって",
+      "note": "Phủ định kết luận/đánh giá vội vàng chỉ dựa trên một lý do."
+    },
+    "core_nuance": "Thường đi với ～わけではない・とは限らない・べきではない.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～からといって",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～からといって.",
+      "story": "Liên tưởng tình huống: Không nên mua ngay chỉ vì nó rẻ."
+    },
+    "examples": [
+      {
+        "japanese": "安いからといって、すぐに買うべきではない。",
+        "reading": "やすいからといって、すぐにかうべきではない。",
+        "romaji": "Yasui kara to itte, sugu ni kau beki de wa nai.",
+        "vietnamese": "Không nên mua ngay chỉ vì nó rẻ.",
+        "highlight_keyword": "からといって"
+      },
+      {
+        "japanese": "日本に住んでいるからといって、日本語が上手とは限らない。",
+        "reading": "にほんにすんでいるからといって、にほんごがじょうずとはかぎらない。",
+        "romaji": "Nihon ni sunde iru kara to itte, Nihongo ga jōzu to wa kagiranai.",
+        "vietnamese": "Không phải cứ sống ở Nhật thì chắc chắn giỏi tiếng Nhật.",
+        "highlight_keyword": "からといって"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～からといって, giải thích sắc thái và cấu trúc kết hợp."
+  }
+]

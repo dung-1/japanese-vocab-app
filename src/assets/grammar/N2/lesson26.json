@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L26-G01",
+    "domain": "grammar",
+    "pattern": "～たいものだ・～てほしいものだ",
+    "meaning": "Thật mong muốn…; ước gì…",
+    "connection": {
+      "formula": "Vたい + ものだ\nVて + ほしいものだ",
+      "note": "ものだ làm mong muốn có sắc thái cảm thán hơn."
+    },
+    "core_nuance": "ものだ làm mong muốn có sắc thái cảm thán hơn.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～たいものだ・～てほしいものだ",
+      "kanji_link": "Chú ý cách kết hợp của ～たいものだ・～てほしいものだ.",
+      "story": "Tình huống: Tôi thật mong một ngày nào đó được du lịch khắp Nhật Bản."
+    },
+    "examples": [
+      {
+        "japanese": "いつか日本全国を旅行してみたいものだ。",
+        "reading": "いつかにほんぜんこくをりょこうしてみたいものだ。",
+        "romaji": "Itsuka Nihon zenkoku o ryokō shite mitai mono da.",
+        "vietnamese": "Tôi thật mong một ngày nào đó được du lịch khắp Nhật Bản.",
+        "highlight_keyword": "たいものだ"
+      },
+      {
+        "japanese": "若い人には、もっと本を読んでほしいものだ。",
+        "reading": "わかいひとには、もっとほんをよんでほしいものだ。",
+        "romaji": "Wakai hito ni wa, motto hon o yonde hoshii mono da.",
+        "vietnamese": "Tôi thật mong người trẻ đọc sách nhiều hơn.",
+        "highlight_keyword": "ものだ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～たいものだ・～てほしいものだ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L26-G02",
+    "domain": "grammar",
+    "pattern": "～ものだ",
+    "meaning": "Thật là…; vốn dĩ…",
+    "connection": {
+      "formula": "普通形 + ものだ",
+      "note": "Phải phân biệt với hồi tưởng và lời khuyên ở các bài khác."
+    },
+    "core_nuance": "Phải phân biệt với hồi tưởng và lời khuyên ở các bài khác.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ものだ",
+      "kanji_link": "Chú ý cách kết hợp của ～ものだ.",
+      "story": "Tình huống: Thời gian trôi qua thật nhanh."
+    },
+    "examples": [
+      {
+        "japanese": "時間が過ぎるのは本当に早いものだ。",
+        "reading": "じかんがすぎるのはほんとうにはやいものだ。",
+        "romaji": "Jikan ga sugiru no wa hontō ni hayai mono da.",
+        "vietnamese": "Thời gian trôi qua thật nhanh.",
+        "highlight_keyword": "ものだ"
+      },
+      {
+        "japanese": "人は一人では生きていけないものだ。",
+        "reading": "ひとはひとりではいきていけないものだ。",
+        "romaji": "Hito wa hitori de wa ikite ikenai mono da.",
+        "vietnamese": "Con người vốn không thể sống một mình.",
+        "highlight_keyword": "ものだ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものだ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L26-G03",
+    "domain": "grammar",
+    "pattern": "～ないもの（だろう）か",
+    "meaning": "Ước gì có thể…; chẳng lẽ không thể… sao?",
+    "connection": {
+      "formula": "Vない + もの（だろう）か",
+      "note": "Thường dùng khi mong một giải pháp hoặc điều tốt đẹp."
+    },
+    "core_nuance": "Thường dùng khi mong một giải pháp hoặc điều tốt đẹp.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ないもの（だろう）か",
+      "kanji_link": "Chú ý cách kết hợp của ～ないもの（だろう）か.",
+      "story": "Tình huống: Ước gì có thể giải thích đơn giản hơn một chút."
+    },
+    "examples": [
+      {
+        "japanese": "もう少し簡単に説明できないものだろうか。",
+        "reading": "もうすこしかんたんにせつめいできないものだろうか。",
+        "romaji": "Mō sukoshi kantan ni setsumei dekinai mono darō ka.",
+        "vietnamese": "Ước gì có thể giải thích đơn giản hơn một chút.",
+        "highlight_keyword": "できないものだろうか"
+      },
+      {
+        "japanese": "誰もが安心して暮らせる社会にならないものだろうか。",
+        "reading": "だれもがあんしんしてくらせるしゃかいにならないものだろうか。",
+        "romaji": "Dare mo ga anshin shite kuraseru shakai ni naranai mono darō ka.",
+        "vietnamese": "Ước gì xã hội có thể trở thành nơi mọi người đều sống an tâm.",
+        "highlight_keyword": "ならないものだろうか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ないもの（だろう）か, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L26-G04",
+    "domain": "grammar",
+    "pattern": "～ものがある",
+    "meaning": "Có điều gì đó…; thật sự có…",
+    "connection": {
+      "formula": "Vる / イ形 + ものがある",
+      "note": "Thường đi với 感じる・魅力・寂しさ・迫力."
+    },
+    "core_nuance": "Thường đi với 感じる・魅力・寂しさ・迫力.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ものがある",
+      "kanji_link": "Chú ý cách kết hợp của ～ものがある.",
+      "story": "Tình huống: Cách nói chuyện của anh ấy có điều gì đó thu hút người khác."
+    },
+    "examples": [
+      {
+        "japanese": "彼の話し方には、人を引きつけるものがある。",
+        "reading": "かれのはなしかたには、ひとをひきつけるものがある。",
+        "romaji": "Kare no hanashikata ni wa, hito o hikitsukeru mono ga aru.",
+        "vietnamese": "Cách nói chuyện của anh ấy có điều gì đó thu hút người khác.",
+        "highlight_keyword": "ものがある"
+      },
+      {
+        "japanese": "この絵には、見る人を安心させるものがある。",
+        "reading": "このえには、みるひとをあんしんさせるものがある。",
+        "romaji": "Kono e ni wa, miru hito o anshin saseru mono ga aru.",
+        "vietnamese": "Bức tranh này có điều gì đó khiến người xem cảm thấy bình yên.",
+        "highlight_keyword": "ものがある"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものがある, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L26-G05",
+    "domain": "grammar",
+    "pattern": "～ことだ",
+    "meaning": "Điều…; việc…",
+    "connection": {
+      "formula": "普通形 + ことだ",
+      "note": "Phân biệt với ～ことだ dùng đưa lời khuyên: ngữ cảnh và cấu trúc quyết định nghĩa."
+    },
+    "core_nuance": "Phân biệt với ～ことだ dùng đưa lời khuyên: ngữ cảnh và cấu trúc quyết định nghĩa.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ことだ",
+      "kanji_link": "Chú ý cách kết hợp của ～ことだ.",
+      "story": "Tình huống: Việc thực hiện ước mơ của bản thân không hề dễ dàng."
+    },
+    "examples": [
+      {
+        "japanese": "自分の夢を実現することは簡単ではない。",
+        "reading": "じぶんのゆめをじつげんすることはかんたんではない。",
+        "romaji": "Jibun no yume o jitsugen suru koto wa kantan de wa nai.",
+        "vietnamese": "Việc thực hiện ước mơ của bản thân không hề dễ dàng.",
+        "highlight_keyword": "ことは"
+      },
+      {
+        "japanese": "大切なのは、失敗から学ぶことだ。",
+        "reading": "たいせつなのは、しっぱいからまなぶことだ。",
+        "romaji": "Taisetsu na no wa, shippai kara manabu koto da.",
+        "vietnamese": "Điều quan trọng là học hỏi từ thất bại.",
+        "highlight_keyword": "ことだ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ことだ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L26-G06",
+    "domain": "grammar",
+    "pattern": "～ことだろう・～ことか",
+    "meaning": "Biết bao…; thật là… (cảm thán)",
+    "connection": {
+      "formula": "どれほど / なんと + 普通形 + ことだろう / ことか",
+      "note": "Thường có từ nghi vấn/mức độ để nhấn cảm xúc."
+    },
+    "core_nuance": "Thường có từ nghi vấn/mức độ để nhấn cảm xúc.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ことだろう・～ことか",
+      "kanji_link": "Chú ý cách kết hợp của ～ことだろう・～ことか.",
+      "story": "Tình huống: Nghe tin đỗ, tôi đã vui biết bao!"
+    },
+    "examples": [
+      {
+        "japanese": "合格の知らせを聞いて、どれほど嬉しかったことだろう。",
+        "reading": "ごうかくのしらせをきいて、どれほどうれしかったことだろう。",
+        "romaji": "Gōkaku no shirase o kiite, dorehodo ureshikatta koto darō.",
+        "vietnamese": "Nghe tin đỗ, tôi đã vui biết bao!",
+        "highlight_keyword": "ことだろう"
+      },
+      {
+        "japanese": "家族に会える日を、何年待ったことか。",
+        "reading": "かぞくにあえるひを、なんねんまったことか。",
+        "romaji": "Kazoku ni aeru hi o, nan-nen matta koto ka.",
+        "vietnamese": "Tôi đã chờ ngày được gặp gia đình biết bao nhiêu năm rồi!",
+        "highlight_keyword": "ことか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ことだろう・～ことか, giải thích cấu trúc và sắc thái."
+  }
+]

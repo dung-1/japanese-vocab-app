@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L15-G01",
+    "domain": "grammar",
+    "pattern": "～としたら・～とすれば・～とすると・～となったら・～となれば・～となると",
+    "meaning": "Nếu giả sử…; nếu trở thành…",
+    "connection": {
+      "formula": "普通形 + としたら / とすれば / とすると / となったら / となれば / となると",
+      "note": "普通形 + としたら / とすれば / とすると / となったら / となれば / となると"
+    },
+    "core_nuance": "Đặt giả định để suy luận hoặc nêu kết quả; sắc thái khác nhau tùy dạng.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～としたら・～とすれば・～とすると・～となったら・～となれば・～となると",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～としたら・～とすれば・～とすると・～となったら・～となれば・～となると.",
+      "story": "Tình huống ghi nhớ: Nếu giả sử đi du học, bạn muốn đến nước nào?"
+    },
+    "examples": [
+      {
+        "japanese": "留学するとしたら、どの国へ行きたいですか。",
+        "reading": "りゅうがくするとしたら、どのくにへいきたいですか。",
+        "romaji": "Ryūgaku suru to shitara, dono kuni e ikitai desu ka.",
+        "vietnamese": "Nếu giả sử đi du học, bạn muốn đến nước nào?",
+        "highlight_keyword": "としたら"
+      },
+      {
+        "japanese": "宝くじが当たったとなれば、家を買いたい。",
+        "reading": "たからくじがあたったとなれば、いえをかいたい。",
+        "romaji": "Takarakuji ga atatta to nareba, ie o kaitai.",
+        "vietnamese": "Nếu trúng xổ số thì tôi muốn mua nhà.",
+        "highlight_keyword": "となれば"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～としたら・～とすれば・～とすると・～となったら・～となれば・～となると; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L15-G02",
+    "domain": "grammar",
+    "pattern": "～ものなら",
+    "meaning": "Nếu có thể… thì…; giá mà có thể…",
+    "connection": {
+      "formula": "V可能形 + ものなら",
+      "note": "Giả định điều khó/không thể thực hiện; thường đi với mong muốn hoặc cảnh báo."
+    },
+    "core_nuance": "夢のような条件・困難な仮定。",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ものなら",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ものなら.",
+      "story": "Tình huống ghi nhớ: Nếu có thể đi được, tôi muốn đến gặp ngay."
+    },
+    "examples": [
+      {
+        "japanese": "行けるものなら、今すぐ会いに行きたい。",
+        "reading": "いけるものなら、いますぐあいにいきたい。",
+        "romaji": "Ikeru mono nara, ima sugu ai ni ikitai.",
+        "vietnamese": "Nếu có thể đi được, tôi muốn đến gặp ngay.",
+        "highlight_keyword": "ものなら"
+      },
+      {
+        "japanese": "戻れるものなら、学生時代に戻りたい。",
+        "reading": "もどれるものなら、がくせいじだいにもどりたい。",
+        "romaji": "Modoreru mono nara, gakusei jidai ni modoritai.",
+        "vietnamese": "Nếu có thể quay lại, tôi muốn trở về thời sinh viên.",
+        "highlight_keyword": "ものなら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものなら; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L15-G03",
+    "domain": "grammar",
+    "pattern": "～（よ）うものなら",
+    "meaning": "Nếu lỡ… thì sẽ… (hậu quả nghiêm trọng)",
+    "connection": {
+      "formula": "V意向形 + ものなら",
+      "note": "Giả định một hành động có thể dẫn đến hậu quả xấu/khó chịu."
+    },
+    "core_nuance": "Thường đi với cảnh báo hoặc hậu quả không mong muốn.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～（よ）うものなら",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～（よ）うものなら.",
+      "story": "Tình huống ghi nhớ: Nếu lỡ nói điều đó ở đây, chắc chắn mọi người sẽ phản đối."
+    },
+    "examples": [
+      {
+        "japanese": "今ここでそんなことを言おうものなら、みんなに反対される。",
+        "reading": "いまここでそんなことをいおうものなら、みんなにはんたいされる。",
+        "romaji": "Ima koko de sonna koto o iō mono nara, minna ni hantai sareru.",
+        "vietnamese": "Nếu lỡ nói điều đó ở đây, chắc chắn mọi người sẽ phản đối.",
+        "highlight_keyword": "ものなら"
+      },
+      {
+        "japanese": "少しでも遅れようものなら、席がなくなってしまう。",
+        "reading": "すこしでもおくれようものなら、せきがなくなってしまう。",
+        "romaji": "Sukoshi demo okureyō mono nara, seki ga nakunatte shimau.",
+        "vietnamese": "Chỉ cần đến muộn một chút thôi là sẽ mất chỗ.",
+        "highlight_keyword": "ものなら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～（よ）うものなら; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L15-G04",
+    "domain": "grammar",
+    "pattern": "～ないことには",
+    "meaning": "Nếu không… thì không thể…",
+    "connection": {
+      "formula": "Vない + ことには",
+      "note": "Điều kiện bắt buộc; nếu thiếu hành động/điều kiện trước thì kết quả sau không thể xảy ra."
+    },
+    "core_nuance": "Thường vế sau là phủ định hoặc kết luận chưa thể xác định.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ないことには",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ないことには.",
+      "story": "Tình huống ghi nhớ: Nếu không thử dùng thực tế thì không thể biết có tiện hay không."
+    },
+    "examples": [
+      {
+        "japanese": "実際に使ってみないことには、便利かどうか分からない。",
+        "reading": "じっさいにつかってみないことには、べんりかどうかわからない。",
+        "romaji": "Jissai ni tsukatte minai koto ni wa, benri ka dō ka wakaranai.",
+        "vietnamese": "Nếu không thử dùng thực tế thì không thể biết có tiện hay không.",
+        "highlight_keyword": "ないことには"
+      },
+      {
+        "japanese": "本人に聞かないことには、本当の理由は分からない。",
+        "reading": "ほんにんにきかないことには、ほんとうのりゆうはわからない。",
+        "romaji": "Honnin ni kikanai koto ni wa, hontō no riyū wa wakaranai.",
+        "vietnamese": "Nếu không hỏi chính người đó thì không thể biết lý do thật sự.",
+        "highlight_keyword": "ないことには"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ないことには; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L15-G05",
+    "domain": "grammar",
+    "pattern": "～を抜きにしては",
+    "meaning": "Nếu không có…; nếu bỏ qua… thì không thể…",
+    "connection": {
+      "formula": "N + を抜きにしては",
+      "note": "Nhấn mạnh yếu tố không thể thiếu để một việc thành công/tồn tại."
+    },
+    "core_nuance": "Thường đi với なくてはならない・語れない・考えられない.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～を抜きにしては",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～を抜きにしては.",
+      "story": "Tình huống ghi nhớ: Nếu không có nỗ lực thì không thể nghĩ đến thành công."
+    },
+    "examples": [
+      {
+        "japanese": "努力を抜きにしては、成功は考えられない。",
+        "reading": "どりょくをぬきにしては、せいこうはかんがえられない。",
+        "romaji": "Doryoku o nuki ni shite wa, seikō wa kangaerarenai.",
+        "vietnamese": "Nếu không có nỗ lực thì không thể nghĩ đến thành công.",
+        "highlight_keyword": "を抜きにしては"
+      },
+      {
+        "japanese": "家族の協力を抜きにしては、この計画は実現できない。",
+        "reading": "かぞくのきょうりょくをぬきにしては、このけいかくはじつげんできない。",
+        "romaji": "Kazoku no kyōryoku o nuki ni shite wa, kono keikaku wa jitsugen dekinai.",
+        "vietnamese": "Nếu không có sự hợp tác của gia đình thì kế hoạch này không thể thực hiện.",
+        "highlight_keyword": "を抜きにしては"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～を抜きにしては; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L15-G06",
+    "domain": "grammar",
+    "pattern": "～としても・～にしても・～にしろ・～にせよ",
+    "meaning": "Cho dù… thì…; dù giả sử…",
+    "connection": {
+      "formula": "普通形 + としても / にしても / にしろ / にせよ",
+      "note": "Chấp nhận giả định ở vế trước nhưng kết luận ở vế sau vẫn không thay đổi."
+    },
+    "core_nuance": "Nêu nhượng bộ giả định; にしろ・にせよ trang trọng hơn.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～としても・～にしても・～にしろ・～にせよ",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～としても・～にしても・～にしろ・～にせよ.",
+      "story": "Tình huống ghi nhớ: Cho dù thất bại, tôi vẫn định thử thách thêm lần nữa."
+    },
+    "examples": [
+      {
+        "japanese": "失敗したとしても、もう一度挑戦するつもりだ。",
+        "reading": "しっぱいしたとしても、もういちどちょうせんするつもりだ。",
+        "romaji": "Shippai shita to shite mo, mō ichido chōsen suru tsumori da.",
+        "vietnamese": "Cho dù thất bại, tôi vẫn định thử thách thêm lần nữa.",
+        "highlight_keyword": "としても"
+      },
+      {
+        "japanese": "どんなに忙しいにせよ、連絡ぐらいはしてください。",
+        "reading": "どんなにいそがしいにせよ、れんらくぐらいはしてください。",
+        "romaji": "Donna ni isogashii ni seyo, renraku gurai wa shite kudasai.",
+        "vietnamese": "Dù bận đến đâu thì ít nhất cũng hãy liên lạc.",
+        "highlight_keyword": "にせよ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～としても・～にしても・～にしろ・～にせよ; nêu cấu trúc và phân biệt sắc thái."
+  }
+]

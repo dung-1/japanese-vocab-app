@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L13-G01",
+    "domain": "grammar",
+    "pattern": "～とは",
+    "meaning": "… là gì; định nghĩa/giải thích…",
+    "connection": {
+      "formula": "N + とは",
+      "note": "Đưa ra định nghĩa, giải thích hoặc ngạc nhiên trước một sự việc."
+    },
+    "core_nuance": "Thường dùng trong văn viết/giải thích khái niệm; cuối câu hay đi với ことだ・ものだ.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～とは",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～とは.",
+      "story": "Liên tưởng tình huống: Kính ngữ là cách dùng từ để thể hiện sự tôn trọng đối phương."
+    },
+    "examples": [
+      {
+        "japanese": "敬語とは、相手を尊重するための言葉遣いだ。",
+        "reading": "けいごとは、あいてをそんちょうするためのことばづかいだ。",
+        "romaji": "Keigo to wa, aite o sonchō suru tame no kotobazukai da.",
+        "vietnamese": "Kính ngữ là cách dùng từ để thể hiện sự tôn trọng đối phương.",
+        "highlight_keyword": "とは"
+      },
+      {
+        "japanese": "一人暮らしとは、思ったより大変なものだ。",
+        "reading": "ひとりぐらしとは、おもったよりたいへんなものだ。",
+        "romaji": "Hitorigurashi to wa, omotta yori taihen na mono da.",
+        "vietnamese": "Sống một mình vất vả hơn tôi tưởng.",
+        "highlight_keyword": "とは"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～とは, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L13-G02",
+    "domain": "grammar",
+    "pattern": "～といえば",
+    "meaning": "Nhắc đến… thì…",
+    "connection": {
+      "formula": "N + といえば",
+      "note": "Nêu chủ đề liên tưởng đến một hình ảnh/đặc điểm tiêu biểu."
+    },
+    "core_nuance": "Có thể dùng để chuyển chủ đề hoặc gợi liên tưởng.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～といえば",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～といえば.",
+      "story": "Liên tưởng tình huống: Nhắc đến mùa xuân Nhật Bản, tôi nghĩ ngay đến hoa anh đào."
+    },
+    "examples": [
+      {
+        "japanese": "日本の春といえば、桜を思い出す。",
+        "reading": "にほんのはるといえば、さくらをおもいだす。",
+        "romaji": "Nihon no haru to ieba, sakura o omoidasu.",
+        "vietnamese": "Nhắc đến mùa xuân Nhật Bản, tôi nghĩ ngay đến hoa anh đào.",
+        "highlight_keyword": "といえば"
+      },
+      {
+        "japanese": "京都といえば、古いお寺が有名だ。",
+        "reading": "きょうとといえば、ふるいおてらがゆうめいだ。",
+        "romaji": "Kyōto to ieba, furui otera ga yūmei da.",
+        "vietnamese": "Nhắc đến Kyoto, những ngôi chùa cổ rất nổi tiếng.",
+        "highlight_keyword": "といえば"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～といえば, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L13-G03",
+    "domain": "grammar",
+    "pattern": "～というと・～といえば・～といったら",
+    "meaning": "Cứ nói đến… là…; nhắc đến… thì…",
+    "connection": {
+      "formula": "N + というと / といえば / といったら",
+      "note": "Đưa ra hình ảnh, chủ đề hoặc điều thường được liên tưởng."
+    },
+    "core_nuance": "といったら có thể nhấn mạnh cảm xúc/ngạc nhiên.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～というと・～といえば・～といったら",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～というと・～といえば・～といったら.",
+      "story": "Liên tưởng tình huống: Cứ nhắc đến mùa hè là tôi nghĩ đến biển."
+    },
+    "examples": [
+      {
+        "japanese": "夏というと、海を思い出す。",
+        "reading": "なつというと、うみをおもいだす。",
+        "romaji": "Natsu to iu to, umi o omoidasu.",
+        "vietnamese": "Cứ nhắc đến mùa hè là tôi nghĩ đến biển.",
+        "highlight_keyword": "というと"
+      },
+      {
+        "japanese": "日本の食べ物といったら、寿司が有名だ。",
+        "reading": "にほんのたべものといったら、すしがゆうめいだ。",
+        "romaji": "Nihon no tabemono to ittara, sushi ga yūmei da.",
+        "vietnamese": "Nhắc đến món ăn Nhật Bản thì sushi rất nổi tiếng.",
+        "highlight_keyword": "といったら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～というと・～といえば・～といったら, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L13-G04",
+    "domain": "grammar",
+    "pattern": "～（のこと）となると",
+    "meaning": "Cứ nói đến… thì…; khi liên quan đến…",
+    "connection": {
+      "formula": "N + （のこと）となると",
+      "note": "Một chủ đề cụ thể khiến thái độ/năng lực/thói quen của ai đó thay đổi."
+    },
+    "core_nuance": "Thường nêu chủ đề mà người đó đặc biệt quan tâm hoặc gặp khó khăn.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～（のこと）となると",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～（のこと）となると.",
+      "story": "Liên tưởng tình huống: Cứ liên quan đến công việc là anh ấy trở nên rất nghiêm túc."
+    },
+    "examples": [
+      {
+        "japanese": "仕事のこととなると、彼はとても真剣になる。",
+        "reading": "しごとのこととなると、かれはとてもしんけんになる。",
+        "romaji": "Shigoto no koto to naru to, kare wa totemo shinken ni naru.",
+        "vietnamese": "Cứ liên quan đến công việc là anh ấy trở nên rất nghiêm túc.",
+        "highlight_keyword": "となると"
+      },
+      {
+        "japanese": "お金のこととなると、家族でも意見が分かれる。",
+        "reading": "おかねのこととなると、かぞくでもいけんがわかれる。",
+        "romaji": "Okane no koto to naru to, kazoku demo iken ga wakareru.",
+        "vietnamese": "Cứ nói đến tiền bạc thì ngay cả gia đình cũng có ý kiến khác nhau.",
+        "highlight_keyword": "のこととなると"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～（のこと）となると, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L13-G05",
+    "domain": "grammar",
+    "pattern": "～といったら",
+    "meaning": "Nói đến… thì thật là…; đến mức…",
+    "connection": {
+      "formula": "N + といったら",
+      "note": "Nhấn mạnh cảm xúc/đánh giá mạnh khi nói về một đối tượng."
+    },
+    "core_nuance": "Thường đi với cảm thán như 驚いた・すばらしい・ひどい.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～といったら",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～といったら.",
+      "story": "Liên tưởng tình huống: Cảnh đẹp đó đẹp đến mức không thể diễn tả bằng lời."
+    },
+    "examples": [
+      {
+        "japanese": "あの景色の美しさといったら、言葉では表せない。",
+        "reading": "あのけしきのうつくしさといったら、ことばではあらわせない。",
+        "romaji": "Ano keshiki no utsukushisa to ittara, kotoba de wa arawasenai.",
+        "vietnamese": "Cảnh đẹp đó đẹp đến mức không thể diễn tả bằng lời.",
+        "highlight_keyword": "といったら"
+      },
+      {
+        "japanese": "試験前の忙しさといったら、本当に大変だった。",
+        "reading": "しけんまえのいそがしさといったら、ほんとうにたいへんだった。",
+        "romaji": "Shiken mae no isogashisa to ittara, hontō ni taihen datta.",
+        "vietnamese": "Sự bận rộn trước kỳ thi thật sự khủng khiếp.",
+        "highlight_keyword": "といったら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～といったら, giải thích sắc thái và cấu trúc kết hợp."
+  }
+]

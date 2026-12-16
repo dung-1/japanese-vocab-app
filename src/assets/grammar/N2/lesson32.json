@@ -1,0 +1,35 @@
+[
+  {
+    "id": "N2-L32-G01",
+    "domain": "grammar",
+    "pattern": "条件表現の選択",
+    "meaning": "Lựa chọn mẫu điều kiện phù hợp",
+    "connection": {
+      "formula": "と / ば / たら / なら",
+      "note": "Phân biệt điều kiện tự nhiên/quy luật, điều kiện giả định, sự việc xảy ra trước và lời khuyên theo chủ đề."
+    },
+    "core_nuance": "Đọc ý nghĩa hai vế và thời điểm trước-sau để chọn đúng.",
+    "mnemonic": {
+      "concept": "Trọng tâm 条件表現の選択",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Khi mùa xuân đến, hoa anh đào nở."
+    },
+    "examples": [
+      {
+        "japanese": "春になると、桜が咲く。",
+        "reading": "はるになると、さくらがさく。",
+        "romaji": "Haru ni naru to, sakura ga saku.",
+        "vietnamese": "Khi mùa xuân đến, hoa anh đào nở.",
+        "highlight_keyword": "になると"
+      },
+      {
+        "japanese": "時間があれば、映画を見に行きたい。",
+        "reading": "じかんがあれば、えいがをみにいきたい。",
+        "romaji": "Jikan ga areba, eiga o mi ni ikitai.",
+        "vietnamese": "Nếu có thời gian, tôi muốn đi xem phim.",
+        "highlight_keyword": "あれば"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 条件表現の選択, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

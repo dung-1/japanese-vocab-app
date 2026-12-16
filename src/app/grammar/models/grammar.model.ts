@@ -3,6 +3,7 @@ export interface GrammarExample {
   reading: string;
   vietnamese: string;
   romaji: string;
+  highlight_keyword?: string;
 }
 
 export interface GrammarConnection {

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L02-G01",
+    "domain": "grammar",
+    "pattern": "～最中だ",
+    "meaning": "Đúng lúc đang… thì…",
+    "connection": {
+      "formula": "N + の + 最中に\nVている + 最中に",
+      "note": "Dùng sau danh từ + の hoặc động từ thể ている. Diễn tả một hành động đang diễn ra đúng vào thời điểm một sự việc khác xen vào."
+    },
+    "core_nuance": "Nhấn mạnh hành động đang ở giữa quá trình, thường có một việc ngoài dự kiến xảy ra làm gián đoạn. Khác ～うちに ở chỗ ～最中に tập trung vào đúng thời điểm hành động đang diễn ra.",
+    "mnemonic": {
+      "concept": "Đang ở giữa việc thì có chuyện xen vào",
+      "kanji_link": "最中（さいちゅう） nghĩa là chính giữa, ngay lúc đang diễn ra.",
+      "story": "Đang phỏng vấn thì điện thoại reo. Hãy nhớ hình ảnh một việc đang ở giữa chừng, chưa kết thúc."
+    },
+    "examples": [
+      {
+        "japanese": "会議の最中に、突然停電した。",
+        "reading": "かいぎのさいちゅうに、とつぜんていでんした。",
+        "romaji": "Kaigi no saichū ni, totsuzen teiden shita.",
+        "vietnamese": "Đúng lúc cuộc họp đang diễn ra thì đột nhiên mất điện.",
+        "highlight_keyword": "の最中に"
+      },
+      {
+        "japanese": "料理をしている最中に、友人から電話がかかってきた。",
+        "reading": "りょうりをしているさいちゅうに、ゆうじんからでんわがかかってきた。",
+        "romaji": "Ryōri o shite iru saichū ni, yūjin kara denwa ga kakatte kita.",
+        "vietnamese": "Đúng lúc đang nấu ăn thì bạn gọi điện đến.",
+        "highlight_keyword": "最中に"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu có một hành động đang diễn ra thì sự việc bất ngờ xen vào, dùng Nの最中に hoặc Vている最中に."
+  },
+  {
+    "id": "N2-L02-G02",
+    "domain": "grammar",
+    "pattern": "～うちに",
+    "meaning": "Trong khi còn…; tranh thủ lúc…; dần dần trong quá trình…",
+    "connection": {
+      "formula": "V辞書形 / Vている / Vない + うちに\nイ形容詞 + うちに\nナ形容詞 + な + うちに\nN + の + うちに",
+      "note": "Có hai cách dùng chính: A) làm việc trước khi trạng thái/thời gian hiện tại thay đổi; B) một thay đổi tự nhiên xuất hiện trong lúc tiếp tục một trạng thái hoặc hành động."
+    },
+    "core_nuance": "A thường mang ý tranh thủ, có chủ ý: làm trước khi cơ hội mất đi. B diễn tả biến đổi hoặc nhận ra điều gì đó một cách tự nhiên, không chủ định. Cần dựa vào ngữ cảnh để phân biệt với ～間に.",
+    "mnemonic": {
+      "concept": "Khi cánh cửa cơ hội vẫn còn mở",
+      "kanji_link": "うちに ở đây mang nghĩa trong khoảng thời gian trạng thái vẫn còn duy trì.",
+      "story": "Tranh thủ khi trời còn sáng để đi mua đồ; hoặc xem phim nhiều lần rồi dần dần hiểu tiếng Nhật."
+    },
+    "examples": [
+      {
+        "japanese": "温かいうちに、どうぞ召し上がってください。",
+        "reading": "あたたかいうちに、どうぞめしあがってください。",
+        "romaji": "Atatakai uchi ni, dōzo meshiagatte kudasai.",
+        "vietnamese": "Xin hãy dùng khi món ăn vẫn còn nóng.",
+        "highlight_keyword": "うちに"
+      },
+      {
+        "japanese": "日本で生活しているうちに、日本の習慣が分かってきた。",
+        "reading": "にほんでせいかつしているうちに、にほんのしゅうかんがわかってきた。",
+        "romaji": "Nihon de seikatsu shite iru uchi ni, Nihon no shūkan ga wakatte kita.",
+        "vietnamese": "Trong quá trình sống ở Nhật, tôi dần hiểu các tập quán của Nhật.",
+        "highlight_keyword": "うちに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết hai câu phân biệt hai cách dùng ～うちに: tranh thủ trước khi trạng thái thay đổi và sự thay đổi tự nhiên xảy ra trong quá trình."
+  },
+  {
+    "id": "N2-L02-G03",
+    "domain": "grammar",
+    "pattern": "～ばかりだ・～一方だ",
+    "meaning": "Cứ ngày càng…; chỉ theo chiều hướng…",
+    "connection": {
+      "formula": "V辞書形 + ばかりだ\nV辞書形 + 一方だ（いっぽうだ）",
+      "note": "Theo sau động từ thể từ điển. Diễn tả một xu hướng đang tiếp tục tiến triển theo một chiều."
+    },
+    "core_nuance": "Thường dùng với sự thay đổi không mong muốn hoặc tình hình ngày càng xấu đi như 増える・悪くなる・減る. ～一方だ trung tính hơn và nhấn mạnh xu hướng một chiều; ～ばかりだ thường mang sắc thái đáng lo hoặc tiêu cực hơn.",
+    "mnemonic": {
+      "concept": "Mũi tên chỉ đi một hướng",
+      "kanji_link": "一方（いっぽう） nghĩa là một phía, một chiều.",
+      "story": "Giá cả cứ tăng, tình hình giao thông cứ xấu đi. Đường xu hướng không quay đầu mà tiếp tục theo một hướng."
+    },
+    "examples": [
+      {
+        "japanese": "この町では人口が減る一方だ。",
+        "reading": "このまちではじんこうがへるいっぽうだ。",
+        "romaji": "Kono machi de wa jinkō ga heru ippō da.",
+        "vietnamese": "Ở thị trấn này, dân số cứ giảm dần.",
+        "highlight_keyword": "減る一方だ"
+      },
+      {
+        "japanese": "仕事が増えるばかりで、休む時間がない。",
+        "reading": "しごとがふえるばかりで、やすむじかんがない。",
+        "romaji": "Shigoto ga fueru bakari de, yasumu jikan ga nai.",
+        "vietnamese": "Công việc chỉ ngày càng tăng, chẳng có thời gian nghỉ.",
+        "highlight_keyword": "増えるばかり"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu mô tả một xu hướng tiếp tục theo một chiều, dùng Vるばかりだ hoặc Vる一方だ."
+  },
+  {
+    "id": "N2-L02-G04",
+    "domain": "grammar",
+    "pattern": "～（よ）うとしている",
+    "meaning": "Sắp sửa…; đang định…; đang cố gắng…",
+    "connection": {
+      "formula": "V意向形 + としている",
+      "note": "Dùng thể ý chí của động từ + としている. Tùy ngữ cảnh, diễn tả thời điểm ngay trước khi hành động/thay đổi xảy ra hoặc nỗ lực thực hiện hành động."
+    },
+    "core_nuance": "Khi nói về sự kiện, biến đổi tự nhiên, thường mang nghĩa sắp xảy ra: 桜が咲こうとしている. Với hành động có chủ thể, có thể mang nghĩa đang cố làm hoặc đang định làm. Không nhầm với ～ようと思う chỉ đơn thuần là ý định trong suy nghĩ.",
+    "mnemonic": {
+      "concept": "Đứng ngay trước vạch xuất phát",
+      "kanji_link": "よう là thể ý chí; としている diễn tả đang ở trạng thái hướng tới hành động đó.",
+      "story": "Vận động viên đang chuẩn bị xuất phát hoặc hoa anh đào sắp nở: hành động chưa hoàn tất nhưng đang ở sát thời điểm xảy ra."
+    },
+    "examples": [
+      {
+        "japanese": "電車が駅を出発しようとしている。",
+        "reading": "でんしゃがえきをしゅっぱつしようとしている。",
+        "romaji": "Densha ga eki o shuppatsu shiyō to shite iru.",
+        "vietnamese": "Tàu điện đang chuẩn bị rời ga.",
+        "highlight_keyword": "出発しようとしている"
+      },
+      {
+        "japanese": "彼は重い荷物を一人で運ぼうとしている。",
+        "reading": "かれはおもいにもつをひとりではこぼうとしている。",
+        "romaji": "Kare wa omoi nimotsu o hitori de hakobō to shite iru.",
+        "vietnamese": "Anh ấy đang cố mang hành lý nặng một mình.",
+        "highlight_keyword": "運ぼうとしている"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu dùng ～ようとしている, một câu mang nghĩa sắp xảy ra và một câu mang nghĩa cố gắng thực hiện."
+  },
+  {
+    "id": "N2-L02-G05",
+    "domain": "grammar",
+    "pattern": "～つつある",
+    "meaning": "Đang dần dần…; đang trong quá trình…",
+    "connection": {
+      "formula": "Vます形（bỏ ます） + つつある",
+      "note": "Gắn với gốc động từ thể ます. Chủ yếu dùng trong văn viết, tin tức hoặc cách nói trang trọng để diễn tả một sự thay đổi đang tiến triển."
+    },
+    "core_nuance": "Nhấn mạnh quá trình biến đổi đang diễn ra và chưa hoàn tất. Thường đi với động từ chỉ sự thay đổi như 増える・減る・変わる・回復する. Trang trọng hơn ～ている.",
+    "mnemonic": {
+      "concept": "Biểu đồ đang chuyển động",
+      "kanji_link": "つつ mang nghĩa trong khi/quá trình đang tiếp diễn; ある cho thấy trạng thái đang tồn tại.",
+      "story": "Nhìn biểu đồ dân số đang giảm hoặc nền kinh tế đang phục hồi: thay đổi đã bắt đầu nhưng chưa kết thúc."
+    },
+    "examples": [
+      {
+        "japanese": "日本では高齢化が進みつつある。",
+        "reading": "にほんではこうれいかがすすみつつある。",
+        "romaji": "Nihon de wa kōreika ga susumi tsutsu aru.",
+        "vietnamese": "Ở Nhật Bản, tình trạng già hóa dân số đang tiến triển.",
+        "highlight_keyword": "進みつつある"
+      },
+      {
+        "japanese": "長い不況から、経済は少しずつ回復しつつある。",
+        "reading": "ながいふきょうから、けいざいはすこしずつかいふくしつつある。",
+        "romaji": "Nagai fukyō kara, keizai wa sukoshi zutsu kaifuku shi tsutsu aru.",
+        "vietnamese": "Sau thời kỳ suy thoái kéo dài, nền kinh tế đang dần phục hồi.",
+        "highlight_keyword": "回復しつつある"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết câu văn phong trang trọng mô tả một thay đổi xã hội hoặc kinh tế đang diễn ra, dùng Vます bỏ ます + つつある."
+  },
+  {
+    "id": "N2-L02-G06",
+    "domain": "grammar",
+    "pattern": "～つつ",
+    "meaning": "Vừa… vừa…; trong khi…",
+    "connection": {
+      "formula": "Vます形（bỏ ます） + つつ",
+      "note": "Gắn với gốc động từ thể ます. Hai vế thường có cùng chủ thể và hai hành động diễn ra song song."
+    },
+    "core_nuance": "Diễn tả hai hành động đồng thời, thường dùng trong văn viết hoặc cách nói trang trọng. Có thể mang ý vừa làm A vừa làm B; không dùng tự nhiên cho mọi hành động sinh hoạt thân mật. Phân biệt ～つつある (đang dần thay đổi).",
+    "mnemonic": {
+      "concept": "Hai việc chạy song song",
+      "kanji_link": "つつ có nghĩa trong khi, đồng thời.",
+      "story": "Vừa trò chuyện với hàng xóm vừa lập kế hoạch; hai hoạt động được thực hiện song song."
+    },
+    "examples": [
+      {
+        "japanese": "将来のことを考えつつ、大学で勉強している。",
+        "reading": "しょうらいのことをかんがえつつ、だいがくでべんきょうしている。",
+        "romaji": "Shōrai no koto o kangae tsutsu, daigaku de benkyō shite iru.",
+        "vietnamese": "Vừa suy nghĩ về tương lai, tôi vừa học ở trường đại học.",
+        "highlight_keyword": "考えつつ"
+      },
+      {
+        "japanese": "健康に気をつけつつ、仕事を続けていきたい。",
+        "reading": "けんこうにきをつけつつ、しごとをつづけていきたい。",
+        "romaji": "Kenkō ni ki o tsuke tsutsu, shigoto o tsuzukete ikitai.",
+        "vietnamese": "Tôi muốn vừa chú ý đến sức khỏe vừa tiếp tục công việc.",
+        "highlight_keyword": "気をつけつつ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu có hai hành động cùng chủ thể diễn ra song song, dùng Vます bỏ ます + つつ; phân biệt với つつある."
+  }
+]

@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
-import { GrammarLevelConfig, GrammarService } from '../services/grammar.service';
+import { GrammarLevelConfig, GrammarSectionConfig, GrammarService } from '../services/grammar.service';
 
 @Component({
   selector: 'app-grammar-lesson-selector',
@@ -15,6 +15,8 @@ export class GrammarLessonSelectorComponent implements OnInit {
   selectedLevel = 'N3';
   lessons: number[] = [];
   selectedLesson: number | null = null;
+  sections: GrammarSectionConfig[] = [];
+  selectedSectionId = '';
 
   constructor(private grammarService: GrammarService) {}
 
@@ -25,6 +27,13 @@ export class GrammarLessonSelectorComponent implements OnInit {
 
   onLevelChange(event: Event): void {
     this.selectedLevel = (event.target as HTMLSelectElement).value;
+    this.selectedLesson = null;
+    this.selectedSectionId = '';
+    this.updateLessons();
+  }
+
+  onSectionChange(event: Event): void {
+    this.selectedSectionId = (event.target as HTMLSelectElement).value;
     this.selectedLesson = null;
     this.updateLessons();
   }
@@ -42,9 +51,33 @@ export class GrammarLessonSelectorComponent implements OnInit {
     return this.stats[key]?.lastScore ?? null;
   }
 
+  get selectedSectionDescription(): string {
+    return this.sections.find(section => section.id === this.selectedSectionId)?.description ?? '';
+  }
+
   private updateLessons(): void {
     const cfg = this.levels.find(l => l.level === this.selectedLevel);
-    if (!cfg) { this.lessons = []; return; }
+    if (!cfg) {
+      this.lessons = [];
+      this.sections = [];
+      return;
+    }
+
+    this.sections = cfg.sections ?? [];
+    if (this.sections.length) {
+      if (!this.selectedSectionId || !this.sections.some(s => s.id === this.selectedSectionId)) {
+        this.selectedSectionId = this.sections[0].id;
+      }
+      const section = this.sections.find(s => s.id === this.selectedSectionId);
+      if (!section) { this.lessons = []; return; }
+      this.lessons = Array.from(
+        { length: section.endLesson - section.startLesson + 1 },
+        (_, i) => section.startLesson + i
+      );
+      return;
+    }
+
+    this.selectedSectionId = '';
     this.lessons = Array.from({ length: cfg.lessons }, (_, i) => cfg.startLesson + i);
   }
 }

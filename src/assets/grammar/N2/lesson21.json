@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L21-G01",
+    "domain": "grammar",
+    "pattern": "～ぐらい・～くらい",
+    "meaning": "Đến mức…; khoảng…",
+    "connection": {
+      "formula": "普通形 + くらい / ぐらい",
+      "note": "Nhấn mạnh mức độ bằng một ví dụ điển hình."
+    },
+    "core_nuance": "Nhấn mạnh mức độ bằng một ví dụ điển hình.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ぐらい・～くらい",
+      "kanji_link": "Chú ý cách kết hợp của ～ぐらい・～くらい.",
+      "story": "Tình huống: Câu chuyện của anh ấy thú vị đến mức nghe bao nhiêu lần tôi cũng bật cười."
+    },
+    "examples": [
+      {
+        "japanese": "彼の話は、何度聞いても笑ってしまうくらい面白い。",
+        "reading": "かれのはなしは、なんどきいてもわらってしまうくらいおもしろい。",
+        "romaji": "Kare no hanashi wa, nando kiite mo waratte shimau kurai omoshiroi.",
+        "vietnamese": "Câu chuyện của anh ấy thú vị đến mức nghe bao nhiêu lần tôi cũng bật cười.",
+        "highlight_keyword": "くらい"
+      },
+      {
+        "japanese": "立っていられないくらい疲れている。",
+        "reading": "たっていられないくらいつかれている。",
+        "romaji": "Tatte irarenai kurai tsukarete iru.",
+        "vietnamese": "Tôi mệt đến mức không thể đứng nổi.",
+        "highlight_keyword": "くらい"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ぐらい・～くらい, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L21-G02",
+    "domain": "grammar",
+    "pattern": "～など・～なんか・～なんて",
+    "meaning": "Như là…; cái gọi là…; đến cả…",
+    "connection": {
+      "formula": "N + など / なんか / なんて",
+      "note": "など liệt kê trung tính; なんか/なんて có thể hạ thấp hoặc nhấn mạnh cảm xúc."
+    },
+    "core_nuance": "など liệt kê trung tính; なんか/なんて có thể hạ thấp hoặc nhấn mạnh cảm xúc.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～など・～なんか・～なんて",
+      "kanji_link": "Chú ý cách kết hợp của ～など・～なんか・～なんて.",
+      "story": "Tình huống: Anh ấy làm mọi việc nhà như nấu ăn, dọn dẹp."
+    },
+    "examples": [
+      {
+        "japanese": "彼は料理や掃除など、家事を何でもする。",
+        "reading": "かれはりょうりやそうじなど、かじをなんでもする。",
+        "romaji": "Kare wa ryōri ya sōji nado, kaji o nandemo suru.",
+        "vietnamese": "Anh ấy làm mọi việc nhà như nấu ăn, dọn dẹp.",
+        "highlight_keyword": "など"
+      },
+      {
+        "japanese": "私なんか、まだまだ勉強が足りません。",
+        "reading": "わたしなんか、まだまだべんきょうがたりません。",
+        "romaji": "Watashi nanka, madamada benkyō ga tarimasen.",
+        "vietnamese": "Người như tôi thì vẫn còn phải học nhiều.",
+        "highlight_keyword": "なんか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～など・～なんか・～なんて, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L21-G03",
+    "domain": "grammar",
+    "pattern": "～まで・～までして・～てまで",
+    "meaning": "Đến mức…; thậm chí làm đến…",
+    "connection": {
+      "formula": "N + まで / Vて + まで / Vて + までして",
+      "note": "Nhấn mạnh mức độ cực đoan hoặc hành động vượt giới hạn."
+    },
+    "core_nuance": "Nhấn mạnh mức độ cực đoan hoặc hành động vượt giới hạn.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～まで・～までして・～てまで",
+      "kanji_link": "Chú ý cách kết hợp của ～まで・～までして・～てまで.",
+      "story": "Tình huống: Anh ấy thậm chí thức trắng đêm để hoàn thành báo cáo."
+    },
+    "examples": [
+      {
+        "japanese": "彼は徹夜してまで、レポートを完成させた。",
+        "reading": "かれはてつやしてまで、レポートをかんせいさせた。",
+        "romaji": "Kare wa tetsuya shite made, repōto o kansei saseta.",
+        "vietnamese": "Anh ấy đã thức trắng đêm để hoàn thành báo cáo, thậm chí còn làm đến mức đó.",
+        "highlight_keyword": "徹夜してまで"
+      },
+      {
+        "japanese": "健康を犠牲にしてまで、働く必要はない。",
+        "reading": "けんこうをぎせいにしてまで、はたらくひつようはない。",
+        "romaji": "Kenkō o gisei ni shite made, hataraku hitsuyō wa nai.",
+        "vietnamese": "Không cần phải làm việc đến mức hy sinh sức khỏe.",
+        "highlight_keyword": "してまで"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～まで・～までして・～てまで, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L21-G04",
+    "domain": "grammar",
+    "pattern": "～として～ない",
+    "meaning": "Không… chút nào; chẳng… nào",
+    "connection": {
+      "formula": "数量詞 + として + Vない",
+      "note": "Dùng lượng từ + phủ định để nhấn mạnh không có ngoại lệ."
+    },
+    "core_nuance": "Dùng lượng từ + phủ định để nhấn mạnh không có ngoại lệ.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～として～ない",
+      "kanji_link": "Chú ý cách kết hợp của ～として～ない.",
+      "story": "Tình huống: Ở hội trường không có lấy một người phản đối."
+    },
+    "examples": [
+      {
+        "japanese": "会場には一人として反対する人はいなかった。",
+        "reading": "かいじょうにはひとりとしてはんたいするひとはいなかった。",
+        "romaji": "Kaijō ni wa hitori to shite hantai suru hito wa inakatta.",
+        "vietnamese": "Ở hội trường không có lấy một người phản đối.",
+        "highlight_keyword": "として"
+      },
+      {
+        "japanese": "その説明に納得した人は一人としていない。",
+        "reading": "そのせつめいになっとくしたひとはひとりとしていない。",
+        "romaji": "Sono setsumei ni nattoku shita hito wa hitori to shite inai.",
+        "vietnamese": "Không có lấy một người đồng tình với lời giải thích đó.",
+        "highlight_keyword": "としていない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～として～ない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L21-G05",
+    "domain": "grammar",
+    "pattern": "～さえ",
+    "meaning": "Ngay cả…; chỉ cần… thì…",
+    "connection": {
+      "formula": "N + さえ / Nさえ…ば",
+      "note": "Nhấn mạnh mức tối thiểu hoặc điều bất ngờ đến mức ngay cả…"
+    },
+    "core_nuance": "Nhấn mạnh mức tối thiểu hoặc điều bất ngờ đến mức ngay cả…",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～さえ",
+      "kanji_link": "Chú ý cách kết hợp của ～さえ.",
+      "story": "Tình huống: Chỉ cần có nước thì có thể sống được vài ngày."
+    },
+    "examples": [
+      {
+        "japanese": "水さえあれば、何日かは生きられる。",
+        "reading": "みずさえあれば、なんにちかはいきられる。",
+        "romaji": "Mizu sae areba, nan-nichika wa ikirareru.",
+        "vietnamese": "Chỉ cần có nước thì có thể sống được vài ngày.",
+        "highlight_keyword": "さえあれば"
+      },
+      {
+        "japanese": "彼は自分の名前さえ書けなかった。",
+        "reading": "かれはじぶんのなまえさえかけなかった。",
+        "romaji": "Kare wa jibun no namae sae kakenakatta.",
+        "vietnamese": "Anh ấy đến cả tên mình cũng không viết được.",
+        "highlight_keyword": "さえ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～さえ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L21-G06",
+    "domain": "grammar",
+    "pattern": "～でも",
+    "meaning": "Ngay cả…; dù…; khoảng…",
+    "connection": {
+      "formula": "N + でも",
+      "note": "Tùy ngữ cảnh: ví dụ đại diện, nhượng bộ hoặc đề xuất nhẹ nhàng."
+    },
+    "core_nuance": "Tùy ngữ cảnh: ví dụ đại diện, nhượng bộ hoặc đề xuất nhẹ nhàng.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～でも",
+      "kanji_link": "Chú ý cách kết hợp của ～でも.",
+      "story": "Tình huống: Hãy giải thích sao cho ngay cả trẻ em cũng hiểu."
+    },
+    "examples": [
+      {
+        "japanese": "子どもでも分かる説明をしてください。",
+        "reading": "こどもでもわかるせつめいをしてください。",
+        "romaji": "Kodomo demo wakaru setsumei o shite kudasai.",
+        "vietnamese": "Hãy giải thích sao cho ngay cả trẻ em cũng hiểu.",
+        "highlight_keyword": "でも"
+      },
+      {
+        "japanese": "お茶でも飲みながら、ゆっくり話しましょう。",
+        "reading": "おちゃでものみながら、ゆっくりはなしましょう。",
+        "romaji": "Ocha demo nominagara, yukkuri hanashimashō.",
+        "vietnamese": "Chúng ta vừa uống trà hay gì đó vừa nói chuyện thong thả nhé.",
+        "highlight_keyword": "でも"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～でも, giải thích cấu trúc và sắc thái."
+  }
+]

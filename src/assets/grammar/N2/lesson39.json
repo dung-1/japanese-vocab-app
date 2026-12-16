@@ -1,0 +1,68 @@
+[
+  {
+    "id": "N2-L39-G01",
+    "domain": "grammar",
+    "pattern": "順接・逆接・添加",
+    "meaning": "Liên từ chỉ tiếp nối, tương phản và bổ sung",
+    "connection": {
+      "formula": "だから / そのため / しかし / それに / また",
+      "note": "Chọn liên từ theo quan hệ logic giữa hai câu/đoạn."
+    },
+    "core_nuance": "Đọc quan hệ ý nghĩa chứ không chọn chỉ vì từ vựng giống nhau.",
+    "mnemonic": {
+      "concept": "Trọng tâm 順接・逆接・添加",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Trời mưa. Vì vậy trận đấu đã bị hủy."
+    },
+    "examples": [
+      {
+        "japanese": "雨が降っていた。そのため、試合は中止になった。",
+        "reading": "あめがふっていた。そのため、しあいはちゅうしになった。",
+        "romaji": "Ame ga futte ita. Sono tame, shiai wa chūshi ni natta.",
+        "vietnamese": "Trời mưa. Vì vậy trận đấu đã bị hủy.",
+        "highlight_keyword": "そのため"
+      },
+      {
+        "japanese": "この店は安い。それに、駅から近い。",
+        "reading": "このみせはやすい。それに、えきからちかい。",
+        "romaji": "Kono mise wa yasui. Sore ni, eki kara chikai.",
+        "vietnamese": "Cửa hàng này rẻ. Hơn nữa, còn gần ga.",
+        "highlight_keyword": "それに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 順接・逆接・添加, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L39-G02",
+    "domain": "grammar",
+    "pattern": "言い換え・要約",
+    "meaning": "Liên từ diễn giải và tóm tắt",
+    "connection": {
+      "formula": "つまり / すなわち / 要するに",
+      "note": "Dùng để diễn đạt lại hoặc tóm tắt nội dung trước bằng cách ngắn gọn hơn."
+    },
+    "core_nuance": "Phần sau phải giữ ý chính của phần trước, không đưa thông tin trái ngược.",
+    "mnemonic": {
+      "concept": "Trọng tâm 言い換え・要約",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Anh ấy là bác sĩ. Nói cách khác, anh ấy làm công việc chữa bệnh."
+    },
+    "examples": [
+      {
+        "japanese": "彼は医者だ。つまり、病気を治す仕事をしている。",
+        "reading": "かれはいしゃだ。つまり、びょうきをなおすしごとをしている。",
+        "romaji": "Kare wa isha da. Tsumari, byōki o naosu shigoto o shite iru.",
+        "vietnamese": "Anh ấy là bác sĩ. Nói cách khác, anh ấy làm công việc chữa bệnh.",
+        "highlight_keyword": "つまり"
+      },
+      {
+        "japanese": "試験は来月だ。要するに、準備する時間はあまりない。",
+        "reading": "しけんはらいげつだ。ようするに、じゅんびするじかんはあまりない。",
+        "romaji": "Shiken wa raigetsu da. Yō suru ni, junbi suru jikan wa amari nai.",
+        "vietnamese": "Kỳ thi vào tháng sau. Tóm lại, không còn nhiều thời gian chuẩn bị.",
+        "highlight_keyword": "要するに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 言い換え・要約, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

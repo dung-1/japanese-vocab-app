@@ -49,3 +49,31 @@
   border-color: #9f7aea;
   box-shadow: 0 0 0 3px rgba(159, 122, 234, 0.18);
 }
+
+
+.section-description {
+  max-width: 280px;
+  color: #718096;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+@media (max-width: 600px) {
+  .selector-row {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 12px;
+  }
+
+  .selector-group {
+    width: 100%;
+  }
+
+  .selector-group select {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+  }
+}

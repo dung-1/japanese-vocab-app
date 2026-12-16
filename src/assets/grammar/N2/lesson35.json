@@ -1,0 +1,101 @@
+[
+  {
+    "id": "N2-L35-G01",
+    "domain": "grammar",
+    "pattern": "受身形",
+    "meaning": "Thể bị động",
+    "connection": {
+      "formula": "V受身形",
+      "note": "Đưa đối tượng chịu tác động lên làm chủ đề/chủ ngữ."
+    },
+    "core_nuance": "Trong văn bản, bị động có thể nhấn mạnh sự việc thay vì người thực hiện.",
+    "mnemonic": {
+      "concept": "Trọng tâm 受身形",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Ngôi chùa này được xây dựng cách đây một nghìn năm."
+    },
+    "examples": [
+      {
+        "japanese": "この寺は千年前に建てられた。",
+        "reading": "このてらはせんねんまえにたてられた。",
+        "romaji": "Kono tera wa sennen mae ni taterareta.",
+        "vietnamese": "Ngôi chùa này được xây dựng cách đây một nghìn năm.",
+        "highlight_keyword": "建てられた"
+      },
+      {
+        "japanese": "私は先生に褒められた。",
+        "reading": "わたしはせんせいにほめられた。",
+        "romaji": "Watashi wa sensei ni homerareta.",
+        "vietnamese": "Tôi được giáo viên khen.",
+        "highlight_keyword": "褒められた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 受身形, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L35-G02",
+    "domain": "grammar",
+    "pattern": "使役形",
+    "meaning": "Thể sai khiến",
+    "connection": {
+      "formula": "V使役形",
+      "note": "Diễn tả chủ thể khiến/cho phép người khác thực hiện hành động."
+    },
+    "core_nuance": "Chú ý trợ từ và sắc thái ép buộc/cho phép tùy ngữ cảnh.",
+    "mnemonic": {
+      "concept": "Trọng tâm 使役形",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Mẹ bắt/cho con ăn rau."
+    },
+    "examples": [
+      {
+        "japanese": "母は子どもに野菜を食べさせた。",
+        "reading": "はははこどもにやさいをたべさせた。",
+        "romaji": "Haha wa kodomo ni yasai o tabesaseta.",
+        "vietnamese": "Mẹ bắt/cho con ăn rau.",
+        "highlight_keyword": "食べさせた"
+      },
+      {
+        "japanese": "先生は学生を自由に発表させた。",
+        "reading": "せんせいはがくせいをじゆうにはっぴょうさせた。",
+        "romaji": "Sensei wa gakusei o jiyū ni happyō saseta.",
+        "vietnamese": "Giáo viên cho sinh viên tự do phát biểu.",
+        "highlight_keyword": "発表させた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 使役形, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L35-G03",
+    "domain": "grammar",
+    "pattern": "使役受身形",
+    "meaning": "Thể bị động sai khiến",
+    "connection": {
+      "formula": "V使役受身形",
+      "note": "Diễn tả bị buộc phải làm điều gì đó."
+    },
+    "core_nuance": "Thường thể hiện sự miễn cưỡng hoặc không tự nguyện.",
+    "mnemonic": {
+      "concept": "Trọng tâm 使役受身形",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Ngày nào tôi cũng bị mẹ bắt dọn phòng."
+    },
+    "examples": [
+      {
+        "japanese": "私は毎日、母に部屋を掃除させられた。",
+        "reading": "わたしはまいにち、ははにへやをそうじさせられた。",
+        "romaji": "Watashi wa mainichi, haha ni heya o sōji saserareta.",
+        "vietnamese": "Ngày nào tôi cũng bị mẹ bắt dọn phòng.",
+        "highlight_keyword": "掃除させられた"
+      },
+      {
+        "japanese": "彼は上司に残業させられた。",
+        "reading": "かれはじょうしにざんぎょうさせられた。",
+        "romaji": "Kare wa jōshi ni zangyō saserareta.",
+        "vietnamese": "Anh ấy bị cấp trên bắt làm thêm giờ.",
+        "highlight_keyword": "残業させられた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 使役受身形, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

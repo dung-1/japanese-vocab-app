@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L18-G01",
+    "domain": "grammar",
+    "pattern": "～がたい",
+    "meaning": "Khó mà… (khó chấp nhận/khó thực hiện)",
+    "connection": {
+      "formula": "Vます bỏ ます + がたい",
+      "note": "Khó thực hiện về mặt tâm lý/đánh giá, thường do không thể chấp nhận hoặc tin được."
+    },
+    "core_nuance": "Trang trọng, thường đi với 理解する・信じる・許す・想像する.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～がたい",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～がたい.",
+      "story": "Tình huống ghi nhớ: Lời giải thích của anh ấy thật khó hiểu/khó chấp nhận."
+    },
+    "examples": [
+      {
+        "japanese": "彼の説明は理解しがたい。",
+        "reading": "かれのせつめいはりかいしがたい。",
+        "romaji": "Kare no setsumei wa rikai shi-gatai.",
+        "vietnamese": "Lời giải thích của anh ấy thật khó hiểu/khó chấp nhận.",
+        "highlight_keyword": "しがたい"
+      },
+      {
+        "japanese": "その事故は忘れがたい経験となった。",
+        "reading": "そのじこはわすれがたいけいけんとなった。",
+        "romaji": "Sono jiko wa wasure-gatai keiken to natta.",
+        "vietnamese": "Vụ tai nạn đó đã trở thành trải nghiệm khó quên.",
+        "highlight_keyword": "がたい"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～がたい; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L18-G02",
+    "domain": "grammar",
+    "pattern": "～わけにはいかない・～わけにもいかない",
+    "meaning": "Không thể… vì trách nhiệm/đạo lý",
+    "connection": {
+      "formula": "Vる / Vない + わけにはいかない",
+      "note": "Không thể làm/không thể không làm vì hoàn cảnh, trách nhiệm hoặc lẽ xã hội."
+    },
+    "core_nuance": "Khác khả năng vật lý; đây là sự không thể về mặt trách nhiệm/đạo lý.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～わけにはいかない・～わけにもいかない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～わけにはいかない・～わけにもいかない.",
+      "story": "Tình huống ghi nhớ: Vì là cuộc họp quan trọng nên tôi không thể nghỉ."
+    },
+    "examples": [
+      {
+        "japanese": "大事な会議なので、休むわけにはいかない。",
+        "reading": "だいじなかいぎなので、やすむわけにはいかない。",
+        "romaji": "Daiji na kaigi na node, yasumu wake ni wa ikanai.",
+        "vietnamese": "Vì là cuộc họp quan trọng nên tôi không thể nghỉ.",
+        "highlight_keyword": "わけにはいかない"
+      },
+      {
+        "japanese": "困っている友人を見捨てるわけにもいかない。",
+        "reading": "こまっているゆうじんをみすてるわけにもいかない。",
+        "romaji": "Komatte iru yūjin o misuteru wake ni mo ikanai.",
+        "vietnamese": "Tôi cũng không thể bỏ mặc người bạn đang gặp khó khăn.",
+        "highlight_keyword": "わけにもいかない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～わけにはいかない・～わけにもいかない; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L18-G03",
+    "domain": "grammar",
+    "pattern": "～かねる",
+    "meaning": "Khó có thể…; không thể (lịch sự)",
+    "connection": {
+      "formula": "Vます bỏ ます + かねる",
+      "note": "Cách từ chối/diễn đạt không thể thực hiện một việc một cách lịch sự."
+    },
+    "core_nuance": "Thường dùng trong dịch vụ, công việc; lịch sự hơn できない.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～かねる",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～かねる.",
+      "story": "Tình huống ghi nhớ: Chúng tôi khó có thể trả lời câu hỏi đó."
+    },
+    "examples": [
+      {
+        "japanese": "そのご質問にはお答えしかねます。",
+        "reading": "そのごしつもんにはおこたえしかねます。",
+        "romaji": "Sono goshitsumon ni wa okotae shikanemasu.",
+        "vietnamese": "Chúng tôi khó có thể trả lời câu hỏi đó.",
+        "highlight_keyword": "しかねます"
+      },
+      {
+        "japanese": "個人情報なので、詳しくお話ししかねます。",
+        "reading": "こじんじょうほうなので、くわしくおはなししかねます。",
+        "romaji": "Kojin jōhō na node, kuwashiku ohanashi shikanemasu.",
+        "vietnamese": "Vì là thông tin cá nhân nên tôi không thể nói chi tiết.",
+        "highlight_keyword": "しかねます"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～かねる; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L18-G04",
+    "domain": "grammar",
+    "pattern": "～ようがない",
+    "meaning": "Không có cách nào để…",
+    "connection": {
+      "formula": "Vます bỏ ます + ようがない",
+      "note": "Không có phương pháp/cách thức để thực hiện hành động."
+    },
+    "core_nuance": "Nhấn mạnh không có cách giải quyết, không phải không có khả năng.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ようがない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ようがない.",
+      "story": "Tình huống ghi nhớ: Vì không biết địa chỉ liên lạc nên chẳng có cách nào liên hệ."
+    },
+    "examples": [
+      {
+        "japanese": "連絡先が分からないので、連絡しようがない。",
+        "reading": "れんらくさきがわからないので、れんらくしようがない。",
+        "romaji": "Renrakusaki ga wakaranai node, renraku shiyō ga nai.",
+        "vietnamese": "Vì không biết địa chỉ liên lạc nên chẳng có cách nào liên hệ.",
+        "highlight_keyword": "しようがない"
+      },
+      {
+        "japanese": "証拠がない以上、確かめようがない。",
+        "reading": "しょうこがないいじょう、たしかめようがない。",
+        "romaji": "Shōko ga nai ijō, tashikameyō ga nai.",
+        "vietnamese": "Một khi không có bằng chứng thì chẳng có cách nào xác minh.",
+        "highlight_keyword": "ようがない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ようがない; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L18-G05",
+    "domain": "grammar",
+    "pattern": "～どころではない",
+    "meaning": "Không phải lúc/không có tâm trí để…",
+    "connection": {
+      "formula": "N / Vる + どころではない",
+      "note": "Hoàn cảnh quá bận/rối/nghiêm trọng nên không thể nghĩ đến việc đó."
+    },
+    "core_nuance": "Nhấn mạnh tình huống không cho phép thực hiện.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～どころではない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～どころではない.",
+      "story": "Tình huống ghi nhớ: Công việc quá nhiều nên chẳng có thời gian đi du lịch."
+    },
+    "examples": [
+      {
+        "japanese": "仕事が多すぎて、旅行どころではない。",
+        "reading": "しごとがおおすぎて、りょこうどころではない。",
+        "romaji": "Shigoto ga ōsugite, ryokō dokoro de wa nai.",
+        "vietnamese": "Công việc quá nhiều nên chẳng có thời gian đi du lịch.",
+        "highlight_keyword": "どころではない"
+      },
+      {
+        "japanese": "事故の後は、冗談を言っているどころではなかった。",
+        "reading": "じこのあとは、じょうだんをいっているどころではなかった。",
+        "romaji": "Jiko no ato wa, jōdan o itte iru dokoro de wa nakatta.",
+        "vietnamese": "Sau tai nạn, chẳng phải lúc để đùa giỡn.",
+        "highlight_keyword": "どころではなかった"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～どころではない; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L18-G06",
+    "domain": "grammar",
+    "pattern": "～得る／～得ない",
+    "meaning": "Có thể… / không thể…",
+    "connection": {
+      "formula": "Vます bỏ ます + 得る（うる・える） / 得ない",
+      "note": "Chỉ khả năng có thể xảy ra hoặc không thể xảy ra."
+    },
+    "core_nuance": "Văn viết/trang trọng; 得る đọc là うる hoặc える tùy từ.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～得る／～得ない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～得る／～得ない.",
+      "story": "Tình huống ghi nhớ: Vấn đề này có thể xảy ra với bất kỳ ai."
+    },
+    "examples": [
+      {
+        "japanese": "この問題は誰にでも起こり得る。",
+        "reading": "このもんだいはだれにでもおこりうる。",
+        "romaji": "Kono mondai wa dare ni demo okoriuru.",
+        "vietnamese": "Vấn đề này có thể xảy ra với bất kỳ ai.",
+        "highlight_keyword": "起こり得る"
+      },
+      {
+        "japanese": "そんな間違いは十分にあり得る。",
+        "reading": "そんなまちがいはじゅうぶんにありえる。",
+        "romaji": "Sonna machigai wa jūbun ni arieru.",
+        "vietnamese": "Sai lầm như vậy hoàn toàn có thể xảy ra.",
+        "highlight_keyword": "あり得る"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～得る／～得ない; nêu cấu trúc và phân biệt sắc thái."
+  }
+]

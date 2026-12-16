@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L09-G01",
+    "domain": "grammar",
+    "pattern": "～につれて",
+    "meaning": "Càng… càng…; cùng với…",
+    "connection": {
+      "formula": "Vる / N + につれて",
+      "note": "Khi A thay đổi thì B cũng thay đổi theo."
+    },
+    "core_nuance": "Hai sự thay đổi có liên hệ; thường không dùng cho ý chí/yêu cầu.",
+    "mnemonic": {
+      "concept": "Hai đường cùng thay đổi",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～につれて.",
+      "story": "Càng học nhiều, khả năng nghe càng tốt."
+    },
+    "examples": [
+      {
+        "japanese": "日本語が上達するにつれて、会話が楽しくなった。",
+        "reading": "にほんごがじょうたつするにつれて、かいわがたのしくなった。",
+        "romaji": "Nihongo ga jōtatsu suru ni tsurete, kaiwa ga tanoshiku natta.",
+        "vietnamese": "Càng tiến bộ tiếng Nhật, tôi càng thấy hội thoại thú vị.",
+        "highlight_keyword": "につれて"
+      },
+      {
+        "japanese": "年を取るにつれて、体力が落ちてきた。",
+        "reading": "としをとるにつれて、たいりょくがおちてきた。",
+        "romaji": "Toshi o toru ni tsurete, tairyoku ga ochite kita.",
+        "vietnamese": "Càng có tuổi, thể lực càng giảm.",
+        "highlight_keyword": "につれて"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～につれて; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L09-G02",
+    "domain": "grammar",
+    "pattern": "～にしたがって",
+    "meaning": "Theo…; càng… càng…",
+    "connection": {
+      "formula": "Vる / N + にしたがって",
+      "note": "Chỉ sự thay đổi đồng thời hoặc hành động tuân theo chỉ dẫn/quy luật."
+    },
+    "core_nuance": "Có hai nghĩa: biến đổi tương ứng và làm theo quy tắc/chỉ dẫn.",
+    "mnemonic": {
+      "concept": "Theo quy luật",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～にしたがって.",
+      "story": "Khi trời tối dần, nhiệt độ cũng giảm."
+    },
+    "examples": [
+      {
+        "japanese": "暗くなるにしたがって、気温も下がってきた。",
+        "reading": "くらくなるにしたがって、きおんもさがってきた。",
+        "romaji": "Kuraku naru ni shitagatte, kion mo sagatte kita.",
+        "vietnamese": "Khi trời tối dần, nhiệt độ cũng giảm xuống.",
+        "highlight_keyword": "にしたがって"
+      },
+      {
+        "japanese": "説明書にしたがって、機械を操作してください。",
+        "reading": "せつめいしょにしたがって、きかいをそうさしてください。",
+        "romaji": "Setsumeisho ni shitagatte, kikai o sōsa shite kudasai.",
+        "vietnamese": "Hãy vận hành máy theo sách hướng dẫn.",
+        "highlight_keyword": "にしたがって"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～にしたがって; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L09-G03",
+    "domain": "grammar",
+    "pattern": "～とともに",
+    "meaning": "Cùng với…; đồng thời…",
+    "connection": {
+      "formula": "Vる / N + とともに",
+      "note": "Diễn tả hai sự việc xảy ra cùng lúc hoặc một thay đổi kéo theo thay đổi khác."
+    },
+    "core_nuance": "Có thể chỉ đồng thời về thời gian hoặc quan hệ biến đổi.",
+    "mnemonic": {
+      "concept": "Hai việc đồng hành",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～とともに.",
+      "story": "Cùng với sự phát triển công nghệ, cuộc sống thay đổi."
+    },
+    "examples": [
+      {
+        "japanese": "技術の進歩とともに、生活も便利になった。",
+        "reading": "ぎじゅつのしんぽとともに、せいかつもべんりになった。",
+        "romaji": "Gijutsu no shinpo to tomo ni, seikatsu mo benri ni natta.",
+        "vietnamese": "Cùng với sự tiến bộ của công nghệ, cuộc sống cũng trở nên tiện lợi.",
+        "highlight_keyword": "とともに"
+      },
+      {
+        "japanese": "卒業するとともに、会社で働き始めた。",
+        "reading": "そつぎょうするとともに、かいしゃではたらきはじめた。",
+        "romaji": "Sotsugyō suru to tomo ni, kaisha de hataraki hajimeta.",
+        "vietnamese": "Ngay khi tốt nghiệp, tôi bắt đầu làm việc tại công ty.",
+        "highlight_keyword": "とともに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～とともに; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L09-G04",
+    "domain": "grammar",
+    "pattern": "～次第だ",
+    "meaning": "Do…; tùy thuộc vào…",
+    "connection": {
+      "formula": "N + 次第だ / 次第で",
+      "note": "Kết quả phụ thuộc vào yếu tố được nêu."
+    },
+    "core_nuance": "次第で nhấn mạnh điều kiện quyết định kết quả.",
+    "mnemonic": {
+      "concept": "Kết quả tùy điều kiện",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～次第だ.",
+      "story": "Thành công hay không phụ thuộc vào nỗ lực."
+    },
+    "examples": [
+      {
+        "japanese": "成功するかどうかは、努力次第だ。",
+        "reading": "せいこうするかどうかは、どりょくしだいだ。",
+        "romaji": "Seikō suru ka dō ka wa, doryoku shidai da.",
+        "vietnamese": "Thành công hay không là tùy vào nỗ lực.",
+        "highlight_keyword": "次第だ"
+      },
+      {
+        "japanese": "結果は準備次第で変わる。",
+        "reading": "けっかはじゅんびしだいでかわる。",
+        "romaji": "Kekka wa junbi shidai de kawaru.",
+        "vietnamese": "Kết quả sẽ thay đổi tùy vào sự chuẩn bị.",
+        "highlight_keyword": "次第で"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～次第だ; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L09-G05",
+    "domain": "grammar",
+    "pattern": "～に応じて",
+    "meaning": "Tùy theo…; tương ứng với…",
+    "connection": {
+      "formula": "N + に応じて / に応じた + N",
+      "note": "Thay đổi hoặc xử lý phù hợp với điều kiện, mức độ, nhu cầu."
+    },
+    "core_nuance": "Nhấn mạnh sự điều chỉnh linh hoạt theo đối tượng/điều kiện.",
+    "mnemonic": {
+      "concept": "Điều chỉnh phù hợp",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に応じて.",
+      "story": "Phí thay đổi tùy theo khoảng cách."
+    },
+    "examples": [
+      {
+        "japanese": "収入に応じて、税金を払う必要がある。",
+        "reading": "しゅうにゅうにおうじて、ぜいきんをはらうひつようがある。",
+        "romaji": "Shūnyū ni ōjite, zeikin o harau hitsuyō ga aru.",
+        "vietnamese": "Cần nộp thuế tùy theo thu nhập.",
+        "highlight_keyword": "に応じて"
+      },
+      {
+        "japanese": "経験に応じた仕事を任せます。",
+        "reading": "けいけんにおうじたしごとをまかせます。",
+        "romaji": "Keiken ni ōjita shigoto o makasemasu.",
+        "vietnamese": "Chúng tôi sẽ giao công việc phù hợp với kinh nghiệm.",
+        "highlight_keyword": "に応じた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に応じて; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

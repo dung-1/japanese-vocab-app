@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L17-G01",
+    "domain": "grammar",
+    "pattern": "～ことだし",
+    "meaning": "Vì… nên… (nhân tiện/đã có lý do)",
+    "connection": {
+      "formula": "普通形 + ことだし",
+      "note": "Nêu một lý do trong số các lý do để đưa ra quyết định/đề xuất."
+    },
+    "core_nuance": "Thường dùng trong hội thoại khi có lý do thuận tiện.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ことだし",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ことだし.",
+      "story": "Tình huống ghi nhớ: Thời tiết cũng đẹp, hay là đi dạo nhé."
+    },
+    "examples": [
+      {
+        "japanese": "天気もいいことだし、散歩に行こう。",
+        "reading": "てんきもいいことだし、さんぽにいこう。",
+        "romaji": "Tenki mo ii koto da shi, sanpo ni ikō.",
+        "vietnamese": "Thời tiết cũng đẹp, hay là đi dạo nhé.",
+        "highlight_keyword": "ことだし"
+      },
+      {
+        "japanese": "みんな集まったことだし、会議を始めましょう。",
+        "reading": "みんなあつまったことだし、かいぎをはじめましょう。",
+        "romaji": "Minna atsumatta koto da shi, kaigi o hajimemashō.",
+        "vietnamese": "Mọi người đã tập trung đông đủ rồi, chúng ta bắt đầu họp nhé.",
+        "highlight_keyword": "ことだし"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ことだし; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L17-G02",
+    "domain": "grammar",
+    "pattern": "～のことだから",
+    "meaning": "Vì là người… nên chắc…",
+    "connection": {
+      "formula": "N + のことだから",
+      "note": "Dựa trên tính cách/thói quen đã biết của ai đó để dự đoán."
+    },
+    "core_nuance": "Thường nói về người quen, hàm ý người nói hiểu rõ họ.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～のことだから",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～のことだから.",
+      "story": "Tình huống ghi nhớ: Vì là người nghiêm túc như anh ấy nên chắc sẽ giữ lời hứa."
+    },
+    "examples": [
+      {
+        "japanese": "まじめな彼のことだから、約束を守るだろう。",
+        "reading": "まじめなかれのことだから、やくそくをまもるだろう。",
+        "romaji": "Majime na kare no koto dakara, yakusoku o mamoru darō.",
+        "vietnamese": "Vì là người nghiêm túc như anh ấy nên chắc sẽ giữ lời hứa.",
+        "highlight_keyword": "のことだから"
+      },
+      {
+        "japanese": "心配性の母のことだから、もう駅に着いているか確認したはずだ。",
+        "reading": "しんぱいしょうのははのことだから、もうえきについているかかくにんしたはずだ。",
+        "romaji": "Shinpaishō no haha no koto dakara, mō eki ni tsuite iru ka kakunin shita hazu da.",
+        "vietnamese": "Vì mẹ vốn hay lo nên chắc đã kiểm tra xem tôi đến ga chưa.",
+        "highlight_keyword": "のことだから"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～のことだから; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L17-G03",
+    "domain": "grammar",
+    "pattern": "～だけに",
+    "meaning": "Chính vì… nên càng…",
+    "connection": {
+      "formula": "普通形 + だけに\nN / ナ形 + な + だけに",
+      "note": "Nguyên nhân có mức độ/đặc điểm đặc biệt nên kết quả càng dễ hiểu hoặc càng đáng chú ý."
+    },
+    "core_nuance": "Có thể dẫn đến kết quả tốt hoặc xấu; nhấn mạnh quan hệ tương xứng.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～だけに",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～だけに.",
+      "story": "Tình huống ghi nhớ: Chính vì đã kỳ vọng nên tôi càng thất vọng khi nghe kết quả."
+    },
+    "examples": [
+      {
+        "japanese": "期待していただけに、結果を聞いてがっかりした。",
+        "reading": "きたいしていただけに、けっかをきいてがっかりした。",
+        "romaji": "Kitai shite ita dake ni, kekka o kiite gakkari shita.",
+        "vietnamese": "Chính vì đã kỳ vọng nên tôi càng thất vọng khi nghe kết quả.",
+        "highlight_keyword": "だけに"
+      },
+      {
+        "japanese": "有名な店だけに、料理の質が高い。",
+        "reading": "ゆうめいなみせだけに、りょうりのしつがたかい。",
+        "romaji": "Yūmei na mise dake ni, ryōri no shitsu ga takai.",
+        "vietnamese": "Chính vì là nhà hàng nổi tiếng nên chất lượng món ăn cao.",
+        "highlight_keyword": "だけに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～だけに; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L17-G04",
+    "domain": "grammar",
+    "pattern": "～ばかりに",
+    "meaning": "Chỉ vì… mà (dẫn đến kết quả xấu)",
+    "connection": {
+      "formula": "普通形 + ばかりに",
+      "note": "Một nguyên nhân nhỏ nhưng dẫn đến kết quả đáng tiếc."
+    },
+    "core_nuance": "Thường dùng khi người nói hối tiếc/than phiền về kết quả tiêu cực.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ばかりに",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ばかりに.",
+      "story": "Tình huống ghi nhớ: Chỉ vì nói thừa một câu mà tôi đã bị hiểu lầm."
+    },
+    "examples": [
+      {
+        "japanese": "一言余計なことを言ったばかりに、誤解されてしまった。",
+        "reading": "ひとことよけいなことをいったばかりに、ごかいされてしまった。",
+        "romaji": "Hitokoto yokei na koto o itta bakari ni, gokai sarete shimatta.",
+        "vietnamese": "Chỉ vì nói thừa một câu mà tôi đã bị hiểu lầm.",
+        "highlight_keyword": "ばかりに"
+      },
+      {
+        "japanese": "道を間違えたばかりに、約束の時間に遅れた。",
+        "reading": "みちをまちがえたばかりに、やくそくのじかんにおくれた。",
+        "romaji": "Michi o machigaeta bakari ni, yakusoku no jikan ni okureta.",
+        "vietnamese": "Chỉ vì đi nhầm đường mà tôi đã trễ giờ hẹn.",
+        "highlight_keyword": "ばかりに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ばかりに; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L17-G05",
+    "domain": "grammar",
+    "pattern": "～からには・～以上（は）・～上は",
+    "meaning": "Một khi đã… thì…; đã… thì phải…",
+    "connection": {
+      "formula": "普通形 + からには / 以上（は） / 上は",
+      "note": "Khi điều kiện/sự việc đã được xác lập thì kéo theo quyết tâm, trách nhiệm hoặc kết luận."
+    },
+    "core_nuance": "からには và 上は thường nhấn ý chí; 以上は nhấn trách nhiệm/lẽ đương nhiên.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～からには・～以上（は）・～上は",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～からには・～以上（は）・～上は.",
+      "story": "Tình huống ghi nhớ: Một khi đã nhận thì tôi sẽ chịu trách nhiệm đến cùng."
+    },
+    "examples": [
+      {
+        "japanese": "引き受けたからには、最後まで責任を持ちます。",
+        "reading": "ひきうけたからには、さいごまでせきにんをもちます。",
+        "romaji": "Hikiuketa kara ni wa, saigo made sekinin o mochimasu.",
+        "vietnamese": "Một khi đã nhận thì tôi sẽ chịu trách nhiệm đến cùng.",
+        "highlight_keyword": "からには"
+      },
+      {
+        "japanese": "約束した以上、守らなければならない。",
+        "reading": "やくそくしたいじょう、まもらなければならない。",
+        "romaji": "Yakusoku shita ijō, mamoranakereba naranai.",
+        "vietnamese": "Một khi đã hứa thì phải giữ lời.",
+        "highlight_keyword": "以上"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～からには・～以上（は）・～上は; nêu cấu trúc và phân biệt sắc thái."
+  }
+]

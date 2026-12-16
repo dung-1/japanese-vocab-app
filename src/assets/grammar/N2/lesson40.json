@@ -1,0 +1,68 @@
+[
+  {
+    "id": "N2-L40-G01",
+    "domain": "grammar",
+    "pattern": "省略",
+    "meaning": "Lược bỏ thành phần đã rõ trong ngữ cảnh",
+    "connection": {
+      "formula": "既出の主語・目的語・述語を省略",
+      "note": "Tiếng Nhật thường lược chủ ngữ hoặc thành phần đã biết để tránh lặp."
+    },
+    "core_nuance": "Khi đọc, khôi phục chủ thể/đối tượng từ câu trước thay vì hiểu là thiếu thông tin.",
+    "mnemonic": {
+      "concept": "Trọng tâm 省略",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Tôi đã đến Tokyo. Ở đó tôi gặp bạn."
+    },
+    "examples": [
+      {
+        "japanese": "私は東京へ行きました。そこで友達に会いました。",
+        "reading": "わたしはとうきょうへいきました。そこでともだちにあいました。",
+        "romaji": "Watashi wa Tōkyō e ikimashita. Soko de tomodachi ni aimashita.",
+        "vietnamese": "Tôi đã đến Tokyo. Ở đó tôi gặp bạn.",
+        "highlight_keyword": "友達に会いました"
+      },
+      {
+        "japanese": "田中さんは学生です。毎日日本語を勉強しています。",
+        "reading": "たなかさんはがくせいです。まいにちにほんごをべんきょうしています。",
+        "romaji": "Tanaka-san wa gakusei desu. Mainichi Nihongo o benkyō shite imasu.",
+        "vietnamese": "Anh Tanaka là sinh viên. (Anh ấy) học tiếng Nhật mỗi ngày.",
+        "highlight_keyword": "勉強しています"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 省略, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L40-G02",
+    "domain": "grammar",
+    "pattern": "繰り返し・言い換え",
+    "meaning": "Nhận diện lặp từ và cách diễn đạt lại",
+    "connection": {
+      "formula": "同じ語の反復 / 指示語 / 類義表現",
+      "note": "Tác giả có thể lặp từ khóa hoặc dùng từ đồng nghĩa/chỉ định để duy trì mạch văn."
+    },
+    "core_nuance": "Tìm từ khóa được lặp lại và xác định quan hệ tham chiếu giữa các câu.",
+    "mnemonic": {
+      "concept": "Trọng tâm 繰り返し・言い換え",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Bảo vệ môi trường rất quan trọng. Vì mục tiêu đó, chúng ta muốn bắt đầu từ những việc có thể làm."
+    },
+    "examples": [
+      {
+        "japanese": "環境を守ることは大切だ。そのために、私たちはできることを始めたい。",
+        "reading": "かんきょうをまもることはたいせつだ。そのために、わたしたちはできることをはじめたい。",
+        "romaji": "Kankyō o mamoru koto wa taisetsu da. Sono tame ni, watashitachi wa dekiru koto o hajimetai.",
+        "vietnamese": "Bảo vệ môi trường rất quan trọng. Vì mục tiêu đó, chúng ta muốn bắt đầu từ những việc có thể làm.",
+        "highlight_keyword": "そのために"
+      },
+      {
+        "japanese": "日本語を学ぶ理由は人それぞれだ。学習の目的も異なっている。",
+        "reading": "にほんごをまなぶりゆうはひとそれぞれだ。がくしゅうのもくてきもことなっている。",
+        "romaji": "Nihongo o manabu riyū wa hito sorezore da. Gakushū no mokuteki mo kotonatte iru.",
+        "vietnamese": "Lý do học tiếng Nhật khác nhau ở mỗi người. Mục đích học tập cũng khác nhau.",
+        "highlight_keyword": "学習の目的"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 繰り返し・言い換え, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

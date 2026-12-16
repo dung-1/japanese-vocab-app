@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L23-G01",
+    "domain": "grammar",
+    "pattern": "～ものだ",
+    "meaning": "Vốn dĩ…; thật là…; thường…",
+    "connection": {
+      "formula": "普通形 + ものだ",
+      "note": "Có thể diễn tả hồi tưởng, lẽ thường hoặc cảm thán; xét ngữ cảnh."
+    },
+    "core_nuance": "Có thể diễn tả hồi tưởng, lẽ thường hoặc cảm thán; xét ngữ cảnh.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ものだ",
+      "kanji_link": "Chú ý cách kết hợp của ～ものだ.",
+      "story": "Tình huống: Hồi nhỏ tôi thường chơi ở sông."
+    },
+    "examples": [
+      {
+        "japanese": "子どものころは、よく川で遊んだものだ。",
+        "reading": "こどものころは、よくかわであそんだものだ。",
+        "romaji": "Kodomo no koro wa, yoku kawa de asonda mono da.",
+        "vietnamese": "Hồi nhỏ tôi thường chơi ở sông.",
+        "highlight_keyword": "ものだ"
+      },
+      {
+        "japanese": "人は誰でも間違いをするものだ。",
+        "reading": "ひとはだれでもまちがいをするものだ。",
+        "romaji": "Hito wa dare demo machigai o suru mono da.",
+        "vietnamese": "Con người ai cũng có lúc mắc sai lầm.",
+        "highlight_keyword": "ものだ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものだ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L23-G02",
+    "domain": "grammar",
+    "pattern": "～というものだ",
+    "meaning": "Đúng là…; có thể gọi là…",
+    "connection": {
+      "formula": "普通形 + というものだ",
+      "note": "Thường nêu nhận xét mạnh, kết luận bản chất sự việc."
+    },
+    "core_nuance": "Thường nêu nhận xét mạnh, kết luận bản chất sự việc.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～というものだ",
+      "kanji_link": "Chú ý cách kết hợp của ～というものだ.",
+      "story": "Tình huống: Giữ lời hứa là điều đương nhiên đối với người đi làm."
+    },
+    "examples": [
+      {
+        "japanese": "約束を守るのは、社会人として当然というものだ。",
+        "reading": "やくそくをまもるのは、しゃかいじんとしてとうぜんというものだ。",
+        "romaji": "Yakusoku o mamoru no wa, shakaijin to shite tōzen to iu mono da.",
+        "vietnamese": "Giữ lời hứa là điều đương nhiên đối với người đi làm.",
+        "highlight_keyword": "というものだ"
+      },
+      {
+        "japanese": "困っている人を助けるのが、本当の親切というものだ。",
+        "reading": "こまっているひとをたすけるのが、ほんとうのしんせつというものだ。",
+        "romaji": "Komatte iru hito o tasukeru no ga, hontō no shinsetsu to iu mono da.",
+        "vietnamese": "Giúp đỡ người đang gặp khó khăn mới đúng là sự tử tế thật sự.",
+        "highlight_keyword": "というものだ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～というものだ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L23-G03",
+    "domain": "grammar",
+    "pattern": "～にすぎない",
+    "meaning": "Chỉ là… mà thôi; chẳng qua chỉ…",
+    "connection": {
+      "formula": "普通形 / N + にすぎない",
+      "note": "Văn viết, sắc thái khách quan hoặc khiêm nhường."
+    },
+    "core_nuance": "Văn viết, sắc thái khách quan hoặc khiêm nhường.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～にすぎない",
+      "kanji_link": "Chú ý cách kết hợp của ～にすぎない.",
+      "story": "Tình huống: Đây chẳng qua chỉ là ý kiến cá nhân của tôi."
+    },
+    "examples": [
+      {
+        "japanese": "これは私の個人的な意見にすぎない。",
+        "reading": "これはわたしのこじんてきないけんにすぎない。",
+        "romaji": "Kore wa watashi no kojinteki na iken ni suginai.",
+        "vietnamese": "Đây chẳng qua chỉ là ý kiến cá nhân của tôi.",
+        "highlight_keyword": "にすぎない"
+      },
+      {
+        "japanese": "彼は指示に従ったにすぎない。",
+        "reading": "かれはしじにしたがったにすぎない。",
+        "romaji": "Kare wa shiji ni shitagatta ni suginai.",
+        "vietnamese": "Anh ấy chẳng qua chỉ làm theo chỉ thị.",
+        "highlight_keyword": "にすぎない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にすぎない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L23-G04",
+    "domain": "grammar",
+    "pattern": "～にほかならない",
+    "meaning": "Chính là…; không gì khác ngoài…",
+    "connection": {
+      "formula": "N + にほかならない",
+      "note": "Trang trọng, thường dùng trong văn nghị luận."
+    },
+    "core_nuance": "Trang trọng, thường dùng trong văn nghị luận.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～にほかならない",
+      "kanji_link": "Chú ý cách kết hợp của ～にほかならない.",
+      "story": "Tình huống: Lý do thành công chính là nỗ lực mỗi ngày."
+    },
+    "examples": [
+      {
+        "japanese": "成功の理由は、毎日の努力にほかならない。",
+        "reading": "せいこうのりゆうは、まいにちのどりょくにほかならない。",
+        "romaji": "Seikō no riyū wa, mainichi no doryoku ni hoka naranai.",
+        "vietnamese": "Lý do thành công chính là nỗ lực mỗi ngày.",
+        "highlight_keyword": "にほかならない"
+      },
+      {
+        "japanese": "この結果は、皆さんの協力の成果にほかならない。",
+        "reading": "このけっかは、みなさんのきょうりょくのせいかにほかならない。",
+        "romaji": "Kono kekka wa, minasan no kyōryoku no seika ni hoka naranai.",
+        "vietnamese": "Kết quả này chính là thành quả từ sự hợp tác của mọi người.",
+        "highlight_keyword": "にほかならない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にほかならない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L23-G05",
+    "domain": "grammar",
+    "pattern": "～に越したことはない",
+    "meaning": "Tốt nhất vẫn là…; không gì bằng…",
+    "connection": {
+      "formula": "Vる / N + に越したことはない",
+      "note": "Thường khuyên nên làm điều an toàn/tốt hơn."
+    },
+    "core_nuance": "Thường khuyên nên làm điều an toàn/tốt hơn.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～に越したことはない",
+      "kanji_link": "Chú ý cách kết hợp của ～に越したことはない.",
+      "story": "Tình huống: Đi du lịch thì tốt nhất vẫn nên mua bảo hiểm trước."
+    },
+    "examples": [
+      {
+        "japanese": "旅行には、保険に入っておくに越したことはない。",
+        "reading": "りょこうには、ほけんにはいっておくにこしたことはない。",
+        "romaji": "Ryokō ni wa, hoken ni haitte oku ni koshita koto wa nai.",
+        "vietnamese": "Đi du lịch thì tốt nhất vẫn nên mua bảo hiểm trước.",
+        "highlight_keyword": "に越したことはない"
+      },
+      {
+        "japanese": "早めに準備するに越したことはない。",
+        "reading": "はやめにじゅんびするにこしたことはない。",
+        "romaji": "Hayame ni junbi suru ni koshita koto wa nai.",
+        "vietnamese": "Chuẩn bị sớm vẫn là tốt nhất.",
+        "highlight_keyword": "に越したことはない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～に越したことはない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L23-G06",
+    "domain": "grammar",
+    "pattern": "～しかない・～よりほかない",
+    "meaning": "Chỉ còn cách…; không còn lựa chọn nào khác",
+    "connection": {
+      "formula": "Vる + しかない / よりほかない",
+      "note": "よりほかない trang trọng hơn; しかない thông dụng."
+    },
+    "core_nuance": "よりほかない trang trọng hơn; しかない thông dụng.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～しかない・～よりほかない",
+      "kanji_link": "Chú ý cách kết hợp của ～しかない・～よりほかない.",
+      "story": "Tình huống: Không có tàu nên chỉ còn cách đi bộ về."
+    },
+    "examples": [
+      {
+        "japanese": "電車がないので、歩いて帰るしかない。",
+        "reading": "でんしゃがないので、あるいてかえるしかない。",
+        "romaji": "Densha ga nai node, aruite kaeru shika nai.",
+        "vietnamese": "Không có tàu nên chỉ còn cách đi bộ về.",
+        "highlight_keyword": "しかない"
+      },
+      {
+        "japanese": "ここまで来たら、最後まで頑張るよりほかない。",
+        "reading": "ここまできたら、さいごまでがんばるよりほかない。",
+        "romaji": "Koko made kitara, saigo made ganbaru yori hoka nai.",
+        "vietnamese": "Đã đến nước này thì chỉ còn cách cố gắng đến cùng.",
+        "highlight_keyword": "よりほかない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～しかない・～よりほかない, giải thích cấu trúc và sắc thái."
+  }
+]

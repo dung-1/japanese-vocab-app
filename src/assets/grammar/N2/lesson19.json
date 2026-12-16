@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L19-G01",
+    "domain": "grammar",
+    "pattern": "～わりに（は）",
+    "meaning": "So với… thì…; tuy… nhưng…",
+    "connection": {
+      "formula": "普通形 + わりに（は）\nN / ナ形 + な + わりに",
+      "note": "Kết quả/đánh giá khác với mức độ đáng lẽ dự đoán từ điều kiện trước."
+    },
+    "core_nuance": "So sánh không tương xứng, có thể tích cực hoặc tiêu cực.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～わりに（は）",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～わりに（は）.",
+      "story": "Tình huống ghi nhớ: So với giá rẻ thì món ăn ở quán này ngon hơn mong đợi."
+    },
+    "examples": [
+      {
+        "japanese": "この店は値段が安いわりに、料理がおいしい。",
+        "reading": "このみせはねだんがやすいわりに、りょうりがおいしい。",
+        "romaji": "Kono mise wa nedan ga yasui wari ni, ryōri ga oishii.",
+        "vietnamese": "So với giá rẻ thì món ăn ở quán này ngon hơn mong đợi.",
+        "highlight_keyword": "わりに"
+      },
+      {
+        "japanese": "彼は若いわりに、経験が豊富だ。",
+        "reading": "かれはわかいわりに、けいけんがほうふだ。",
+        "romaji": "Kare wa wakai wari ni, keiken ga hōfu da.",
+        "vietnamese": "So với tuổi còn trẻ, anh ấy có kinh nghiệm phong phú.",
+        "highlight_keyword": "わりに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～わりに（は）; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L19-G02",
+    "domain": "grammar",
+    "pattern": "～にしては",
+    "meaning": "So với… thì…; xét là… mà…",
+    "connection": {
+      "formula": "N / 普通形 + にしては",
+      "note": "Đánh giá kết quả không giống dự đoán dựa trên tiêu chuẩn được nêu."
+    },
+    "core_nuance": "Nêu tiêu chuẩn/địa vị/kinh nghiệm để so sánh.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～にしては",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～にしては.",
+      "story": "Tình huống ghi nhớ: Xét là lần đầu làm mà thành phẩm khá tốt."
+    },
+    "examples": [
+      {
+        "japanese": "初めて作ったにしては、よくできている。",
+        "reading": "はじめてつくったにしては、よくできている。",
+        "romaji": "Hajimete tsukutta ni shite wa, yoku dekite iru.",
+        "vietnamese": "Xét là lần đầu làm mà thành phẩm khá tốt.",
+        "highlight_keyword": "にしては"
+      },
+      {
+        "japanese": "彼は外国人にしては、日本の歴史に詳しい。",
+        "reading": "かれはがいこくじんにしては、にほんのれきしにくわしい。",
+        "romaji": "Kare wa gaikokujin ni shite wa, Nihon no rekishi ni kuwashii.",
+        "vietnamese": "Xét là người nước ngoài mà anh ấy rất am hiểu lịch sử Nhật Bản.",
+        "highlight_keyword": "にしては"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にしては; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L19-G03",
+    "domain": "grammar",
+    "pattern": "～だけのことはある",
+    "meaning": "Quả đúng là…; không hổ danh…",
+    "connection": {
+      "formula": "Vる / N + だけのことはある",
+      "note": "Kết quả chứng minh công sức, danh tiếng hoặc điều kiện trước đó là xứng đáng."
+    },
+    "core_nuance": "Thường là đánh giá tích cực, xác nhận chất lượng.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～だけのことはある",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～だけのことはある.",
+      "story": "Tình huống ghi nhớ: Quả đúng là nhà hàng nổi tiếng, món ăn ở đây rất ngon."
+    },
+    "examples": [
+      {
+        "japanese": "人気があるだけのことはあって、この店の料理はおいしい。",
+        "reading": "にんきがあるだけのことはあって、このみせのりょうりはおいしい。",
+        "romaji": "Ninki ga aru dake no koto wa atte, kono mise no ryōri wa oishii.",
+        "vietnamese": "Quả đúng là nhà hàng nổi tiếng, món ăn ở đây rất ngon.",
+        "highlight_keyword": "だけのことはあって"
+      },
+      {
+        "japanese": "毎日練習しただけのことはある。彼の演奏はすばらしい。",
+        "reading": "まいにちれんしゅうしただけのことはある。かれのえんそうはすばらしい。",
+        "romaji": "Mainichi renshū shita dake no koto wa aru. Kare no ensō wa subarashii.",
+        "vietnamese": "Quả không uổng công luyện tập mỗi ngày, màn trình diễn của anh ấy thật tuyệt.",
+        "highlight_keyword": "だけのことはある"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～だけのことはある; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L19-G04",
+    "domain": "grammar",
+    "pattern": "～として",
+    "meaning": "Với tư cách là…; xem như…",
+    "connection": {
+      "formula": "N + として",
+      "note": "Chỉ vai trò, tư cách, lập trường hoặc cách đánh giá."
+    },
+    "core_nuance": "Không nhầm với としても (nhượng bộ giả định).",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～として",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～として.",
+      "story": "Tình huống ghi nhớ: Tôi tham gia cuộc họp này với tư cách phiên dịch."
+    },
+    "examples": [
+      {
+        "japanese": "私は通訳として、この会議に参加した。",
+        "reading": "わたしはつうやくとして、このかいぎにさんかした。",
+        "romaji": "Watashi wa tsūyaku to shite, kono kaigi ni sanka shita.",
+        "vietnamese": "Tôi tham gia cuộc họp này với tư cách phiên dịch.",
+        "highlight_keyword": "として"
+      },
+      {
+        "japanese": "彼は専門家として意見を述べた。",
+        "reading": "かれはせんもんかとしていけんをのべた。",
+        "romaji": "Kare wa senmonka to shite iken o nobeta.",
+        "vietnamese": "Anh ấy phát biểu ý kiến với tư cách chuyên gia.",
+        "highlight_keyword": "として"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～として; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L19-G05",
+    "domain": "grammar",
+    "pattern": "～にとって",
+    "meaning": "Đối với…; xét từ lập trường của…",
+    "connection": {
+      "formula": "N + にとって",
+      "note": "Đưa ra đánh giá từ góc nhìn/lập trường của một người hoặc nhóm."
+    },
+    "core_nuance": "Thường đi với đánh giá như 大切・難しい・必要.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～にとって",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～にとって.",
+      "story": "Tình huống ghi nhớ: Đối với tôi, gia đình là điều quan trọng nhất."
+    },
+    "examples": [
+      {
+        "japanese": "私にとって、家族は一番大切な存在だ。",
+        "reading": "わたしにとって、かぞくはいちばんたいせつなそんざいだ。",
+        "romaji": "Watashi ni totte, kazoku wa ichiban taisetsu na sonzai da.",
+        "vietnamese": "Đối với tôi, gia đình là điều quan trọng nhất.",
+        "highlight_keyword": "にとって"
+      },
+      {
+        "japanese": "外国人にとって、敬語は難しいことがある。",
+        "reading": "がいこくじんにとって、けいごはむずかしいことがある。",
+        "romaji": "Gaikokujin ni totte, keigo wa muzukashii koto ga aru.",
+        "vietnamese": "Đối với người nước ngoài, kính ngữ đôi khi khá khó.",
+        "highlight_keyword": "にとって"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にとって; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L19-G06",
+    "domain": "grammar",
+    "pattern": "～にしたら・～にすれば・～にしてみれば・～にしても",
+    "meaning": "Nếu đứng ở vị trí của…; xét theo…",
+    "connection": {
+      "formula": "N + にしたら / にすれば / にしてみれば / にしても",
+      "note": "Diễn tả suy nghĩ/cảm xúc từ lập trường của người khác."
+    },
+    "core_nuance": "Thường dùng để giải thích vì sao người khác cảm thấy như vậy.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～にしたら・～にすれば・～にしてみれば・～にしても",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～にしたら・～にすれば・～にしてみれば・～にしても.",
+      "story": "Tình huống ghi nhớ: Đứng ở góc độ cha mẹ thì tương lai của con cái là điều đáng lo."
+    },
+    "examples": [
+      {
+        "japanese": "親にしてみれば、子どもの将来が心配なのだ。",
+        "reading": "おやにしてみれば、こどものしょうらいがしんぱいなのだ。",
+        "romaji": "Oya ni shite mireba, kodomo no shōrai ga shinpai na no da.",
+        "vietnamese": "Đứng ở góc độ cha mẹ thì tương lai của con cái là điều đáng lo.",
+        "highlight_keyword": "にしてみれば"
+      },
+      {
+        "japanese": "彼にしたら、突然の変更は困るだろう。",
+        "reading": "かれにしたら、とつぜんのへんこうはこまるだろう。",
+        "romaji": "Kare ni shitara, totsuzen no henkō wa komaru darō.",
+        "vietnamese": "Đối với anh ấy, việc thay đổi đột ngột chắc sẽ gây khó khăn.",
+        "highlight_keyword": "にしたら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にしたら・～にすれば・～にしてみれば・～にしても; nêu cấu trúc và phân biệt sắc thái."
+  }
+]

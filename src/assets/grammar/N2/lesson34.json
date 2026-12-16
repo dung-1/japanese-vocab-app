@@ -1,0 +1,35 @@
+[
+  {
+    "id": "N2-L34-G01",
+    "domain": "grammar",
+    "pattern": "～てくる・～ていく",
+    "meaning": "Diễn tả thay đổi hướng về hiện tại / tiếp diễn từ hiện tại về tương lai",
+    "connection": {
+      "formula": "Vて + くる / いく",
+      "note": "てくる: thay đổi tiến đến hiện tại hoặc hành động hướng về phía người nói; ていく: thay đổi tiếp tục từ hiện tại về sau hoặc đi xa người nói."
+    },
+    "core_nuance": "Xác định điểm nhìn của người nói và hướng thay đổi.",
+    "mnemonic": {
+      "concept": "Trọng tâm ～てくる・～ていく",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Tôi đã dần hiểu tiếng Nhật hơn."
+    },
+    "examples": [
+      {
+        "japanese": "日本語が少しずつ分かってきた。",
+        "reading": "にほんごがすこしずつわかってきた。",
+        "romaji": "Nihongo ga sukoshi zutsu wakatte kita.",
+        "vietnamese": "Tôi đã dần hiểu tiếng Nhật hơn.",
+        "highlight_keyword": "分かってきた"
+      },
+      {
+        "japanese": "これからも人口は減っていくだろう。",
+        "reading": "これからもじんこうはへっていくだろう。",
+        "romaji": "Kore kara mo jinkō wa hette iku darō.",
+        "vietnamese": "Từ nay dân số có lẽ sẽ tiếp tục giảm.",
+        "highlight_keyword": "減っていく"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung ～てくる・～ていく, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

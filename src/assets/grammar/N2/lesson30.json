@@ -1,0 +1,68 @@
+[
+  {
+    "id": "N2-L30-G01",
+    "domain": "grammar",
+    "pattern": "呼応表現",
+    "meaning": "Biểu thức đầu câu và cuối câu phải tương ứng",
+    "connection": {
+      "formula": "もし～なら / たとえ～ても / いくら～ても",
+      "note": "Những từ mở đầu như もし・たとえ・いくら cần đi với cấu trúc tương ứng ở vế sau."
+    },
+    "core_nuance": "Khi đọc đoạn văn, kiểm tra cặp từ hô ứng để loại phương án sai.",
+    "mnemonic": {
+      "concept": "Trọng tâm 呼応表現",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Cho dù thất bại, tôi vẫn thử thách đến cùng."
+    },
+    "examples": [
+      {
+        "japanese": "たとえ失敗しても、最後まで挑戦する。",
+        "reading": "たとえしっぱいしても、さいごまでちょうせんする。",
+        "romaji": "Tatoe shippai shite mo, saigo made chōsen suru.",
+        "vietnamese": "Cho dù thất bại, tôi vẫn thử thách đến cùng.",
+        "highlight_keyword": "たとえ"
+      },
+      {
+        "japanese": "もし時間があれば、手伝ってください。",
+        "reading": "もしじかんがあれば、てつだってください。",
+        "romaji": "Moshi jikan ga areba, tetsudatte kudasai.",
+        "vietnamese": "Nếu có thời gian, hãy giúp tôi nhé.",
+        "highlight_keyword": "もし"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 呼応表現, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L30-G02",
+    "domain": "grammar",
+    "pattern": "対応する接続表現",
+    "meaning": "Chọn liên từ phù hợp với quan hệ logic",
+    "connection": {
+      "formula": "しかし / そのため / つまり / 一方",
+      "note": "Xác định quan hệ tương phản, nguyên nhân-kết quả, diễn giải hoặc đối chiếu."
+    },
+    "core_nuance": "Không chọn liên từ theo nghĩa riêng lẻ; phải đọc cả câu trước và sau.",
+    "mnemonic": {
+      "concept": "Trọng tâm 対応する接続表現",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Trời đã mưa. Tuy nhiên, trận đấu vẫn diễn ra theo kế hoạch."
+    },
+    "examples": [
+      {
+        "japanese": "雨が降っていた。しかし、試合は予定どおり行われた。",
+        "reading": "あめがふっていた。しかし、しあいはよていどおりおこなわれた。",
+        "romaji": "Ame ga futte ita. Shikashi, shiai wa yotei dōri okonawareta.",
+        "vietnamese": "Trời đã mưa. Tuy nhiên, trận đấu vẫn diễn ra theo kế hoạch.",
+        "highlight_keyword": "しかし"
+      },
+      {
+        "japanese": "電車が遅れた。そのため、会議に間に合わなかった。",
+        "reading": "でんしゃがおくれた。そのため、かいぎにまにあわなかった。",
+        "romaji": "Densha ga okureta. Sono tame, kaigi ni maniawanakatta.",
+        "vietnamese": "Tàu bị trễ. Vì vậy, tôi đã không kịp cuộc họp.",
+        "highlight_keyword": "そのため"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 対応する接続表現, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

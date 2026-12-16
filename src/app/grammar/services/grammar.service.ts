@@ -3,16 +3,72 @@ import { Inject, Injectable, PLATFORM_ID } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { GrammarItem, GrammarQuizQuestion, GrammarQuizResult } from '../models/grammar.model';
 
+export interface GrammarSectionConfig {
+  id: string;
+  title: string;
+  description: string;
+  startLesson: number;
+  endLesson: number;
+}
+
+export interface GrammarReviewGroup {
+  id: string;
+  title: string;
+}
+
 export interface GrammarLevelConfig {
   level: string;
   lessons: number;
   startLesson: number;
+  sections?: GrammarSectionConfig[];
+  reviewGroups?: GrammarReviewGroup[];
 }
+
+const N2_SECTIONS: GrammarSectionConfig[] = [
+  {
+    id: 'part1',
+    title: '第1部 文の文法1',
+    description: 'ことがらを説明する・主観を含めて説明する・主観を述べる',
+    startLesson: 1,
+    endLesson: 26,
+  },
+  {
+    id: 'part2',
+    title: '第2部 文の文法2',
+    description: '文の組み立て',
+    startLesson: 27,
+    endLesson: 29,
+  },
+  {
+    id: 'part3',
+    title: '第3部 文章の文法',
+    description: '文章の中で使う文法',
+    startLesson: 30,
+    endLesson: 41,
+  },
+];
+
+const N2_REVIEW_GROUPS: GrammarReviewGroup[] = [
+  { id: 'A', title: '元の言葉に着目' },
+  { id: 'B', title: '「言う・する」を使った言い方' },
+  { id: 'C', title: '古い言葉を使った言い方' },
+  { id: 'D', title: '「もの・こと」を使った言い方' },
+  { id: 'E', title: '「わけ・ところ」を使った言い方' },
+  { id: 'F', title: '二つの言葉を組にする言い方・助詞' },
+  { id: 'G', title: '文法的性質の整理' },
+];
 
 const LEVEL_CONFIG: GrammarLevelConfig[] = [
   { level: 'N5', lessons: 5, startLesson: 1 },
   { level: 'N4', lessons: 8, startLesson: 1 },
   { level: 'N3', lessons: 30, startLesson: 1 },
+  {
+    level: 'N2',
+    lessons: 41,
+    startLesson: 1,
+    sections: N2_SECTIONS,
+    reviewGroups: N2_REVIEW_GROUPS,
+  },
 ];
 
 @Injectable({ providedIn: 'root' })
@@ -135,8 +191,11 @@ export class GrammarService {
         };
       }
       case 'fill-blank': {
-        const example = item.examples[0] ?? { japanese: item.pattern, romanji: '', vietnamese: '' };
-        const blanked = example.japanese.replace(item.pattern, '___');
+        const example = item.examples[0] ?? { japanese: item.pattern, romaji: '', vietnamese: '' };
+        const blankTarget = example.highlight_keyword || item.pattern;
+        const blanked = example.japanese.includes(blankTarget)
+          ? example.japanese.replace(blankTarget, '___')
+          : example.japanese;
         const options = this.getOptions(item.pattern, item, allItems, i => i.pattern);
         return {
           id: `${item.id ?? item.pattern}-fb`,

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "N2-L38-G01",
+    "domain": "grammar",
+    "pattern": "は・がの使い分け",
+    "meaning": "Phân biệt は và が trong câu/đoạn văn",
+    "connection": {
+      "formula": "は：話題・対比\nが：主語・新情報・焦点",
+      "note": "は nêu chủ đề hoặc đối chiếu; が đánh dấu chủ thể/thông tin mới hoặc tiêu điểm."
+    },
+    "core_nuance": "Không thể chỉ dịch は=thì, が=là; phải xét thông tin cũ/mới và trọng tâm.",
+    "mnemonic": {
+      "concept": "Trọng tâm は・がの使い分け",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Voi thì có vòi dài."
+    },
+    "examples": [
+      {
+        "japanese": "象は鼻が長い。",
+        "reading": "ぞうははながながい。",
+        "romaji": "Zō wa hana ga nagai.",
+        "vietnamese": "Voi thì có vòi dài.",
+        "highlight_keyword": "鼻が"
+      },
+      {
+        "japanese": "誰が会議に来ましたか。田中さんが来ました。",
+        "reading": "だれがかいぎにきましたか。たなかさんがきました。",
+        "romaji": "Dare ga kaigi ni kimashita ka. Tanaka-san ga kimashita.",
+        "vietnamese": "Ai đã đến cuộc họp? Anh Tanaka đã đến.",
+        "highlight_keyword": "が来ました"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung は・がの使い分け, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

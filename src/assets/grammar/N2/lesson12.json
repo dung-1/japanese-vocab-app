@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L12-G01",
+    "domain": "grammar",
+    "pattern": "～わけがない",
+    "meaning": "Không thể nào…; chắc chắn không…",
+    "connection": {
+      "formula": "普通形 + わけがない",
+      "note": "Phủ định mạnh, người nói tin rằng điều đó không thể đúng."
+    },
+    "core_nuance": "Mạnh hơn はずがない trong nhiều ngữ cảnh hội thoại.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～わけがない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～わけがない.",
+      "story": "Liên tưởng tình huống: Anh ấy không thể nào nói điều như vậy."
+    },
+    "examples": [
+      {
+        "japanese": "彼がそんなことを言うわけがない。",
+        "reading": "かれがそんなことをいうわけがない。",
+        "romaji": "Kare ga sonna koto o iu wake ga nai.",
+        "vietnamese": "Anh ấy không thể nào nói điều như vậy.",
+        "highlight_keyword": "わけがない"
+      },
+      {
+        "japanese": "こんな難しい問題、子どもに分かるわけがない。",
+        "reading": "こんなむずかしいもんだい、こどもにわかるわけがない。",
+        "romaji": "Konna muzukashii mondai, kodomo ni wakaru wake ga nai.",
+        "vietnamese": "Bài khó thế này thì trẻ con không thể hiểu được.",
+        "highlight_keyword": "わけがない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～わけがない, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L12-G02",
+    "domain": "grammar",
+    "pattern": "～どころではない・～どころか",
+    "meaning": "Không phải lúc để…; đâu chỉ… mà còn…",
+    "connection": {
+      "formula": "N + / 普通形 + どころではない・どころか",
+      "note": "どころではない: không có điều kiện/tâm trí làm việc đó. どころか: phủ định mức độ dự đoán và nêu điều trái ngược mạnh hơn."
+    },
+    "core_nuance": "Phân biệt hai cách dùng theo ngữ cảnh.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～どころではない・～どころか",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～どころではない・～どころか.",
+      "story": "Liên tưởng tình huống: Bận đến mức chẳng có thời gian nghĩ đến du lịch."
+    },
+    "examples": [
+      {
+        "japanese": "忙しくて、旅行どころではない。",
+        "reading": "いそがしくて、りょこうどころではない。",
+        "romaji": "Isogashikute, ryokō dokoro de wa nai.",
+        "vietnamese": "Bận đến mức chẳng có thời gian nghĩ đến du lịch.",
+        "highlight_keyword": "どころではない"
+      },
+      {
+        "japanese": "彼は謝るどころか、私を責めた。",
+        "reading": "かれはあやまるどころか、わたしをせめた。",
+        "romaji": "Kare wa ayamaru dokoro ka, watashi o semeta.",
+        "vietnamese": "Anh ấy đâu những không xin lỗi mà còn trách móc tôi.",
+        "highlight_keyword": "どころか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～どころではない・～どころか, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L12-G03",
+    "domain": "grammar",
+    "pattern": "～ものか",
+    "meaning": "Đời nào…; nhất định không…",
+    "connection": {
+      "formula": "Vる / 普通形 + ものか（もんか）",
+      "note": "Phủ định cảm xúc mạnh, thể hiện quyết tâm không làm/không chấp nhận."
+    },
+    "core_nuance": "Thường là lời tự nhủ hoặc phản bác, thân mật hơn với もんか.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～ものか",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ものか.",
+      "story": "Liên tưởng tình huống: Cửa hàng như thế, đời nào tôi quay lại lần nữa."
+    },
+    "examples": [
+      {
+        "japanese": "あんな店、二度と行くものか。",
+        "reading": "あんなみせ、にどといくものか。",
+        "romaji": "Anna mise, nido to iku mono ka.",
+        "vietnamese": "Cửa hàng như thế, đời nào tôi quay lại lần nữa.",
+        "highlight_keyword": "ものか"
+      },
+      {
+        "japanese": "こんなことで諦めるものか。",
+        "reading": "こんなことであきらめるものか。",
+        "romaji": "Konna koto de akirameru mono ka.",
+        "vietnamese": "Chuyện như thế này thì đời nào tôi bỏ cuộc.",
+        "highlight_keyword": "ものか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものか, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L12-G04",
+    "domain": "grammar",
+    "pattern": "～わけではない・～というわけではない",
+    "meaning": "Không hẳn là…; không có nghĩa là…",
+    "connection": {
+      "formula": "普通形 + わけではない / というわけではない",
+      "note": "Phủ định một cách hiểu/kết luận toàn diện, thường thừa nhận một phần."
+    },
+    "core_nuance": "Không phủ định hoàn toàn sự việc; chỉ phủ định cách diễn giải.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～わけではない・～というわけではない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～わけではない・～というわけではない.",
+      "story": "Liên tưởng tình huống: Không phải là tôi ghét món Nhật."
+    },
+    "examples": [
+      {
+        "japanese": "日本料理が嫌いなわけではない。",
+        "reading": "にほんりょうりがきらいなわけではない。",
+        "romaji": "Nihon ryōri ga kirai na wake de wa nai.",
+        "vietnamese": "Không phải là tôi ghét món Nhật.",
+        "highlight_keyword": "わけではない"
+      },
+      {
+        "japanese": "高いものが必ずいいというわけではない。",
+        "reading": "たかいものがかならずいいというわけではない。",
+        "romaji": "Takai mono ga kanarazu ii to iu wake de wa nai.",
+        "vietnamese": "Không có nghĩa là đồ đắt tiền chắc chắn tốt.",
+        "highlight_keyword": "というわけではない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～わけではない・～というわけではない, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L12-G05",
+    "domain": "grammar",
+    "pattern": "～というものではない・～というものでもない",
+    "meaning": "Không hẳn cứ… là…; không thể nói rằng…",
+    "connection": {
+      "formula": "普通形 + というものではない / というものでもない",
+      "note": "Phủ định quan niệm đơn giản hóa hoặc quy luật tuyệt đối."
+    },
+    "core_nuance": "Thường nêu nhận xét/quan điểm mang tính khái quát.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～というものではない・～というものでもない",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～というものではない・～というものでもない.",
+      "story": "Liên tưởng tình huống: Không phải cứ có tiền là sẽ hạnh phúc."
+    },
+    "examples": [
+      {
+        "japanese": "お金があれば幸せになれるというものではない。",
+        "reading": "おかねがあればしあわせになれるというものではない。",
+        "romaji": "Okane ga areba shiawase ni nareru to iu mono de wa nai.",
+        "vietnamese": "Không phải cứ có tiền là sẽ hạnh phúc.",
+        "highlight_keyword": "というものではない"
+      },
+      {
+        "japanese": "努力すれば必ず成功するというものでもない。",
+        "reading": "どりょくすればかならずせいこうするというものでもない。",
+        "romaji": "Doryoku sureba kanarazu seikō suru to iu mono demo nai.",
+        "vietnamese": "Không thể nói rằng cứ nỗ lực là chắc chắn thành công.",
+        "highlight_keyword": "というものでもない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～というものではない・～というものでもない, giải thích sắc thái và cấu trúc kết hợp."
+  }
+]

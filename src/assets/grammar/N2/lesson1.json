@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L01-G01",
+    "domain": "grammar",
+    "pattern": "～際（に）",
+    "meaning": "Khi, vào dịp, nhân lúc (cách nói trang trọng)",
+    "connection": {
+      "formula": "V辞書形 / Vた形 + 際（に）\nN + の + 際（に）",
+      "note": "Dùng để nói về thời điểm một hành động hoặc sự việc diễn ra. Thường đi với động từ chỉ hành động/sự kiện như 利用する・出発する・訪問する hoặc danh từ chỉ dịp/sự kiện. Đây là cách diễn đạt trang trọng, thường gặp trong thông báo, hướng dẫn và văn viết."
+    },
+    "core_nuance": "Gần nghĩa với ～とき（に）, nhưng lịch sự và trang trọng hơn. Không thường dùng để kể những việc sinh hoạt nhỏ nhặt trong hội thoại thân mật.",
+    "mnemonic": {
+      "concept": "Dấu mốc của một dịp",
+      "kanji_link": "際（さい） mang nghĩa dịp, thời điểm, cơ hội.",
+      "story": "Hãy hình dung một tấm biển hướng dẫn ở sân bay hoặc khách sạn: 'Khi sử dụng dịch vụ này…'. Những thời điểm cần thông báo lịch sự thường dùng ～際（に）."
+    },
+    "examples": [
+      {
+        "japanese": "ホテルをご利用の際は、こちらのカードをご提示ください。",
+        "reading": "ホテルをごりようのさいは、こちらのカードをごていじください。",
+        "romaji": "Hoteru o goriyō no sai wa, kochira no kādo o go-teiji kudasai.",
+        "vietnamese": "Khi sử dụng khách sạn, xin vui lòng xuất trình thẻ này.",
+        "highlight_keyword": "の際"
+      },
+      {
+        "japanese": "日本へ出張した際に、京都の友人を訪ねました。",
+        "reading": "にほんへしゅっちょうしたさいに、きょうとのゆうじんをたずねました。",
+        "romaji": "Nihon e shutchō shita sai ni, Kyōto no yūjin o tazunemashita.",
+        "vietnamese": "Nhân dịp đi công tác Nhật Bản, tôi đã ghé thăm người bạn ở Kyoto.",
+        "highlight_keyword": "た際"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu thông báo trang trọng ở sân bay hoặc khách sạn, sử dụng Nの際（に） hoặc Vた際（に）."
+  },
+  {
+    "id": "N2-L01-G02",
+    "domain": "grammar",
+    "pattern": "～に際して・～にあたって",
+    "meaning": "Khi, nhân dịp bắt đầu hoặc thực hiện một việc quan trọng",
+    "connection": {
+      "formula": "V辞書形 + に際して / にあたって\nN + に際して / にあたって",
+      "note": "Đứng sau động từ thể từ điển hoặc danh từ. Dùng với sự kiện, công việc hay bước ngoặt có tính quan trọng như 開始する・出発する・設立・留学. ～にあたって thường nhấn mạnh sự chuẩn bị hoặc thái độ chủ động trước một việc."
+    },
+    "core_nuance": "Cả hai đều trang trọng và chỉ thời điểm bắt đầu một việc có ý nghĩa. ～に際して nhấn vào dịp/sự kiện đặc biệt; ～にあたって thường gợi cảm giác chuẩn bị, quyết tâm hoặc hành động tích cực. Không dùng tự nhiên với việc vụn vặt thường ngày hay sự việc mang sắc thái tiêu cực.",
+    "mnemonic": {
+      "concept": "Bước vào một cột mốc",
+      "kanji_link": "際（さい） là dịp; 当たる（あたる） gợi ý đối diện/đứng trước một việc.",
+      "story": "Trước khi khai trương công ty, đi du học hay bắt đầu dự án lớn, ta cần chuẩn bị và có lời phát biểu trang trọng. Đó là hoàn cảnh điển hình của hai mẫu này."
+    },
+    "examples": [
+      {
+        "japanese": "新しい事業を始めるにあたって、市場を詳しく調査した。",
+        "reading": "あたらしいじぎょうをはじめるにあたって、しじょうをくわしくちょうさした。",
+        "romaji": "Atarashii jigyō o hajimeru ni atatte, shijō o kuwashiku chōsa shita.",
+        "vietnamese": "Trước khi bắt đầu dự án kinh doanh mới, tôi đã khảo sát thị trường kỹ lưỡng.",
+        "highlight_keyword": "にあたって"
+      },
+      {
+        "japanese": "式典を開催するに際して、関係者に案内状を送った。",
+        "reading": "しきてんをかいさいするにさいして、かんけいしゃにあんないじょうをおくった。",
+        "romaji": "Shikiten o kaisai suru ni saishite, kankeisha ni annaijō o okutta.",
+        "vietnamese": "Nhân dịp tổ chức buổi lễ, chúng tôi đã gửi thiệp mời đến những người liên quan.",
+        "highlight_keyword": "に際して"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết câu về việc chuẩn bị trước khi bắt đầu một công việc quan trọng, phân biệt cách dùng に際して và にあたって."
+  },
+  {
+    "id": "N2-L01-G03",
+    "domain": "grammar",
+    "pattern": "～たとたん（に）",
+    "meaning": "Ngay khi vừa… thì lập tức…",
+    "connection": {
+      "formula": "Vた形 + とたん（に）",
+      "note": "Vế trước dùng động từ thể quá khứ ngắn (た形). Vế sau diễn tả một sự việc xảy ra ngay tức khắc, thường bất ngờ và ngoài dự đoán."
+    },
+    "core_nuance": "Nhấn mạnh sự việc ở vế sau xảy ra ngay sau hành động vế trước, khiến người nói bất ngờ. Thông thường không dùng vế sau để diễn tả ý định, mong muốn hay lời yêu cầu có chủ ý của người nói.",
+    "mnemonic": {
+      "concept": "Vừa chạm công tắc, chuyện bất ngờ xảy ra",
+      "kanji_link": "とたん（途端） chỉ khoảnh khắc ngay khi một việc vừa xảy ra.",
+      "story": "Bạn vừa mở cửa thì con mèo bất ngờ chạy vụt ra. Khoảnh khắc chuyển tiếp đột ngột ấy chính là ～たとたん（に）."
+    },
+    "examples": [
+      {
+        "japanese": "窓を開けたとたん、冷たい風が部屋に入ってきた。",
+        "reading": "まどをあけたとたん、つめたいかぜがへやにはいってきた。",
+        "romaji": "Mado o aketa totan, tsumetai kaze ga heya ni haitte kita.",
+        "vietnamese": "Ngay khi vừa mở cửa sổ, gió lạnh lập tức ùa vào phòng.",
+        "highlight_keyword": "たとたん"
+      },
+      {
+        "japanese": "駅に着いたとたん、雨が激しく降り始めた。",
+        "reading": "えきについたとたん、あめがはげしくふりはじめた。",
+        "romaji": "Eki ni tsuita totan, ame ga hageshiku furi-hajimeta.",
+        "vietnamese": "Vừa đến ga thì trời lập tức bắt đầu mưa lớn.",
+        "highlight_keyword": "たとたん"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu kể về một sự việc bất ngờ xảy ra ngay sau khi một hành động vừa hoàn thành, dùng Vたとたん（に）."
+  },
+  {
+    "id": "N2-L01-G04",
+    "domain": "grammar",
+    "pattern": "～（か）と思うと・～（か）と思ったら",
+    "meaning": "Vừa mới tưởng là… thì ngay sau đó lại…",
+    "connection": {
+      "formula": "Vた形 + （か）と思うと\nVた形 + （か）と思ったら",
+      "note": "Theo sau là một sự việc hoặc trạng thái khác xảy ra gần như ngay lập tức. Hai cách nói thường có ý nghĩa gần nhau trong mẫu này."
+    },
+    "core_nuance": "Diễn tả sự thay đổi nhanh, nối tiếp và thường có chút bất ngờ. Thường dùng để quan sát hành động hoặc diễn biến khách quan; không tự nhiên khi chủ thể tự thuật hành động có chủ ý của chính mình hoặc dùng để đưa ra yêu cầu, ý định.",
+    "mnemonic": {
+      "concept": "Chưa kịp nghĩ xong, tình huống đã đổi",
+      "kanji_link": "と思うと・と思ったら: vừa nghĩ/tưởng rằng… thì…",
+      "story": "Bạn vừa tưởng em bé đã ngủ, nhưng ngay sau đó em lại cười. Cảm giác diễn biến thay đổi nhanh và khó đoán giúp nhớ mẫu này."
+    },
+    "examples": [
+      {
+        "japanese": "赤ちゃんは泣きやんだかと思うと、また大きな声で泣き始めた。",
+        "reading": "あかちゃんはなきやんだかとおもうと、またおおきなこえでなきはじめた。",
+        "romaji": "Akachan wa nakiyanda ka to omou to, mata ōkina koe de naki-hajimeta.",
+        "vietnamese": "Em bé vừa mới ngừng khóc thì ngay sau đó lại bắt đầu khóc to.",
+        "highlight_keyword": "かと思うと"
+      },
+      {
+        "japanese": "空が暗くなったかと思ったら、急に雨が降り出した。",
+        "reading": "そらがくらくなったかとおもったら、きゅうにあめがふりだした。",
+        "romaji": "Sora ga kuraku natta ka to omottara, kyū ni ame ga furidashita.",
+        "vietnamese": "Vừa tưởng trời tối sầm lại thì đột nhiên mưa đổ xuống.",
+        "highlight_keyword": "かと思ったら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu miêu tả hai diễn biến khách quan xảy ra nối tiếp rất nhanh, có yếu tố bất ngờ, dùng ～たかと思うと hoặc ～たかと思ったら."
+  },
+  {
+    "id": "N2-L01-G05",
+    "domain": "grammar",
+    "pattern": "～か～ないかのうちに",
+    "meaning": "Vừa mới… thì đã…; gần như cùng lúc với…",
+    "connection": {
+      "formula": "V辞書形 + か + Vない形 + かのうちに",
+      "note": "Lặp lại cùng một động từ: thể từ điển + か + thể phủ định ない + かのうちに. Vế sau diễn tả sự việc xảy ra gần như đồng thời hoặc ngay khi hành động vế trước vừa hoàn tất."
+    },
+    "core_nuance": "Nhấn mạnh khoảng thời gian giữa hai sự việc gần như bằng không, cảm giác vế sau xảy ra trước cả khi kịp xác định vế trước đã hoàn thành hay chưa. Thường đi với hành động hoặc thay đổi diễn ra nhanh; không dùng vế sau để thể hiện ý định hay lời yêu cầu của người nói.",
+    "mnemonic": {
+      "concept": "Chưa biết đã xong hay chưa",
+      "kanji_link": "うちに mang ý nghĩa trong lúc/khi còn; か～ないか đặt hai khả năng đối lập sát nhau.",
+      "story": "Tiếng chuông vừa reng, chưa kịp xác định đã dứt hay chưa thì học sinh đã ùa ra ngoài. Hai việc gần như xảy ra đồng thời."
+    },
+    "examples": [
+      {
+        "japanese": "授業のベルが鳴るか鳴らないかのうちに、学生たちは教室を飛び出した。",
+        "reading": "じゅぎょうのベルがなるかならないかのうちに、がくせいたちはきょうしつをとびだした。",
+        "romaji": "Jugyō no beru ga naru ka naranai ka no uchi ni, gakuseitachi wa kyōshitsu o tobidashita.",
+        "vietnamese": "Chuông vừa reo chưa được bao lâu thì các học sinh đã ùa ra khỏi lớp.",
+        "highlight_keyword": "鳴るか鳴らないかのうちに"
+      },
+      {
+        "japanese": "彼はベッドに入るか入らないかのうちに、眠ってしまった。",
+        "reading": "かれはベッドにはいるかはいらないかのうちに、ねむってしまった。",
+        "romaji": "Kare wa beddo ni hairu ka hairanai ka no uchi ni, nemutte shimatta.",
+        "vietnamese": "Anh ấy vừa mới lên giường thì đã ngủ thiếp đi.",
+        "highlight_keyword": "入るか入らないかのうちに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết câu về một sự việc xảy ra gần như đồng thời với hành động vừa bắt đầu hoặc vừa kết thúc, lặp lại cùng động từ theo mẫu VるかVないかのうちに."
+  }
+]

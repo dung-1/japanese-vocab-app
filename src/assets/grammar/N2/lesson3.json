@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L03-G01",
+    "domain": "grammar",
+    "pattern": "～てはじめて",
+    "meaning": "Sau khi… mới lần đầu nhận ra / mới có thể…",
+    "connection": {
+      "formula": "Vて形 + はじめて",
+      "note": "Gắn sau động từ thể て. Vế sau diễn tả điều chỉ nhận ra, hiểu hoặc thực hiện được sau khi trải qua hành động/sự kiện ở vế trước."
+    },
+    "core_nuance": "Nhấn mạnh trải nghiệm ở vế trước là bước ngoặt hoặc điều kiện để nhận thức/kết quả ở vế sau xuất hiện. Không đơn thuần chỉ nói hai hành động xảy ra theo thứ tự.",
+    "mnemonic": {
+      "concept": "Trải nghiệm rồi mới hiểu",
+      "kanji_link": "初めて（はじめて） nghĩa là lần đầu tiên.",
+      "story": "Chỉ sau khi tự sống xa nhà, bạn mới hiểu được sự vất vả của cha mẹ."
+    },
+    "examples": [
+      {
+        "japanese": "一人で旅行してはじめて、家族のありがたさが分かった。",
+        "reading": "ひとりでりょこうしてはじめて、かぞくのありがたさがわかった。",
+        "romaji": "Hitori de ryokō shite hajimete, kazoku no arigatasa ga wakatta.",
+        "vietnamese": "Chỉ sau khi đi du lịch một mình, tôi mới hiểu được sự quý giá của gia đình.",
+        "highlight_keyword": "してはじめて"
+      },
+      {
+        "japanese": "実際に使ってはじめて、この機械の便利さに気づいた。",
+        "reading": "じっさいにつかってはじめて、このきかいのべんりさにきづいた。",
+        "romaji": "Jissai ni tsukatte hajimete, kono kikai no benrisa ni kizuita.",
+        "vietnamese": "Chỉ sau khi sử dụng thực tế, tôi mới nhận ra sự tiện lợi của chiếc máy này.",
+        "highlight_keyword": "使ってはじめて"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết câu diễn tả chỉ sau khi trải qua một việc thì người nói mới nhận ra hoặc hiểu được điều gì đó."
+  },
+  {
+    "id": "N2-L03-G02",
+    "domain": "grammar",
+    "pattern": "～上（で）",
+    "meaning": "Sau khi…; sau khi đã cân nhắc / xác nhận…",
+    "connection": {
+      "formula": "Vた形 + 上（で）\nN + の + 上（で）",
+      "note": "Dùng động từ thể た hoặc danh từ + の. Vế trước là bước chuẩn bị, xác nhận hoặc cân nhắc; vế sau là hành động tiếp theo."
+    },
+    "core_nuance": "Nhấn mạnh hành động ở vế sau được thực hiện sau khi đã hoàn tất bước trước một cách có chủ đích, cẩn thận. Thường gặp trong văn viết và thông báo trang trọng. Khác ～てから ở sắc thái cân nhắc/chuẩn bị rõ hơn.",
+    "mnemonic": {
+      "concept": "Kiểm tra xong rồi mới quyết định",
+      "kanji_link": "上（うえ）で ở đây mang nghĩa dựa trên/sau khi hoàn tất bước trước.",
+      "story": "Đọc kỹ tài liệu, xác nhận nội dung rồi mới ký tên hoặc quyết định."
+    },
+    "examples": [
+      {
+        "japanese": "内容を十分に確認した上で、契約書に署名してください。",
+        "reading": "ないようをじゅうぶんにかくにんしたうえで、けいやくしょにしょめいしてください。",
+        "romaji": "Naiyō o jūbun ni kakunin shita ue de, keiyakusho ni shomei shite kudasai.",
+        "vietnamese": "Sau khi xác nhận kỹ nội dung, hãy ký vào hợp đồng.",
+        "highlight_keyword": "した上で"
+      },
+      {
+        "japanese": "家族と相談した上で、留学することを決めた。",
+        "reading": "かぞくとそうだんしたうえで、りゅうがくすることをきめた。",
+        "romaji": "Kazoku to sōdan shita ue de, ryūgaku suru koto o kimeta.",
+        "vietnamese": "Sau khi bàn bạc với gia đình, tôi đã quyết định đi du học.",
+        "highlight_keyword": "した上で"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu trong đó người nói xác nhận, cân nhắc hoặc bàn bạc xong rồi mới thực hiện quyết định tiếp theo."
+  },
+  {
+    "id": "N2-L03-G03",
+    "domain": "grammar",
+    "pattern": "～次第",
+    "meaning": "Ngay sau khi…; vừa… xong sẽ…",
+    "connection": {
+      "formula": "Vます形（bỏ ます） + 次第",
+      "note": "Gắn với gốc động từ thể ます. Vế sau thường là hành động có chủ ý của người nói, thường dùng trong thông báo, công việc hoặc cách nói lịch sự."
+    },
+    "core_nuance": "Diễn tả ngay khi điều kiện/sự việc ở vế trước hoàn tất thì sẽ tiến hành vế sau. Thường hướng về tương lai, trang trọng hơn ～たらすぐ. Không dùng thể quá khứ trước 次第.",
+    "mnemonic": {
+      "concept": "Có kết quả là hành động ngay",
+      "kanji_link": "次第（しだい） trong mẫu này chỉ ngay khi điều kiện trước được đáp ứng.",
+      "story": "Vừa nhận được kết quả kiểm tra là sẽ liên lạc ngay cho khách hàng."
+    },
+    "examples": [
+      {
+        "japanese": "詳しいことが分かり次第、ご連絡いたします。",
+        "reading": "くわしいことがわかりしだい、ごれんらくいたします。",
+        "romaji": "Kuwashii koto ga wakari shidai, go-renraku itashimasu.",
+        "vietnamese": "Ngay khi biết thông tin chi tiết, tôi sẽ liên lạc lại.",
+        "highlight_keyword": "分かり次第"
+      },
+      {
+        "japanese": "準備ができ次第、会議を始めます。",
+        "reading": "じゅんびができしだい、かいぎをはじめます。",
+        "romaji": "Junbi ga deki shidai, kaigi o hajimemasu.",
+        "vietnamese": "Ngay khi chuẩn bị xong, chúng ta sẽ bắt đầu cuộc họp.",
+        "highlight_keyword": "でき次第"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết câu thông báo công việc, dùng Vます bỏ ます + 次第 để nói sẽ làm ngay khi điều kiện trước hoàn tất."
+  },
+  {
+    "id": "N2-L03-G04",
+    "domain": "grammar",
+    "pattern": "～て以来・～てこのかた",
+    "meaning": "Kể từ khi… đến nay",
+    "connection": {
+      "formula": "Vて形 + 以来（いらい）\nVて形 + このかた",
+      "note": "Gắn sau động từ thể て. Vế sau diễn tả trạng thái tiếp tục từ mốc thời gian ở vế trước cho đến hiện tại."
+    },
+    "core_nuance": "Nhấn mạnh trạng thái hoặc tình hình kéo dài từ một mốc trong quá khứ đến hiện tại. Thường không dùng với sự việc chỉ xảy ra một lần hoặc đã kết thúc; ～てこのかた thường nhấn mạnh khoảng thời gian dài và có sắc thái văn viết hơn.",
+    "mnemonic": {
+      "concept": "Một mốc quá khứ kéo dài đến hôm nay",
+      "kanji_link": "以来（いらい） nghĩa là kể từ đó về sau.",
+      "story": "Từ khi sang Nhật, bạn chưa một lần về Việt Nam. Mốc bắt đầu ở quá khứ, trạng thái vẫn tiếp tục."
+    },
+    "examples": [
+      {
+        "japanese": "日本に来て以来、毎日日本語を勉強している。",
+        "reading": "にほんにきていらい、まいにちにほんごをべんきょうしている。",
+        "romaji": "Nihon ni kite irai, mainichi Nihongo o benkyō shite iru.",
+        "vietnamese": "Kể từ khi đến Nhật, ngày nào tôi cũng học tiếng Nhật.",
+        "highlight_keyword": "来て以来"
+      },
+      {
+        "japanese": "卒業してこのかた、先生には一度も会っていない。",
+        "reading": "そつぎょうしてこのかた、せんせいにはいちどもあっていない。",
+        "romaji": "Sotsugyō shite kono kata, sensei ni wa ichido mo atte inai.",
+        "vietnamese": "Kể từ khi tốt nghiệp đến nay, tôi chưa gặp thầy/cô lần nào.",
+        "highlight_keyword": "してこのかた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu nói về một trạng thái kéo dài từ một mốc quá khứ đến hiện tại, dùng ～て以来 hoặc ～てこのかた."
+  },
+  {
+    "id": "N2-L03-G05",
+    "domain": "grammar",
+    "pattern": "～てからでないと・～てからでなければ",
+    "meaning": "Nếu chưa… thì không thể…; phải sau khi… mới…",
+    "connection": {
+      "formula": "Vて形 + からでないと\nVて形 + からでなければ",
+      "note": "Gắn sau động từ thể て. Vế sau thường là câu phủ định hoặc diễn tả việc không thể thực hiện nếu điều kiện trước chưa hoàn tất."
+    },
+    "core_nuance": "Nhấn mạnh hành động ở vế trước là điều kiện bắt buộc phải hoàn thành trước. Không chỉ là trình tự thời gian mà còn hàm ý nếu chưa làm A thì B không thể xảy ra/không được phép.",
+    "mnemonic": {
+      "concept": "Chưa có chìa khóa thì chưa mở cửa",
+      "kanji_link": "からでないと / からでなければ: nếu không phải sau khi… thì không…",
+      "story": "Chưa xác nhận danh tính thì không thể vào tòa nhà; phải hoàn tất bước trước mới được làm bước sau."
+    },
+    "examples": [
+      {
+        "japanese": "予約してからでないと、このレストランには入れません。",
+        "reading": "よやくしてからでないと、このレストランにははいれません。",
+        "romaji": "Yoyaku shite kara denai to, kono resutoran ni wa hairemasen.",
+        "vietnamese": "Nếu chưa đặt chỗ trước thì không thể vào nhà hàng này.",
+        "highlight_keyword": "してからでないと"
+      },
+      {
+        "japanese": "実物を見てからでなければ、買うかどうか決められない。",
+        "reading": "じつぶつをみてからでなければ、かうかどうかきめられない。",
+        "romaji": "Jitsubutsu o mite kara denakereba, kau ka dō ka kimerarenai.",
+        "vietnamese": "Nếu chưa xem hàng thực tế thì tôi chưa thể quyết định có mua hay không.",
+        "highlight_keyword": "見てからでなければ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Viết câu diễn tả một điều kiện bắt buộc: nếu chưa hoàn thành hành động A thì không thể làm B."
+  }
+]

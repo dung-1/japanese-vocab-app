@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L11-G01",
+    "domain": "grammar",
+    "pattern": "～を問わず",
+    "meaning": "Không kể…; bất kể…",
+    "connection": {
+      "formula": "N + を問わず",
+      "note": "Không phân biệt điều kiện/đối tượng được nêu."
+    },
+    "core_nuance": "Trang trọng; thường đi với 年齢・性別・経験・国籍.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～を問わず",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～を問わず.",
+      "story": "Liên tưởng tình huống: Bất kể tuổi tác, bất cứ ai cũng có thể tham gia."
+    },
+    "examples": [
+      {
+        "japanese": "年齢を問わず、誰でも参加できます。",
+        "reading": "ねんれいをとわず、だれでもさんかできます。",
+        "romaji": "Nenrei o towazu, dare demo sanka dekimasu.",
+        "vietnamese": "Bất kể tuổi tác, bất cứ ai cũng có thể tham gia.",
+        "highlight_keyword": "を問わず"
+      },
+      {
+        "japanese": "経験を問わず、応募を受け付けています。",
+        "reading": "けいけんをとわず、おうぼをうけつけています。",
+        "romaji": "Keiken o towazu, ōbo o uketsukete imasu.",
+        "vietnamese": "Chúng tôi nhận hồ sơ bất kể kinh nghiệm.",
+        "highlight_keyword": "を問わず"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～を問わず, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L11-G02",
+    "domain": "grammar",
+    "pattern": "～にかかわりなく・～にかかわらず",
+    "meaning": "Bất kể…; không phụ thuộc vào…",
+    "connection": {
+      "formula": "N / 普通形 + にかかわりなく・にかかわらず",
+      "note": "Kết quả không bị ảnh hưởng bởi điều kiện được nêu."
+    },
+    "core_nuance": "Gần nghĩa を問わず; にかかわらず dùng rộng hơn với mệnh đề.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～にかかわりなく・～にかかわらず",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～にかかわりなく・～にかかわらず.",
+      "story": "Liên tưởng tình huống: Trận đấu vẫn được tổ chức bất kể thời tiết."
+    },
+    "examples": [
+      {
+        "japanese": "天候にかかわらず、試合は行われます。",
+        "reading": "てんこうにかかわらず、しあいはおこなわれます。",
+        "romaji": "Tenkō ni kakawarazu, shiai wa okonawaremasu.",
+        "vietnamese": "Trận đấu vẫn được tổ chức bất kể thời tiết.",
+        "highlight_keyword": "にかかわらず"
+      },
+      {
+        "japanese": "結果にかかわりなく、努力したことに意味がある。",
+        "reading": "けっかにかかわりなく、どりょくしたことにいみがある。",
+        "romaji": "Kekka ni kakawari naku, doryoku shita koto ni imi ga aru.",
+        "vietnamese": "Bất kể kết quả, việc đã nỗ lực vẫn có ý nghĩa.",
+        "highlight_keyword": "にかかわりなく"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～にかかわりなく・～にかかわらず, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L11-G03",
+    "domain": "grammar",
+    "pattern": "～もかまわず",
+    "meaning": "Không bận tâm đến…; bất chấp…",
+    "connection": {
+      "formula": "N + もかまわず",
+      "note": "Hành động mà không để ý/quan tâm đến điều thường nên chú ý."
+    },
+    "core_nuance": "Thường gợi cảm giác bất chấp ánh nhìn, nguy hiểm hoặc phép lịch sự.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～もかまわず",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～もかまわず.",
+      "story": "Liên tưởng tình huống: Cô ấy bật khóc mà không bận tâm ánh nhìn của mọi người."
+    },
+    "examples": [
+      {
+        "japanese": "人目もかまわず、彼女は泣き出した。",
+        "reading": "ひとめもかまわず、かのじょはなきだした。",
+        "romaji": "Hitome mo kamawazu, kanojo wa nakidashita.",
+        "vietnamese": "Cô ấy bật khóc mà không bận tâm ánh nhìn của mọi người.",
+        "highlight_keyword": "もかまわず"
+      },
+      {
+        "japanese": "彼は雨もかまわず走り続けた。",
+        "reading": "かれはあめもかまわずはしりつづけた。",
+        "romaji": "Kare wa ame mo kamawazu hashiri tsuzuketa.",
+        "vietnamese": "Anh ấy tiếp tục chạy bất chấp trời mưa.",
+        "highlight_keyword": "もかまわず"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～もかまわず, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L11-G04",
+    "domain": "grammar",
+    "pattern": "～はともかく（として）",
+    "meaning": "Tạm gác… sang một bên; chưa nói đến…",
+    "connection": {
+      "formula": "N + はともかく（として）",
+      "note": "Tạm không xét đến điều A, tập trung vào điều B."
+    },
+    "core_nuance": "A có thể chưa rõ/không quan trọng bằng B trong ngữ cảnh.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～はともかく（として）",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～はともかく（として）.",
+      "story": "Liên tưởng tình huống: Tạm chưa nói đến giá, chất lượng rất tốt."
+    },
+    "examples": [
+      {
+        "japanese": "値段はともかく、品質はとてもいい。",
+        "reading": "ねだんはともかく、ひんしつはとてもいい。",
+        "romaji": "Nedan wa tomokaku, hinshitsu wa totemo ii.",
+        "vietnamese": "Tạm chưa nói đến giá, chất lượng rất tốt.",
+        "highlight_keyword": "はともかく"
+      },
+      {
+        "japanese": "冗談はともかく、真剣に考えよう。",
+        "reading": "じょうだんはともかく、しんけんにかんがえよう。",
+        "romaji": "Jōdan wa tomokaku, shinken ni kangaeyō.",
+        "vietnamese": "Đùa giỡn để sau, hãy suy nghĩ nghiêm túc.",
+        "highlight_keyword": "はともかく"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～はともかく（として）, giải thích sắc thái và cấu trúc kết hợp."
+  },
+  {
+    "id": "N2-L11-G05",
+    "domain": "grammar",
+    "pattern": "～はさておき",
+    "meaning": "Gác… sang một bên; tạm chưa bàn đến…",
+    "connection": {
+      "formula": "N + はさておき",
+      "note": "Chuyển khỏi chủ đề A để nói điều quan trọng hơn."
+    },
+    "core_nuance": "Thường dùng khi chuyển chủ đề trong hội thoại/văn viết.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái: ～はさておき",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～はさておき.",
+      "story": "Liên tưởng tình huống: Tạm gác giải thích chi tiết, tôi sẽ nói kết luận trước."
+    },
+    "examples": [
+      {
+        "japanese": "細かい説明はさておき、結論から話します。",
+        "reading": "こまかいせつめいはさておき、けつろんからはなします。",
+        "romaji": "Komakai setsumei wa sateoki, ketsuron kara hanashimasu.",
+        "vietnamese": "Tạm gác giải thích chi tiết, tôi sẽ nói kết luận trước.",
+        "highlight_keyword": "はさておき"
+      },
+      {
+        "japanese": "冗談はさておき、本題に入りましょう。",
+        "reading": "じょうだんはさておき、ほんだいにはいりましょう。",
+        "romaji": "Jōdan wa sateoki, hondai ni hairimashō.",
+        "vietnamese": "Đùa giỡn để sau, chúng ta vào vấn đề chính.",
+        "highlight_keyword": "はさておき"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～はさておき, giải thích sắc thái và cấu trúc kết hợp."
+  }
+]

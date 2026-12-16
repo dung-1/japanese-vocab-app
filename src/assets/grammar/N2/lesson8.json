@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L08-G01",
+    "domain": "grammar",
+    "pattern": "～をもとに（して）",
+    "meaning": "Dựa trên…; lấy… làm cơ sở",
+    "connection": {
+      "formula": "N + をもとに（して）",
+      "note": "Lấy dữ liệu, thông tin hoặc sự thật làm nền tảng để tạo ra/đưa ra điều gì."
+    },
+    "core_nuance": "Nhấn mạnh nguồn gốc/cơ sở thực tế.",
+    "mnemonic": {
+      "concept": "Dữ liệu làm nền",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～をもとに（して）.",
+      "story": "Bộ phim được làm dựa trên câu chuyện có thật."
+    },
+    "examples": [
+      {
+        "japanese": "実際の事件をもとに、この映画が作られた。",
+        "reading": "じっさいのじけんをもとに、このえいががつくられた。",
+        "romaji": "Jissai no jiken o moto ni, kono eiga ga tsukurareta.",
+        "vietnamese": "Bộ phim này được làm dựa trên một vụ án có thật.",
+        "highlight_keyword": "をもとに"
+      },
+      {
+        "japanese": "アンケートの結果をもとに、計画を立てた。",
+        "reading": "アンケートのけっかをもとに、けいかくをたてた。",
+        "romaji": "Ankēto no kekka o moto ni, keikaku o tateta.",
+        "vietnamese": "Chúng tôi lập kế hoạch dựa trên kết quả khảo sát.",
+        "highlight_keyword": "をもとに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～をもとに（して）; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L08-G02",
+    "domain": "grammar",
+    "pattern": "～に基づいて",
+    "meaning": "Dựa trên…; căn cứ theo…",
+    "connection": {
+      "formula": "N + に基づいて / に基づく + N",
+      "note": "Thực hiện/đánh giá dựa theo căn cứ, nguyên tắc hoặc dữ liệu có cơ sở."
+    },
+    "core_nuance": "Trang trọng, thường dùng trong luật, quy định, nghiên cứu.",
+    "mnemonic": {
+      "concept": "Căn cứ chính thức",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に基づいて.",
+      "story": "Quyết định được đưa ra dựa trên luật pháp."
+    },
+    "examples": [
+      {
+        "japanese": "法律に基づいて、判断しなければならない。",
+        "reading": "ほうりつにもとづいて、はんだんしなければならない。",
+        "romaji": "Hōritsu ni motozuite, handan shinakereba naranai.",
+        "vietnamese": "Phải đưa ra phán đoán dựa trên pháp luật.",
+        "highlight_keyword": "に基づいて"
+      },
+      {
+        "japanese": "調査結果に基づく報告書を提出した。",
+        "reading": "ちょうさけっかにもとづくほうこくしょをていしゅつした。",
+        "romaji": "Chōsa kekka ni motozuku hōkokusho o teishutsu shita.",
+        "vietnamese": "Tôi đã nộp báo cáo dựa trên kết quả điều tra.",
+        "highlight_keyword": "に基づく"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に基づいて; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L08-G03",
+    "domain": "grammar",
+    "pattern": "～に沿って",
+    "meaning": "Theo…; phù hợp với…",
+    "connection": {
+      "formula": "N + に沿って / に沿う + N",
+      "note": "Làm theo phương châm, kế hoạch, đường hướng hoặc mong muốn đã định."
+    },
+    "core_nuance": "Nhấn mạnh không đi chệch khỏi định hướng.",
+    "mnemonic": {
+      "concept": "Đi theo đường đã vạch",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に沿って.",
+      "story": "Dự án được tiến hành theo kế hoạch."
+    },
+    "examples": [
+      {
+        "japanese": "計画に沿って、作業を進めてください。",
+        "reading": "けいかくにそって、さぎょうをすすめてください。",
+        "romaji": "Keikaku ni sotte, sagyō o susumete kudasai.",
+        "vietnamese": "Hãy tiến hành công việc theo kế hoạch.",
+        "highlight_keyword": "に沿って"
+      },
+      {
+        "japanese": "お客様の希望に沿う商品を紹介します。",
+        "reading": "おきゃくさまのきぼうにそうしょうひんをしょうかいします。",
+        "romaji": "Okyakusama no kibō ni sou shōhin o shōkai shimasu.",
+        "vietnamese": "Chúng tôi sẽ giới thiệu sản phẩm phù hợp với mong muốn của khách hàng.",
+        "highlight_keyword": "に沿う"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に沿って; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L08-G04",
+    "domain": "grammar",
+    "pattern": "～のもとで・～のもとに",
+    "meaning": "Dưới sự…; trong điều kiện…",
+    "connection": {
+      "formula": "N + のもとで / のもとに",
+      "note": "Chỉ môi trường, điều kiện, sự chỉ đạo hoặc ảnh hưởng bao trùm."
+    },
+    "core_nuance": "のもとで thường nói hành động diễn ra dưới sự chỉ đạo/điều kiện; のもとに nhấn mạnh nền tảng/ảnh hưởng.",
+    "mnemonic": {
+      "concept": "Dưới sự hướng dẫn",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～のもとで・～のもとに.",
+      "story": "Tôi làm việc dưới sự hướng dẫn của giáo viên."
+    },
+    "examples": [
+      {
+        "japanese": "先生の指導のもとで、研究を進めている。",
+        "reading": "せんせいのしどうのもとで、けんきゅうをすすめている。",
+        "romaji": "Sensei no shidō no moto de, kenkyū o susumete iru.",
+        "vietnamese": "Tôi đang tiến hành nghiên cứu dưới sự hướng dẫn của giáo viên.",
+        "highlight_keyword": "のもとで"
+      },
+      {
+        "japanese": "家族の理解のもとに、日本で働くことを決めた。",
+        "reading": "かぞくのりかいのもとに、にほんではたらくことをきめた。",
+        "romaji": "Kazoku no rikai no moto ni, Nihon de hataraku koto o kimeta.",
+        "vietnamese": "Với sự thấu hiểu của gia đình, tôi đã quyết định làm việc ở Nhật.",
+        "highlight_keyword": "のもとに"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～のもとで・～のもとに; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L08-G05",
+    "domain": "grammar",
+    "pattern": "～向けだ",
+    "meaning": "Dành cho…; hướng đến…",
+    "connection": {
+      "formula": "N + 向け（だ） / 向けの + N",
+      "note": "Chỉ sản phẩm, dịch vụ được thiết kế dành riêng cho nhóm đối tượng."
+    },
+    "core_nuance": "Phân biệt 向け (được thiết kế cho) với 向き (phù hợp với).",
+    "mnemonic": {
+      "concept": "Thiết kế cho đối tượng",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～向けだ.",
+      "story": "Đây là tài liệu dành cho người mới bắt đầu."
+    },
+    "examples": [
+      {
+        "japanese": "この教材は初心者向けに作られている。",
+        "reading": "このきょうざいはしょしんしゃむけにつくられている。",
+        "romaji": "Kono kyōzai wa shoshinsha-muke ni tsukurarete iru.",
+        "vietnamese": "Giáo trình này được biên soạn dành cho người mới bắt đầu.",
+        "highlight_keyword": "向けに"
+      },
+      {
+        "japanese": "子ども向けの番組を見て、日本語を勉強している。",
+        "reading": "こどもむけのばんぐみをみて、にほんごをべんきょうしている。",
+        "romaji": "Kodomo-muke no bangumi o mite, Nihongo o benkyō shite iru.",
+        "vietnamese": "Tôi học tiếng Nhật bằng cách xem chương trình dành cho trẻ em.",
+        "highlight_keyword": "向けの"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～向けだ; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

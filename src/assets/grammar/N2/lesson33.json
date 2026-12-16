@@ -1,0 +1,35 @@
+[
+  {
+    "id": "N2-L33-G01",
+    "domain": "grammar",
+    "pattern": "自動詞・他動詞の視点",
+    "meaning": "Phân biệt tự động từ và tha động từ",
+    "connection": {
+      "formula": "自動詞：Nが + V\n他動詞：Nを + V",
+      "note": "Tự động từ mô tả trạng thái/sự thay đổi tự xảy ra; tha động từ mô tả chủ thể tác động lên đối tượng."
+    },
+    "core_nuance": "Chọn theo việc câu tập trung vào sự thay đổi hay người thực hiện hành động.",
+    "mnemonic": {
+      "concept": "Trọng tâm 自動詞・他動詞の視点",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Cánh cửa đã mở."
+    },
+    "examples": [
+      {
+        "japanese": "ドアが開いた。",
+        "reading": "ドアがあいた。",
+        "romaji": "Doa ga aita.",
+        "vietnamese": "Cánh cửa đã mở.",
+        "highlight_keyword": "が開いた"
+      },
+      {
+        "japanese": "店員がドアを開けた。",
+        "reading": "てんいんがドアをあけた。",
+        "romaji": "Ten'in ga doa o aketa.",
+        "vietnamese": "Nhân viên đã mở cửa.",
+        "highlight_keyword": "を開けた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 自動詞・他動詞の視点, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

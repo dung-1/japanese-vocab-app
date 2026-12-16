@@ -7,6 +7,19 @@
         <option *ngFor="let l of levels" [value]="l.level">{{ l.level }}</option>
       </select>
     </div>
+
+    <div class="selector-group" *ngIf="sections.length">
+      <label for="grammar-section">Chủ đề</label>
+      <select id="grammar-section" [ngModel]="selectedSectionId" (change)="onSectionChange($event)">
+        <option *ngFor="let section of sections" [value]="section.id">
+          {{ section.title }}
+        </option>
+      </select>
+      <small class="section-description">
+        {{ selectedSectionDescription }}
+      </small>
+    </div>
+
     <div class="selector-group">
       <label for="grammar-lesson">Bài học</label>
       <select id="grammar-lesson" [ngModel]="selectedLesson" (change)="onLessonChange($event)">

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "N2-L36-G01",
+    "domain": "grammar",
+    "pattern": "～てあげる",
+    "meaning": "Làm gì đó cho người khác",
+    "connection": {
+      "formula": "Vて + あげる",
+      "note": "Người nói/chủ thể làm hành động có lợi cho người khác."
+    },
+    "core_nuance": "Cần chú ý quan hệ thân sơ; không dùng tùy tiện với người trên.",
+    "mnemonic": {
+      "concept": "Trọng tâm ～てあげる",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Tôi đã dạy tiếng Nhật cho bạn."
+    },
+    "examples": [
+      {
+        "japanese": "私は友達に日本語を教えてあげた。",
+        "reading": "わたしはともだちににほんごをおしえてあげた。",
+        "romaji": "Watashi wa tomodachi ni Nihongo o oshiete ageta.",
+        "vietnamese": "Tôi đã dạy tiếng Nhật cho bạn.",
+        "highlight_keyword": "教えてあげた"
+      },
+      {
+        "japanese": "妹に宿題を手伝ってあげた。",
+        "reading": "いもうとにしゅくだいをてつだってあげた。",
+        "romaji": "Imōto ni shukudai o tetsudatte ageta.",
+        "vietnamese": "Tôi đã giúp em gái làm bài tập.",
+        "highlight_keyword": "手伝ってあげた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung ～てあげる, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L36-G02",
+    "domain": "grammar",
+    "pattern": "～てもらう",
+    "meaning": "Nhận được sự giúp đỡ/làm gì cho mình",
+    "connection": {
+      "formula": "Vて + もらう",
+      "note": "Chủ thể nhận lợi ích từ hành động của người khác."
+    },
+    "core_nuance": "Thường dùng に để chỉ người thực hiện hành động.",
+    "mnemonic": {
+      "concept": "Trọng tâm ～てもらう",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Tôi được giáo viên sửa bài văn cho."
+    },
+    "examples": [
+      {
+        "japanese": "私は先生に作文を直してもらった。",
+        "reading": "わたしはせんせいにさくぶんをなおしてもらった。",
+        "romaji": "Watashi wa sensei ni sakubun o naoshite moratta.",
+        "vietnamese": "Tôi được giáo viên sửa bài văn cho.",
+        "highlight_keyword": "直してもらった"
+      },
+      {
+        "japanese": "友達に駅まで送ってもらった。",
+        "reading": "ともだちにえきまでおくってもらった。",
+        "romaji": "Tomodachi ni eki made okutte moratta.",
+        "vietnamese": "Tôi được bạn đưa đến ga.",
+        "highlight_keyword": "送ってもらった"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung ～てもらう, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L36-G03",
+    "domain": "grammar",
+    "pattern": "～てくれる",
+    "meaning": "Ai đó làm gì cho mình/người phía mình",
+    "connection": {
+      "formula": "Vて + くれる",
+      "note": "Người khác thực hiện hành động mang lại lợi ích cho người nói hoặc người thuộc phía người nói."
+    },
+    "core_nuance": "Điểm nhìn đặt ở người nhận lợi ích; thường thể hiện biết ơn.",
+    "mnemonic": {
+      "concept": "Trọng tâm ～てくれる",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Bạn đã giúp tôi chuyển nhà."
+    },
+    "examples": [
+      {
+        "japanese": "友達が引っ越しを手伝ってくれた。",
+        "reading": "ともだちがひっこしをてつだってくれた。",
+        "romaji": "Tomodachi ga hikkoshi o tetsudatte kureta.",
+        "vietnamese": "Bạn đã giúp tôi chuyển nhà.",
+        "highlight_keyword": "手伝ってくれた"
+      },
+      {
+        "japanese": "母が弁当を作ってくれた。",
+        "reading": "ははがおべんとうをつくってくれた。",
+        "romaji": "Haha ga bentō o tsukutte kureta.",
+        "vietnamese": "Mẹ đã làm cơm hộp cho tôi.",
+        "highlight_keyword": "作ってくれた"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung ～てくれる, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

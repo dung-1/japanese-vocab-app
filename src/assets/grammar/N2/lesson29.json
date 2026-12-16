@@ -1,0 +1,68 @@
+[
+  {
+    "id": "N2-L29-G01",
+    "domain": "grammar",
+    "pattern": "否定形を含む文型",
+    "meaning": "Nhận diện dạng phủ định trong cấu trúc ngữ pháp",
+    "connection": {
+      "formula": "Vない + 文型 / Vない bỏ い + 文型",
+      "note": "Nhiều mẫu N2 gắn trực tiếp với dạng phủ định; cần chia đúng trước khi ghép câu."
+    },
+    "core_nuance": "Không nhầm phủ định của động từ với mẫu cố định như ないことには・ないわけにはいかない.",
+    "mnemonic": {
+      "concept": "Trọng tâm 否定形を含む文型",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Nếu không xem thực tế thì không thể phán đoán."
+    },
+    "examples": [
+      {
+        "japanese": "実際に見てみないことには、判断できない。",
+        "reading": "じっさいにみてみないことには、はんだんできない。",
+        "romaji": "Jissai ni mite minai koto ni wa, handan dekinai.",
+        "vietnamese": "Nếu không xem thực tế thì không thể phán đoán.",
+        "highlight_keyword": "見てみないことには"
+      },
+      {
+        "japanese": "約束した以上、行かないわけにはいかない。",
+        "reading": "やくそくしたいじょう、いかないわけにはいかない。",
+        "romaji": "Yakusoku shita ijō, ikanai wake ni wa ikanai.",
+        "vietnamese": "Một khi đã hứa thì không thể không đi.",
+        "highlight_keyword": "行かないわけにはいかない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 否定形を含む文型, giải thích vai trò trong câu hoặc văn bản."
+  },
+  {
+    "id": "N2-L29-G02",
+    "domain": "grammar",
+    "pattern": "否定と呼応する表現",
+    "meaning": "Ghép đúng các biểu thức đi với phủ định",
+    "connection": {
+      "formula": "決して / めったに / ほとんど + Vない",
+      "note": "Một số phó từ và biểu thức yêu cầu vế sau ở dạng phủ định."
+    },
+    "core_nuance": "Kiểm tra sự tương ứng giữa phó từ phủ định và vị ngữ.",
+    "mnemonic": {
+      "concept": "Trọng tâm 否定と呼応する表現",
+      "kanji_link": "Hãy chú ý chức năng của cấu trúc trong mạch câu/văn bản.",
+      "story": "Tình huống: Anh ấy hiếm khi đi muộn."
+    },
+    "examples": [
+      {
+        "japanese": "彼はめったに遅刻しない。",
+        "reading": "かれはめったにちこくしない。",
+        "romaji": "Kare wa metta ni chikoku shinai.",
+        "vietnamese": "Anh ấy hiếm khi đi muộn.",
+        "highlight_keyword": "めったに"
+      },
+      {
+        "japanese": "この店では決してうそをつかない。",
+        "reading": "このみせではけっしてうそをつかない。",
+        "romaji": "Kono mise de wa kesshite uso o tsukanai.",
+        "vietnamese": "Ở cửa hàng này tuyệt đối không nói dối.",
+        "highlight_keyword": "決して"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo ví dụ N2 tự nhiên cho nội dung 否定と呼応する表現, giải thích vai trò trong câu hoặc văn bản."
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L25-G01",
+    "domain": "grammar",
+    "pattern": "～てしかたがない・～てしょうがない・～てたまらない",
+    "meaning": "… vô cùng; không chịu nổi…",
+    "connection": {
+      "formula": "Vて / イ形くて / ナ形で + しかたがない・しょうがない・たまらない",
+      "note": "たまらない thường mạnh hơn; しょうがない thiên hội thoại."
+    },
+    "core_nuance": "たまらない thường mạnh hơn; しょうがない thiên hội thoại.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～てしかたがない・～てしょうがない・～てたまらない",
+      "kanji_link": "Chú ý cách kết hợp của ～てしかたがない・～てしょうがない・～てたまらない.",
+      "story": "Tình huống: Tôi vô cùng bận tâm về kết quả kỳ thi."
+    },
+    "examples": [
+      {
+        "japanese": "試験の結果が気になってしかたがない。",
+        "reading": "しけんのけっかがきになってしかたがない。",
+        "romaji": "Shiken no kekka ga ki ni natte shikata ga nai.",
+        "vietnamese": "Tôi vô cùng bận tâm về kết quả kỳ thi.",
+        "highlight_keyword": "しかたがない"
+      },
+      {
+        "japanese": "暑くてたまらないので、窓を開けた。",
+        "reading": "あつくてたまらないので、まどをあけた。",
+        "romaji": "Atsukute tamaranai node, mado o aketa.",
+        "vietnamese": "Vì nóng không chịu nổi nên tôi đã mở cửa sổ.",
+        "highlight_keyword": "たまらない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～てしかたがない・～てしょうがない・～てたまらない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L25-G02",
+    "domain": "grammar",
+    "pattern": "～てならない",
+    "meaning": "Cảm thấy… vô cùng; không khỏi…",
+    "connection": {
+      "formula": "Vて / イ形くて + ならない",
+      "note": "Thường đi với 気になる・心配だ・残念だ・不思議だ."
+    },
+    "core_nuance": "Thường đi với 気になる・心配だ・残念だ・不思議だ.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～てならない",
+      "kanji_link": "Chú ý cách kết hợp của ～てならない.",
+      "story": "Tình huống: Tôi vô cùng lo lắng cho gia đình."
+    },
+    "examples": [
+      {
+        "japanese": "家族のことが心配でならない。",
+        "reading": "かぞくのことがしんぱいでならない。",
+        "romaji": "Kazoku no koto ga shinpai de naranai.",
+        "vietnamese": "Tôi vô cùng lo lắng cho gia đình.",
+        "highlight_keyword": "でならない"
+      },
+      {
+        "japanese": "彼の言葉が不思議でならない。",
+        "reading": "かれのことばがふしぎでならない。",
+        "romaji": "Kare no kotoba ga fushigi de naranai.",
+        "vietnamese": "Tôi không khỏi cảm thấy lời nói của anh ấy thật kỳ lạ.",
+        "highlight_keyword": "でならない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～てならない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L25-G03",
+    "domain": "grammar",
+    "pattern": "～てはいられない",
+    "meaning": "Không thể cứ… được; không thể ngồi yên…",
+    "connection": {
+      "formula": "Vて + はいられない",
+      "note": "Thường diễn tả cần hành động ngay."
+    },
+    "core_nuance": "Thường diễn tả cần hành động ngay.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～てはいられない",
+      "kanji_link": "Chú ý cách kết hợp của ～てはいられない.",
+      "story": "Tình huống: Không còn thời gian đến kỳ thi nên không thể cứ chơi mãi."
+    },
+    "examples": [
+      {
+        "japanese": "試験まで時間がないので、遊んではいられない。",
+        "reading": "しけんまでじかんがないので、あそんではいられない。",
+        "romaji": "Shiken made jikan ga nai node, asonde wa irarenai.",
+        "vietnamese": "Không còn thời gian đến kỳ thi nên không thể cứ chơi mãi.",
+        "highlight_keyword": "遊んではいられない"
+      },
+      {
+        "japanese": "困っている人を見て、黙ってはいられなかった。",
+        "reading": "こまっているひとをみて、だまってはいられなかった。",
+        "romaji": "Komatte iru hito o mite, damatte wa irarenakatta.",
+        "vietnamese": "Nhìn thấy người gặp khó khăn, tôi không thể im lặng được.",
+        "highlight_keyword": "てはいられなかった"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～てはいられない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L25-G04",
+    "domain": "grammar",
+    "pattern": "～ないではいられない・～ずにはいられない",
+    "meaning": "Không thể không…; không nhịn được…",
+    "connection": {
+      "formula": "Vない + ではいられない\nVない bỏ ない + ずにはいられない（する→せず）",
+      "note": "Thường là phản ứng tự nhiên, khó kiềm chế."
+    },
+    "core_nuance": "Thường là phản ứng tự nhiên, khó kiềm chế.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ないではいられない・～ずにはいられない",
+      "kanji_link": "Chú ý cách kết hợp của ～ないではいられない・～ずにはいられない.",
+      "story": "Tình huống: Nghe câu chuyện đó, tôi không thể nhịn cười."
+    },
+    "examples": [
+      {
+        "japanese": "その話を聞いて、笑わずにはいられなかった。",
+        "reading": "そのはなしをきいて、わらわずにはいられなかった。",
+        "romaji": "Sono hanashi o kiite, warawazu ni wa irarenakatta.",
+        "vietnamese": "Nghe câu chuyện đó, tôi không thể nhịn cười.",
+        "highlight_keyword": "ずにはいられなかった"
+      },
+      {
+        "japanese": "困っている人を見ると、助けないではいられない。",
+        "reading": "こまっているひとをみると、たすけないではいられない。",
+        "romaji": "Komatte iru hito o miru to, tasukenai de wa irarenai.",
+        "vietnamese": "Khi nhìn thấy người đang gặp khó khăn, tôi không thể không giúp họ.",
+        "highlight_keyword": "助けないではいられない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ないではいられない・～ずにはいられない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L25-G05",
+    "domain": "grammar",
+    "pattern": "～ないわけには（いかない）",
+    "meaning": "Không thể không…; buộc phải…",
+    "connection": {
+      "formula": "Vない + わけにはいかない",
+      "note": "Khác ないではいられない: đây là nghĩa vụ/hoàn cảnh, không phải cảm xúc."
+    },
+    "core_nuance": "Khác ないではいられない: đây là nghĩa vụ/hoàn cảnh, không phải cảm xúc.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ないわけには（いかない）",
+      "kanji_link": "Chú ý cách kết hợp của ～ないわけには（いかない）.",
+      "story": "Tình huống: Vì là lời hứa quan trọng nên tôi không thể không đi."
+    },
+    "examples": [
+      {
+        "japanese": "大切な約束だから、行かないわけにはいかない。",
+        "reading": "たいせつなやくそくだから、いかないわけにはいかない。",
+        "romaji": "Taisetsu na yakusoku dakara, ikanai wake ni wa ikanai.",
+        "vietnamese": "Vì là lời hứa quan trọng nên tôi không thể không đi.",
+        "highlight_keyword": "ないわけにはいかない"
+      },
+      {
+        "japanese": "お世話になった人には、お礼を言わないわけにはいかない。",
+        "reading": "おせわになったひとには、おれいをいわないわけにはいかない。",
+        "romaji": "Osewa ni natta hito ni wa, orei o iwanai wake ni wa ikanai.",
+        "vietnamese": "Với người đã giúp đỡ mình, tôi buộc phải nói lời cảm ơn.",
+        "highlight_keyword": "ないわけにはいかない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ないわけには（いかない）, giải thích cấu trúc và sắc thái."
+  }
+]

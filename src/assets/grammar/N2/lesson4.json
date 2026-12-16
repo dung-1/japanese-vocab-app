@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L04-G01",
+    "domain": "grammar",
+    "pattern": "～をはじめ（として）",
+    "meaning": "Lấy… làm tiêu biểu; bắt đầu từ…",
+    "connection": {
+      "formula": "N + をはじめ（として）",
+      "note": "Đưa ra một ví dụ tiêu biểu, sau đó ngầm bao gồm những đối tượng tương tự."
+    },
+    "core_nuance": "Đối tượng trước をはじめ là đại diện nổi bật trong một nhóm.",
+    "mnemonic": {
+      "concept": "Ví dụ tiêu biểu",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～をはじめ（として）.",
+      "story": "Tokyo có nhiều điểm du lịch nổi tiếng, tiêu biểu là tháp Tokyo."
+    },
+    "examples": [
+      {
+        "japanese": "東京には、東京タワーをはじめ、多くの観光名所がある。",
+        "reading": "とうきょうには、とうきょうタワーをはじめ、おおくのかんこうめいしょがある。",
+        "romaji": "Tōkyō ni wa, Tōkyō Tawā o hajime, ōku no kankō meisho ga aru.",
+        "vietnamese": "Tokyo có nhiều địa điểm du lịch nổi tiếng, tiêu biểu là tháp Tokyo.",
+        "highlight_keyword": "をはじめ"
+      },
+      {
+        "japanese": "この大学には、留学生をはじめ、さまざまな国の学生がいる。",
+        "reading": "このだいがくには、りゅうがくせいをはじめ、さまざまなくにのがくせいがいる。",
+        "romaji": "Kono daigaku ni wa, ryūgakusei o hajime, samazama na kuni no gakusei ga iru.",
+        "vietnamese": "Trường đại học này có sinh viên từ nhiều nước, trong đó có du học sinh.",
+        "highlight_keyword": "をはじめ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～をはじめ（として）; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L04-G02",
+    "domain": "grammar",
+    "pattern": "～からして",
+    "meaning": "Ngay từ… đã…; xét ngay từ…",
+    "connection": {
+      "formula": "N + からして",
+      "note": "Lấy một dấu hiệu hoặc bộ phận làm căn cứ để đánh giá toàn thể."
+    },
+    "core_nuance": "Thường đưa ra nhận xét có căn cứ từ một chi tiết dễ thấy.",
+    "mnemonic": {
+      "concept": "Dấu hiệu đầu tiên",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～からして.",
+      "story": "Chỉ nhìn cách ăn mặc cũng có thể nhận ra phong cách của người đó."
+    },
+    "examples": [
+      {
+        "japanese": "彼は服装からして、普通の人とは違う。",
+        "reading": "かれはふくそうからして、ふつうのひととはちがう。",
+        "romaji": "Kare wa fukusō kara shite, futsū no hito to wa chigau.",
+        "vietnamese": "Ngay từ cách ăn mặc, anh ấy đã khác người bình thường.",
+        "highlight_keyword": "からして"
+      },
+      {
+        "japanese": "この店は店員の態度からして、あまり印象がよくない。",
+        "reading": "このみせはてんいんのたいどからして、あまりいんしょうがよくない。",
+        "romaji": "Kono mise wa ten'in no taido kara shite, amari inshō ga yokunai.",
+        "vietnamese": "Ngay từ thái độ nhân viên, cửa hàng này đã không tạo ấn tượng tốt.",
+        "highlight_keyword": "からして"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～からして; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L04-G03",
+    "domain": "grammar",
+    "pattern": "～にわたって",
+    "meaning": "Suốt…, trải rộng trong…",
+    "connection": {
+      "formula": "N + にわたって / にわたり",
+      "note": "Chỉ phạm vi thời gian, không gian hoặc số lượng kéo dài/rộng khắp."
+    },
+    "core_nuance": "Thường đi với khoảng thời gian dài hoặc phạm vi lớn; văn phong trang trọng.",
+    "mnemonic": {
+      "concept": "Trải dài trên phạm vi",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～にわたって.",
+      "story": "Một cuộc điều tra kéo dài trên toàn quốc trong nhiều tháng."
+    },
+    "examples": [
+      {
+        "japanese": "調査は全国にわたって行われた。",
+        "reading": "ちょうさはぜんこくにわたっておこなわれた。",
+        "romaji": "Chōsa wa zenkoku ni watatte okonawareta.",
+        "vietnamese": "Cuộc điều tra được tiến hành trên phạm vi toàn quốc.",
+        "highlight_keyword": "にわたって"
+      },
+      {
+        "japanese": "彼は三十年にわたり、この会社で働いてきた。",
+        "reading": "かれはさんじゅうねんにわたり、このかいしゃではたらいてきた。",
+        "romaji": "Kare wa sanjūnen ni watari, kono kaisha de hataraite kita.",
+        "vietnamese": "Anh ấy đã làm việc tại công ty này suốt 30 năm.",
+        "highlight_keyword": "にわたり"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～にわたって; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L04-G04",
+    "domain": "grammar",
+    "pattern": "～を通じて・～を通して",
+    "meaning": "Thông qua…; suốt…",
+    "connection": {
+      "formula": "N + を通じて / を通して",
+      "note": "Diễn tả phương tiện/trung gian hoặc toàn bộ khoảng thời gian."
+    },
+    "core_nuance": "を通じて thường trang trọng hơn; cả hai có thể chỉ phương tiện hoặc thời gian liên tục.",
+    "mnemonic": {
+      "concept": "Cây cầu kết nối",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～を通じて・～を通して.",
+      "story": "Thông qua hoạt động tình nguyện, tôi quen được nhiều người."
+    },
+    "examples": [
+      {
+        "japanese": "ボランティア活動を通じて、多くの人と知り合った。",
+        "reading": "ボランティアかつどうをつうじて、おおくのひととしりあった。",
+        "romaji": "Borantia katsudō o tsūjite, ōku no hito to shiriatta.",
+        "vietnamese": "Thông qua hoạt động tình nguyện, tôi đã quen nhiều người.",
+        "highlight_keyword": "を通じて"
+      },
+      {
+        "japanese": "一年を通して、この地域は温暖な気候だ。",
+        "reading": "いちねんをとおして、このちいきはおんだんなきこうだ。",
+        "romaji": "Ichinen o tōshite, kono chiiki wa ondan na kikō da.",
+        "vietnamese": "Suốt cả năm, khu vực này có khí hậu ấm áp.",
+        "highlight_keyword": "を通して"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～を通じて・～を通して; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L04-G05",
+    "domain": "grammar",
+    "pattern": "～限り",
+    "meaning": "Trong phạm vi…; chừng nào còn…",
+    "connection": {
+      "formula": "Vる / Vない / Nである + 限り\nNの + 限り",
+      "note": "Chỉ giới hạn hoặc điều kiện còn duy trì thì kết quả vẫn đúng."
+    },
+    "core_nuance": "Có thể chỉ giới hạn hiểu biết/phạm vi hoặc điều kiện kéo dài.",
+    "mnemonic": {
+      "concept": "Giới hạn của điều kiện",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～限り.",
+      "story": "Chừng nào còn cố gắng, vẫn còn cơ hội."
+    },
+    "examples": [
+      {
+        "japanese": "私が知っている限り、彼はまだ会社を辞めていない。",
+        "reading": "わたしがしっているかぎり、かれはまだかいしゃをやめていない。",
+        "romaji": "Watashi ga shitte iru kagiri, kare wa mada kaisha o yamete inai.",
+        "vietnamese": "Theo những gì tôi biết, anh ấy vẫn chưa nghỉ việc.",
+        "highlight_keyword": "限り"
+      },
+      {
+        "japanese": "健康である限り、仕事を続けたい。",
+        "reading": "けんこうであるかぎり、しごとをつづけたい。",
+        "romaji": "Kenkō de aru kagiri, shigoto o tsuzuketai.",
+        "vietnamese": "Chừng nào còn khỏe, tôi muốn tiếp tục làm việc.",
+        "highlight_keyword": "である限り"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～限り; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L04-G06",
+    "domain": "grammar",
+    "pattern": "～だけ",
+    "meaning": "Chỉ…; hết mức có thể",
+    "connection": {
+      "formula": "Vる + だけ",
+      "note": "Diễn tả làm một việc trong phạm vi/mức độ tối đa có thể."
+    },
+    "core_nuance": "Kết hợp thường gặp như できるだけ, 好きなだけ, 見るだけ.",
+    "mnemonic": {
+      "concept": "Tối đa trong khả năng",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～だけ.",
+      "story": "Hãy nghỉ ngơi nhiều nhất có thể."
+    },
+    "examples": [
+      {
+        "japanese": "今日は好きなだけ食べてください。",
+        "reading": "きょうはすきなだけたべてください。",
+        "romaji": "Kyō wa suki na dake tabete kudasai.",
+        "vietnamese": "Hôm nay hãy ăn bao nhiêu tùy thích.",
+        "highlight_keyword": "だけ"
+      },
+      {
+        "japanese": "できるだけ早く返事をしてください。",
+        "reading": "できるだけはやくへんじをしてください。",
+        "romaji": "Dekiru dake hayaku henji o shite kudasai.",
+        "vietnamese": "Hãy trả lời sớm nhất có thể.",
+        "highlight_keyword": "できるだけ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～だけ; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

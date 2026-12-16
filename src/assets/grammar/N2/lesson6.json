@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L06-G01",
+    "domain": "grammar",
+    "pattern": "～に限らず",
+    "meaning": "Không chỉ… mà còn; không giới hạn ở…",
+    "connection": {
+      "formula": "N + に限らず",
+      "note": "Phạm vi không chỉ giới hạn ở đối tượng nêu trước mà còn mở rộng sang đối tượng khác."
+    },
+    "core_nuance": "Thường dùng khi mở rộng phạm vi từ một nhóm sang nhiều nhóm.",
+    "mnemonic": {
+      "concept": "Mở rộng phạm vi",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～に限らず.",
+      "story": "Không chỉ người trẻ mà cả người lớn tuổi cũng dùng ứng dụng."
+    },
+    "examples": [
+      {
+        "japanese": "この店は若者に限らず、年配の人にも人気がある。",
+        "reading": "このみせはわかものにかぎらず、ねんぱいのひとにもにんきがある。",
+        "romaji": "Kono mise wa wakamono ni kagirazu, nenpai no hito ni mo ninki ga aru.",
+        "vietnamese": "Cửa hàng này không chỉ được giới trẻ mà cả người lớn tuổi yêu thích.",
+        "highlight_keyword": "に限らず"
+      },
+      {
+        "japanese": "日本に限らず、世界中で環境問題が深刻になっている。",
+        "reading": "にほんにかぎらず、せかいじゅうでかんきょうもんだいがしんこくになっている。",
+        "romaji": "Nihon ni kagirazu, sekaijū de kankyō mondai ga shinkoku ni natte iru.",
+        "vietnamese": "Không chỉ ở Nhật, vấn đề môi trường đang nghiêm trọng trên toàn thế giới.",
+        "highlight_keyword": "に限らず"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～に限らず; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L06-G02",
+    "domain": "grammar",
+    "pattern": "～のみならず",
+    "meaning": "Không những… mà còn…",
+    "connection": {
+      "formula": "N + のみならず\n普通形 + のみならず",
+      "note": "Cách nói trang trọng của ～だけでなく, mở rộng thêm thông tin."
+    },
+    "core_nuance": "Thường dùng trong văn viết, phát biểu, bài báo.",
+    "mnemonic": {
+      "concept": "Không chỉ một điều",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～のみならず.",
+      "story": "Công nghệ này không chỉ tiết kiệm thời gian mà còn giảm chi phí."
+    },
+    "examples": [
+      {
+        "japanese": "この技術は時間を節約できるのみならず、費用も減らせる。",
+        "reading": "このぎじゅつはじかんをせつやくできるのみならず、ひようもへらせる。",
+        "romaji": "Kono gijutsu wa jikan o setsuyaku dekiru nomi narazu, hiyō mo heraseru.",
+        "vietnamese": "Công nghệ này không chỉ tiết kiệm thời gian mà còn giảm được chi phí.",
+        "highlight_keyword": "のみならず"
+      },
+      {
+        "japanese": "彼は英語のみならず、中国語も話せる。",
+        "reading": "かれはえいごのみならず、ちゅうごくごもはなせる。",
+        "romaji": "Kare wa Eigo nomi narazu, Chūgokugo mo hanaseru.",
+        "vietnamese": "Anh ấy không chỉ nói được tiếng Anh mà còn nói được tiếng Trung.",
+        "highlight_keyword": "のみならず"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～のみならず; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L06-G03",
+    "domain": "grammar",
+    "pattern": "～ばかりか",
+    "meaning": "Không những… mà thậm chí còn…",
+    "connection": {
+      "formula": "普通形 + ばかりか\nN / ナ形語幹 + ばかりか",
+      "note": "Thêm một thông tin có mức độ mạnh hơn hoặc ngoài dự đoán."
+    },
+    "core_nuance": "Vế sau thường tăng cấp so với vế trước.",
+    "mnemonic": {
+      "concept": "Tăng thêm mức độ",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～ばかりか.",
+      "story": "Anh ấy không chỉ không xin lỗi mà còn đổ lỗi cho người khác."
+    },
+    "examples": [
+      {
+        "japanese": "彼は謝らないばかりか、他人のせいにした。",
+        "reading": "かれはあやまらないばかりか、たにんのせいにした。",
+        "romaji": "Kare wa ayamaranai bakari ka, tanin no sei ni shita.",
+        "vietnamese": "Anh ấy không những không xin lỗi mà còn đổ lỗi cho người khác.",
+        "highlight_keyword": "ばかりか"
+      },
+      {
+        "japanese": "この店は安いばかりか、料理もおいしい。",
+        "reading": "このみせはやすいばかりか、りょうりもおいしい。",
+        "romaji": "Kono mise wa yasui bakari ka, ryōri mo oishii.",
+        "vietnamese": "Quán này không những rẻ mà món ăn còn ngon.",
+        "highlight_keyword": "ばかりか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～ばかりか; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L06-G04",
+    "domain": "grammar",
+    "pattern": "～はもとより",
+    "meaning": "…là điều đương nhiên, hơn nữa…",
+    "connection": {
+      "formula": "N + はもとより",
+      "note": "Đưa ra điều hiển nhiên trước rồi bổ sung phạm vi rộng hơn."
+    },
+    "core_nuance": "Trang trọng; thường dùng khi điều đầu tiên vốn đã được thừa nhận.",
+    "mnemonic": {
+      "concept": "Điều đương nhiên và phần mở rộng",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～はもとより.",
+      "story": "Cả tiếng Nhật lẫn tiếng Anh đều cần thiết cho công việc."
+    },
+    "examples": [
+      {
+        "japanese": "この仕事では、専門知識はもとより、経験も必要だ。",
+        "reading": "このしごとでは、せんもんちしきはもとより、けいけんもひつようだ。",
+        "romaji": "Kono shigoto de wa, senmon chishiki wa moto yori, keiken mo hitsuyō da.",
+        "vietnamese": "Công việc này đương nhiên cần kiến thức chuyên môn, hơn nữa còn cần kinh nghiệm.",
+        "highlight_keyword": "はもとより"
+      },
+      {
+        "japanese": "彼は日本語はもとより、英語も流暢に話す。",
+        "reading": "かれはにほんごはもとより、えいごもりゅうちょうにはなす。",
+        "romaji": "Kare wa Nihongo wa moto yori, Eigo mo ryūchō ni hanasu.",
+        "vietnamese": "Anh ấy nói tiếng Nhật đã đành, tiếng Anh cũng rất lưu loát.",
+        "highlight_keyword": "はもとより"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～はもとより; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L06-G05",
+    "domain": "grammar",
+    "pattern": "～上（に）",
+    "meaning": "Không những… mà còn…",
+    "connection": {
+      "formula": "普通形 + 上（に）\nナ形 + な / N + である + 上（に）",
+      "note": "Bổ sung một đặc điểm cùng chiều, thường là lý do hoặc đánh giá."
+    },
+    "core_nuance": "Hai vế có quan hệ cộng thêm, thường cùng tích cực hoặc cùng tiêu cực.",
+    "mnemonic": {
+      "concept": "Chồng thêm đặc điểm",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～上（に）.",
+      "story": "Căn phòng vừa rộng lại còn sáng."
+    },
+    "examples": [
+      {
+        "japanese": "この部屋は広い上に、日当たりもいい。",
+        "reading": "このへやはひろいうえに、ひあたりもいい。",
+        "romaji": "Kono heya wa hiroi ue ni, hiatari mo ii.",
+        "vietnamese": "Căn phòng này không những rộng mà còn có ánh sáng tốt.",
+        "highlight_keyword": "上に"
+      },
+      {
+        "japanese": "彼は親切な上に、仕事も速い。",
+        "reading": "かれはしんせつなうえに、しごともはやい。",
+        "romaji": "Kare wa shinsetsu na ue ni, shigoto mo hayai.",
+        "vietnamese": "Anh ấy không những tốt bụng mà làm việc còn nhanh.",
+        "highlight_keyword": "上に"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～上（に）; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

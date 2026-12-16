@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L22-G01",
+    "domain": "grammar",
+    "pattern": "～とみえる",
+    "meaning": "Có vẻ như…; xem ra…",
+    "connection": {
+      "formula": "普通形 + とみえる",
+      "note": "Suy đoán dựa trên dấu hiệu quan sát được."
+    },
+    "core_nuance": "Suy đoán dựa trên dấu hiệu quan sát được.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～とみえる",
+      "kanji_link": "Chú ý cách kết hợp của ～とみえる.",
+      "story": "Tình huống: Bên ngoài yên tĩnh. Có vẻ mọi người đã ngủ rồi."
+    },
+    "examples": [
+      {
+        "japanese": "外が静かだ。みんなもう寝たとみえる。",
+        "reading": "そとがしずかだ。みんなもうねたとみえる。",
+        "romaji": "Soto ga shizuka da. Minna mō neta to mieru.",
+        "vietnamese": "Bên ngoài yên tĩnh. Có vẻ mọi người đã ngủ rồi.",
+        "highlight_keyword": "とみえる"
+      },
+      {
+        "japanese": "彼は毎日練習しているとみえて、ずいぶん上達した。",
+        "reading": "かれはまいにちれんしゅうしているとみえて、ずいぶんじょうたつした。",
+        "romaji": "Kare wa mainichi renshū shite iru to miete, zuibun jōtatsu shita.",
+        "vietnamese": "Có vẻ ngày nào anh ấy cũng luyện tập nên đã tiến bộ đáng kể.",
+        "highlight_keyword": "とみえて"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～とみえる, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L22-G02",
+    "domain": "grammar",
+    "pattern": "～かねない",
+    "meaning": "Có nguy cơ…; có thể dẫn đến… (xấu)",
+    "connection": {
+      "formula": "Vます bỏ ます + かねない",
+      "note": "Khả năng tiêu cực có thể xảy ra, thường là cảnh báo."
+    },
+    "core_nuance": "Khả năng tiêu cực có thể xảy ra, thường là cảnh báo.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～かねない",
+      "kanji_link": "Chú ý cách kết hợp của ～かねない.",
+      "story": "Tình huống: Nếu tiếp tục lái xe như vậy thì có nguy cơ gây tai nạn lớn."
+    },
+    "examples": [
+      {
+        "japanese": "そんな運転を続けると、大きな事故を起こしかねない。",
+        "reading": "そんなうんてんをつづけると、おおきなじこをおこしかねない。",
+        "romaji": "Sonna unten o tsuzukeru to, ōkina jiko o okoshikanenai.",
+        "vietnamese": "Nếu tiếp tục lái xe như vậy thì có nguy cơ gây tai nạn lớn.",
+        "highlight_keyword": "かねない"
+      },
+      {
+        "japanese": "不注意な発言は、誤解を招きかねない。",
+        "reading": "ふちゅういなはつげんは、ごかいをまねきかねない。",
+        "romaji": "Fuchūi na hatsugen wa, gokai o manekikanenai.",
+        "vietnamese": "Phát ngôn thiếu cẩn trọng có thể dẫn đến hiểu lầm.",
+        "highlight_keyword": "かねない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～かねない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L22-G03",
+    "domain": "grammar",
+    "pattern": "～おそれがある",
+    "meaning": "Có nguy cơ…; e rằng…",
+    "connection": {
+      "formula": "Vる / Nの + おそれがある",
+      "note": "Cách nói trang trọng, thường dùng cảnh báo rủi ro."
+    },
+    "core_nuance": "Cách nói trang trọng, thường dùng cảnh báo rủi ro.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～おそれがある",
+      "kanji_link": "Chú ý cách kết hợp của ～おそれがある.",
+      "story": "Tình huống: Do ảnh hưởng của bão, có nguy cơ tàu điện ngừng chạy."
+    },
+    "examples": [
+      {
+        "japanese": "台風の影響で、電車が止まるおそれがある。",
+        "reading": "たいふうのえいきょうで、でんしゃがとまるおそれがある。",
+        "romaji": "Taifū no eikyō de, densha ga tomaru osore ga aru.",
+        "vietnamese": "Do ảnh hưởng của bão, có nguy cơ tàu điện ngừng chạy.",
+        "highlight_keyword": "おそれがある"
+      },
+      {
+        "japanese": "このままでは、川が氾濫するおそれがある。",
+        "reading": "このままでは、かわがはんらんするおそれがある。",
+        "romaji": "Kono mama de wa, kawa ga hanran suru osore ga aru.",
+        "vietnamese": "Nếu cứ thế này, có nguy cơ sông bị tràn bờ.",
+        "highlight_keyword": "おそれがある"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～おそれがある, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L22-G04",
+    "domain": "grammar",
+    "pattern": "～まい・～ではあるまいか",
+    "meaning": "Chắc không…; quyết không…; chẳng phải… sao?",
+    "connection": {
+      "formula": "Vる + まい / する→するまい・すまい\n普通形 + のではあるまいか",
+      "note": "まい biểu thị ý chí phủ định hoặc suy đoán phủ định; ではあるまいか nêu phỏng đoán/ý kiến."
+    },
+    "core_nuance": "まい biểu thị ý chí phủ định hoặc suy đoán phủ định; ではあるまいか nêu phỏng đoán/ý kiến.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～まい・～ではあるまいか",
+      "kanji_link": "Chú ý cách kết hợp của ～まい・～ではあるまいか.",
+      "story": "Tình huống: Anh ấy quyết sẽ không mắc lại sai lầm tương tự lần nữa."
+    },
+    "examples": [
+      {
+        "japanese": "彼はもう二度と同じ失敗はするまい。",
+        "reading": "かれはもうにどとおなじしっぱいはするまい。",
+        "romaji": "Kare wa mō nido to onaji shippai wa sumai.",
+        "vietnamese": "Anh ấy quyết sẽ không mắc lại sai lầm tương tự lần nữa.",
+        "highlight_keyword": "するまい"
+      },
+      {
+        "japanese": "この方法が最も安全なのではあるまいか。",
+        "reading": "このほうほうがもっともあんぜんなのではあるまいか。",
+        "romaji": "Kono hōhō ga mottomo anzen na no de wa arumai ka.",
+        "vietnamese": "Chẳng phải phương pháp này là an toàn nhất hay sao?",
+        "highlight_keyword": "ではあるまいか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～まい・～ではあるまいか, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L22-G05",
+    "domain": "grammar",
+    "pattern": "～に違いない・～に相違ない",
+    "meaning": "Chắc chắn là…; nhất định…",
+    "connection": {
+      "formula": "普通形 + に違いない / に相違ない\nN・ナ形 + に違いない",
+      "note": "Phán đoán chắc chắn dựa trên căn cứ; に相違ない trang trọng hơn."
+    },
+    "core_nuance": "Phán đoán chắc chắn dựa trên căn cứ; に相違ない trang trọng hơn.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～に違いない・～に相違ない",
+      "kanji_link": "Chú ý cách kết hợp của ～に違いない・～に相違ない.",
+      "story": "Tình huống: Đèn đang bật nên chắc chắn có ai đó ở nhà."
+    },
+    "examples": [
+      {
+        "japanese": "電気がついているから、誰か家にいるに違いない。",
+        "reading": "でんきがついているから、だれかいえにいるにちがいない。",
+        "romaji": "Denki ga tsuite iru kara, dareka ie ni iru ni chigainai.",
+        "vietnamese": "Đèn đang bật nên chắc chắn có ai đó ở nhà.",
+        "highlight_keyword": "に違いない"
+      },
+      {
+        "japanese": "この作品は多くの人に愛されるに相違ない。",
+        "reading": "このさくひんはおおくのひとにあいされるにそういない。",
+        "romaji": "Kono sakuhin wa ōku no hito ni aisareru ni sōi nai.",
+        "vietnamese": "Tác phẩm này chắc chắn sẽ được nhiều người yêu thích.",
+        "highlight_keyword": "に相違ない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～に違いない・～に相違ない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L22-G06",
+    "domain": "grammar",
+    "pattern": "～に決まっている",
+    "meaning": "Chắc chắn là…; rõ ràng là…",
+    "connection": {
+      "formula": "普通形 + に決まっている",
+      "note": "Phán đoán mạnh, thường thể hiện sự tin chắc/chủ quan."
+    },
+    "core_nuance": "Phán đoán mạnh, thường thể hiện sự tin chắc/chủ quan.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～に決まっている",
+      "kanji_link": "Chú ý cách kết hợp của ～に決まっている.",
+      "story": "Tình huống: Đã luyện tập nhiều như vậy thì chắc chắn sẽ đỗ."
+    },
+    "examples": [
+      {
+        "japanese": "そんなに練習したのだから、合格するに決まっている。",
+        "reading": "そんなにれんしゅうしたのだから、ごうかくするにきまっている。",
+        "romaji": "Sonna ni renshū shita no dakara, gōkaku suru ni kimatte iru.",
+        "vietnamese": "Đã luyện tập nhiều như vậy thì chắc chắn sẽ đỗ.",
+        "highlight_keyword": "に決まっている"
+      },
+      {
+        "japanese": "こんなに安いのだから、何か理由があるに決まっている。",
+        "reading": "こんなにやすいのだから、なにかりゆうがあるにきまっている。",
+        "romaji": "Konna ni yasui no dakara, nanika riyū ga aru ni kimatte iru.",
+        "vietnamese": "Rẻ đến mức này thì chắc chắn phải có lý do gì đó.",
+        "highlight_keyword": "に決まっている"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～に決まっている, giải thích cấu trúc và sắc thái."
+  }
+]

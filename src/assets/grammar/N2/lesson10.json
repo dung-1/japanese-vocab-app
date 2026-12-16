@@ -1,0 +1,134 @@
+[
+  {
+    "id": "N2-L10-G01",
+    "domain": "grammar",
+    "pattern": "～やら～やら",
+    "meaning": "Nào là… nào là…; đủ thứ…",
+    "connection": {
+      "formula": "N / Vる + やら、N / Vる + やら",
+      "note": "Liệt kê nhiều việc/sự vật, thường tạo cảm giác bận rộn hoặc hỗn độn."
+    },
+    "core_nuance": "Sắc thái người nói bị bao quanh bởi nhiều thứ.",
+    "mnemonic": {
+      "concept": "Nhiều việc dồn dập",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～やら～やら.",
+      "story": "Cuối năm có đủ thứ việc như dọn nhà, mua sắm."
+    },
+    "examples": [
+      {
+        "japanese": "年末は掃除やら買い物やらで忙しい。",
+        "reading": "ねんまつはそうじやらかいものやらでいそがしい。",
+        "romaji": "Nenmatsu wa sōji yara kaimono yara de isogashii.",
+        "vietnamese": "Cuối năm bận đủ thứ việc nào là dọn dẹp, nào là mua sắm.",
+        "highlight_keyword": "やら"
+      },
+      {
+        "japanese": "彼は泣くやら笑うやら、感情が忙しかった。",
+        "reading": "かれはなくやらわらうやら、かんじょうがいそがしかった。",
+        "romaji": "Kare wa naku yara warau yara, kanjō ga isogashikatta.",
+        "vietnamese": "Anh ấy lúc thì khóc lúc thì cười, cảm xúc thay đổi liên tục.",
+        "highlight_keyword": "やら"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～やら～やら; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L10-G02",
+    "domain": "grammar",
+    "pattern": "～というか～というか",
+    "meaning": "Nói là… cũng đúng, mà nói là… cũng đúng",
+    "connection": {
+      "formula": "普通形 + というか + 普通形 + というか",
+      "note": "Người nói đưa ra hai cách diễn đạt để mô tả một cảm giác/đánh giá khó gọi tên."
+    },
+    "core_nuance": "Thường dùng trong hội thoại, thể hiện sự tìm từ thích hợp.",
+    "mnemonic": {
+      "concept": "Khó diễn tả bằng một từ",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～というか～というか.",
+      "story": "Bộ phim vừa buồn cười vừa kỳ lạ."
+    },
+    "examples": [
+      {
+        "japanese": "あの映画は面白いというか、不思議というか、変わった作品だ。",
+        "reading": "あのえいがはおもしろいというか、ふしぎというか、かわったさくひんだ。",
+        "romaji": "Ano eiga wa omoshiroi to iu ka, fushigi to iu ka, kawatta sakuhin da.",
+        "vietnamese": "Bộ phim đó vừa thú vị, vừa kỳ lạ, là một tác phẩm khác thường.",
+        "highlight_keyword": "というか"
+      },
+      {
+        "japanese": "彼の説明は簡単というか、少し雑というか、分かりにくかった。",
+        "reading": "かれのせつめいはかんたんというか、すこしざつというか、わかりにくかった。",
+        "romaji": "Kare no setsumei wa kantan to iu ka, sukoshi zatsu to iu ka, wakarinikukatta.",
+        "vietnamese": "Cách giải thích của anh ấy vừa đơn giản, vừa hơi sơ sài nên khó hiểu.",
+        "highlight_keyword": "というか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～というか～というか; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L10-G03",
+    "domain": "grammar",
+    "pattern": "～にしても～にしても・～にしろ～にしろ・～にせよ～にせよ",
+    "meaning": "Dù là… hay là… thì…",
+    "connection": {
+      "formula": "N / 普通形 + にしても / にしろ / にせよ（lặp lại）",
+      "note": "Nêu hai trường hợp khác nhau nhưng kết luận phía sau đều giống nhau."
+    },
+    "core_nuance": "Dùng để bao quát các khả năng; にしろ・にせよ trang trọng/cứng hơn.",
+    "mnemonic": {
+      "concept": "Hai lựa chọn, một kết luận",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～にしても～にしても・～にしろ～にしろ・～にせよ～にせよ.",
+      "story": "Dù đi bằng tàu hay xe buýt cũng cần đặt vé trước."
+    },
+    "examples": [
+      {
+        "japanese": "電車にしてもバスにしても、時間を確認したほうがいい。",
+        "reading": "でんしゃにしてもバスにしても、じかんをかくにんしたほうがいい。",
+        "romaji": "Densha ni shite mo basu ni shite mo, jikan o kakunin shita hō ga ii.",
+        "vietnamese": "Dù đi tàu hay xe buýt, bạn cũng nên kiểm tra thời gian.",
+        "highlight_keyword": "にしても"
+      },
+      {
+        "japanese": "参加するにせよ、しないにせよ、今日中に返事をください。",
+        "reading": "さんかするにせよ、しないにせよ、きょうじゅうにへんじをください。",
+        "romaji": "Sanka suru ni seyo, shinai ni seyo, kyōjū ni henji o kudasai.",
+        "vietnamese": "Dù tham gia hay không, hãy trả lời trong hôm nay.",
+        "highlight_keyword": "にせよ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～にしても～にしても・～にしろ～にしろ・～にせよ～にせよ; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  },
+  {
+    "id": "N2-L10-G04",
+    "domain": "grammar",
+    "pattern": "～といった",
+    "meaning": "Như là…; chẳng hạn như…",
+    "connection": {
+      "formula": "N + といった + N",
+      "note": "Đưa ra ví dụ đại diện cho nhóm sự vật/sự việc."
+    },
+    "core_nuance": "Thường dùng trong văn viết để liệt kê ví dụ.",
+    "mnemonic": {
+      "concept": "Ví dụ tiêu biểu",
+      "kanji_link": "Ghi nhớ trọng tâm của mẫu ～といった.",
+      "story": "Các môn như toán, lý và hóa."
+    },
+    "examples": [
+      {
+        "japanese": "数学や物理学といった科目が好きです。",
+        "reading": "すうがくやぶつりがくといったかもくがすきです。",
+        "romaji": "Sūgaku ya butsuri-gaku to itta kamoku ga suki desu.",
+        "vietnamese": "Tôi thích những môn như toán học và vật lý.",
+        "highlight_keyword": "といった"
+      },
+      {
+        "japanese": "京都や奈良といった古い町を訪れたい。",
+        "reading": "きょうとやならといったふるいまちをおとずれたい。",
+        "romaji": "Kyōto ya Nara to itta furui machi o otozuretai.",
+        "vietnamese": "Tôi muốn thăm những thành phố cổ như Kyoto và Nara.",
+        "highlight_keyword": "といった"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo một câu N2 tự nhiên dùng mẫu ～といった; giải thích vì sao mẫu này phù hợp với ngữ cảnh."
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "N2-L16-G01",
+    "domain": "grammar",
+    "pattern": "～によって",
+    "meaning": "Do…; bởi…; tùy theo…; bằng cách…",
+    "connection": {
+      "formula": "N + によって",
+      "note": "Có nhiều nghĩa: nguyên nhân, tác nhân bị động, phương tiện hoặc sự khác biệt tùy trường hợp."
+    },
+    "core_nuance": "Cần nhìn vị ngữ và ngữ cảnh để xác định nghĩa.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～によって",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～によって.",
+      "story": "Tình huống ghi nhớ: Tòa nhà này được thiết kế bởi một kiến trúc sư nổi tiếng."
+    },
+    "examples": [
+      {
+        "japanese": "この建物は有名な建築家によって設計された。",
+        "reading": "このたてものはゆうめいなけんちくかによってせっけいされた。",
+        "romaji": "Kono tatemono wa yūmei na kenchikuka ni yotte sekkei sareta.",
+        "vietnamese": "Tòa nhà này được thiết kế bởi một kiến trúc sư nổi tiếng.",
+        "highlight_keyword": "によって"
+      },
+      {
+        "japanese": "国によって、食事の習慣は違う。",
+        "reading": "くにによって、しょくじのしゅうかんはちがう。",
+        "romaji": "Kuni ni yotte, shokuji no shūkan wa chigau.",
+        "vietnamese": "Thói quen ăn uống khác nhau tùy từng quốc gia.",
+        "highlight_keyword": "によって"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～によって; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L16-G02",
+    "domain": "grammar",
+    "pattern": "～ものだから・～もので・～もの",
+    "meaning": "Bởi vì… (lý do/biện minh)",
+    "connection": {
+      "formula": "普通形 + ものだから / もので / もの",
+      "note": "Nêu lý do mang tính giải thích/biện minh, thường liên quan hoàn cảnh cá nhân."
+    },
+    "core_nuance": "ものだから có sắc thái giải thích, đôi khi là lời thanh minh.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～ものだから・～もので・～もの",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～ものだから・～もので・～もの.",
+      "story": "Tình huống ghi nhớ: Vì đường đông nên tôi đã đến muộn."
+    },
+    "examples": [
+      {
+        "japanese": "道が混んでいたものだから、遅れてしまいました。",
+        "reading": "みちがこんでいたものだから、おくれてしまいました。",
+        "romaji": "Michi ga konde ita mono dakara, okurete shimaimashita.",
+        "vietnamese": "Vì đường đông nên tôi đã đến muộn.",
+        "highlight_keyword": "ものだから"
+      },
+      {
+        "japanese": "初めての経験なもので、よく分かりません。",
+        "reading": "はじめてのけいけんなもので、よくわかりません。",
+        "romaji": "Hajimete no keiken na mono de, yoku wakarimasen.",
+        "vietnamese": "Vì đây là trải nghiệm lần đầu nên tôi không hiểu rõ lắm.",
+        "highlight_keyword": "もので"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものだから・～もので・～もの; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L16-G03",
+    "domain": "grammar",
+    "pattern": "～おかげだ／～せいだ",
+    "meaning": "Nhờ… / tại…",
+    "connection": {
+      "formula": "普通形 + おかげだ / せいだ\nN + の + おかげ / せい",
+      "note": "おかげ: kết quả tốt nhờ nguyên nhân; せい: kết quả xấu do nguyên nhân."
+    },
+    "core_nuance": "Hai mẫu đối lập sắc thái tích cực và tiêu cực.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～おかげだ／～せいだ",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～おかげだ／～せいだ.",
+      "story": "Tình huống ghi nhớ: Nhờ thầy/cô mà tôi đã đỗ kỳ thi."
+    },
+    "examples": [
+      {
+        "japanese": "先生のおかげで、試験に合格できた。",
+        "reading": "せんせいのおかげで、しけんにごうかくできた。",
+        "romaji": "Sensei no okage de, shiken ni gōkaku dekita.",
+        "vietnamese": "Nhờ thầy/cô mà tôi đã đỗ kỳ thi.",
+        "highlight_keyword": "おかげで"
+      },
+      {
+        "japanese": "寝不足のせいで、仕事に集中できない。",
+        "reading": "ねぶそくのせいで、しごとにしゅうちゅうできない。",
+        "romaji": "Nebusoku no sei de, shigoto ni shūchū dekinai.",
+        "vietnamese": "Tại thiếu ngủ nên tôi không thể tập trung làm việc.",
+        "highlight_keyword": "せいで"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～おかげだ／～せいだ; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L16-G04",
+    "domain": "grammar",
+    "pattern": "～あまり・あまりの～に",
+    "meaning": "Vì quá… nên…",
+    "connection": {
+      "formula": "Vる / Nの + あまり\nあまりの + N + に",
+      "note": "Mức độ quá cao dẫn đến kết quả đặc biệt."
+    },
+    "core_nuance": "Thường diễn tả cảm xúc/trạng thái mạnh ngoài kiểm soát.",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～あまり・あまりの～に",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～あまり・あまりの～に.",
+      "story": "Tình huống ghi nhớ: Vì quá lo lắng nên tôi đã gọi điện nhiều lần."
+    },
+    "examples": [
+      {
+        "japanese": "心配するあまり、何度も電話してしまった。",
+        "reading": "しんぱいするあまり、なんどもでんわしてしまった。",
+        "romaji": "Shinpai suru amari, nando mo denwa shite shimatta.",
+        "vietnamese": "Vì quá lo lắng nên tôi đã gọi điện nhiều lần.",
+        "highlight_keyword": "あまり"
+      },
+      {
+        "japanese": "あまりの暑さに、外へ出る気になれなかった。",
+        "reading": "あまりのあつさに、そとへでるきになれなかった。",
+        "romaji": "Amari no atsusa ni, soto e deru ki ni narenakatta.",
+        "vietnamese": "Vì nóng quá nên tôi chẳng muốn ra ngoài.",
+        "highlight_keyword": "あまりの"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～あまり・あまりの～に; nêu cấu trúc và phân biệt sắc thái."
+  },
+  {
+    "id": "N2-L16-G05",
+    "domain": "grammar",
+    "pattern": "～につき",
+    "meaning": "Do…; vì…; mỗi…",
+    "connection": {
+      "formula": "N + につき",
+      "note": "Dùng trong thông báo trang trọng để nêu lý do hoặc đơn vị tính."
+    },
+    "core_nuance": "Hai nghĩa chính: lý do (臨時休業につき) và mỗi đơn vị (一人につき).",
+    "mnemonic": {
+      "concept": "Ghi nhớ ～につき",
+      "kanji_link": "Chú ý dạng kết nối và sắc thái của ～につき.",
+      "story": "Tình huống ghi nhớ: Do đang thi công nên đường bị cấm lưu thông."
+    },
+    "examples": [
+      {
+        "japanese": "工事中につき、通行止めです。",
+        "reading": "こうじちゅうにつき、つうこうどめです。",
+        "romaji": "Kōji-chū ni tsuki, tsūkōdome desu.",
+        "vietnamese": "Do đang thi công nên đường bị cấm lưu thông.",
+        "highlight_keyword": "につき"
+      },
+      {
+        "japanese": "参加者一人につき、資料を一部お渡しします。",
+        "reading": "さんかしゃひとりにつき、しりょうをいちぶおわたしします。",
+        "romaji": "Sankasha hitori ni tsuki, shiryō o ichibu owatashi shimasu.",
+        "vietnamese": "Mỗi người tham gia sẽ được phát một bộ tài liệu.",
+        "highlight_keyword": "につき"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～につき; nêu cấu trúc và phân biệt sắc thái."
+  }
+]

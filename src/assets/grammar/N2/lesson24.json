@@ -1,0 +1,200 @@
+[
+  {
+    "id": "N2-L24-G01",
+    "domain": "grammar",
+    "pattern": "～（よう）ではないか",
+    "meaning": "Hãy cùng…; chúng ta hãy…",
+    "connection": {
+      "formula": "V意向形 + ではないか / じゃないか",
+      "note": "Trang trọng/hùng biện hơn ～ましょう."
+    },
+    "core_nuance": "Trang trọng/hùng biện hơn ～ましょう.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～（よう）ではないか",
+      "kanji_link": "Chú ý cách kết hợp của ～（よう）ではないか.",
+      "story": "Tình huống: Hãy cùng chung sức giải quyết vấn đề này."
+    },
+    "examples": [
+      {
+        "japanese": "力を合わせて、この問題を解決しようではないか。",
+        "reading": "ちからをあわせて、このもんだいをかいけつしようではないか。",
+        "romaji": "Chikara o awasete, kono mondai o kaiketsu shiyō de wa nai ka.",
+        "vietnamese": "Hãy cùng chung sức giải quyết vấn đề này.",
+        "highlight_keyword": "しようではないか"
+      },
+      {
+        "japanese": "みんなで新しい町を作ろうではありませんか。",
+        "reading": "みんなであたらしいまちをつくろうではありませんか。",
+        "romaji": "Minna de atarashii machi o tsukurō de wa arimasen ka.",
+        "vietnamese": "Chúng ta hãy cùng xây dựng một thành phố mới.",
+        "highlight_keyword": "ろうではありませんか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～（よう）ではないか, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L24-G02",
+    "domain": "grammar",
+    "pattern": "～ことだ",
+    "meaning": "Nên…; điều quan trọng là…",
+    "connection": {
+      "formula": "Vる / Vない + ことだ",
+      "note": "Thường là lời khuyên trực tiếp, không dùng để ra lệnh thô bạo."
+    },
+    "core_nuance": "Thường là lời khuyên trực tiếp, không dùng để ra lệnh thô bạo.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ことだ",
+      "kanji_link": "Chú ý cách kết hợp của ～ことだ.",
+      "story": "Tình huống: Nếu muốn tiến bộ thì nên luyện tập mỗi ngày."
+    },
+    "examples": [
+      {
+        "japanese": "上達したければ、毎日練習することだ。",
+        "reading": "じょうたつしたければ、まいにちれんしゅうすることだ。",
+        "romaji": "Jōtatsu shitakereba, mainichi renshū suru koto da.",
+        "vietnamese": "Nếu muốn tiến bộ thì nên luyện tập mỗi ngày.",
+        "highlight_keyword": "ことだ"
+      },
+      {
+        "japanese": "疲れているときは、無理をしないことだ。",
+        "reading": "つかれているときは、むりをしないことだ。",
+        "romaji": "Tsukarete iru toki wa, muri o shinai koto da.",
+        "vietnamese": "Khi mệt thì không nên cố quá sức.",
+        "highlight_keyword": "ことだ"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ことだ, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L24-G03",
+    "domain": "grammar",
+    "pattern": "～ものだ・～ものではない",
+    "meaning": "Nên…; không nên… (quy tắc/đạo lý)",
+    "connection": {
+      "formula": "Vる / Vない + ものだ / ものではない",
+      "note": "Khác ～ものだ hồi tưởng/thói quen; ngữ cảnh chỉ quy tắc."
+    },
+    "core_nuance": "Khác ～ものだ hồi tưởng/thói quen; ngữ cảnh chỉ quy tắc.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ものだ・～ものではない",
+      "kanji_link": "Chú ý cách kết hợp của ～ものだ・～ものではない.",
+      "story": "Tình huống: Nên lắng nghe người khác nói đến cuối."
+    },
+    "examples": [
+      {
+        "japanese": "人の話は最後まで聞くものだ。",
+        "reading": "ひとのはなしはさいごまできくものだ。",
+        "romaji": "Hito no hanashi wa saigo made kiku mono da.",
+        "vietnamese": "Nên lắng nghe người khác nói đến cuối.",
+        "highlight_keyword": "ものだ"
+      },
+      {
+        "japanese": "人の悪口を言うものではない。",
+        "reading": "ひとのわるぐちをいうものではない。",
+        "romaji": "Hito no waruguchi o iu mono de wa nai.",
+        "vietnamese": "Không nên nói xấu người khác.",
+        "highlight_keyword": "ものではない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものだ・～ものではない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L24-G04",
+    "domain": "grammar",
+    "pattern": "～ことはない",
+    "meaning": "Không cần phải…",
+    "connection": {
+      "formula": "Vる + ことはない",
+      "note": "Thường dùng để trấn an hoặc giảm lo lắng."
+    },
+    "core_nuance": "Thường dùng để trấn an hoặc giảm lo lắng.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ことはない",
+      "kanji_link": "Chú ý cách kết hợp của ～ことはない.",
+      "story": "Tình huống: Không cần phải lo lắng đến thế."
+    },
+    "examples": [
+      {
+        "japanese": "そんなに心配することはない。",
+        "reading": "そんなにしんぱいすることはない。",
+        "romaji": "Sonna ni shinpai suru koto wa nai.",
+        "vietnamese": "Không cần phải lo lắng đến thế.",
+        "highlight_keyword": "ことはない"
+      },
+      {
+        "japanese": "まだ時間があるから、急ぐことはない。",
+        "reading": "まだじかんがあるから、いそぐことはない。",
+        "romaji": "Mada jikan ga aru kara, isogu koto wa nai.",
+        "vietnamese": "Vẫn còn thời gian nên không cần vội.",
+        "highlight_keyword": "ことはない"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ことはない, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L24-G05",
+    "domain": "grammar",
+    "pattern": "～まい・～（よう）か～まいか",
+    "meaning": "Quyết không…; phân vân có… hay không",
+    "connection": {
+      "formula": "Vる + まい\nV意向形 + か + Vるまいか",
+      "note": "まい mang sắc thái văn viết; ～ようか～まいか thể hiện do dự."
+    },
+    "core_nuance": "まい mang sắc thái văn viết; ～ようか～まいか thể hiện do dự.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～まい・～（よう）か～まいか",
+      "kanji_link": "Chú ý cách kết hợp của ～まい・～（よう）か～まいか.",
+      "story": "Tình huống: Tôi quyết không mắc lại sai lầm tương tự."
+    },
+    "examples": [
+      {
+        "japanese": "もう二度と同じ失敗はするまい。",
+        "reading": "もうにどとおなじしっぱいはするまい。",
+        "romaji": "Mō nido to onaji shippai wa sumai.",
+        "vietnamese": "Tôi quyết không mắc lại sai lầm tương tự.",
+        "highlight_keyword": "するまい"
+      },
+      {
+        "japanese": "行こうか行くまいか、まだ決めていない。",
+        "reading": "いこうかいくまいか、まだきめていない。",
+        "romaji": "Ikō ka iku mai ka, mada kimete inai.",
+        "vietnamese": "Tôi vẫn chưa quyết định nên đi hay không.",
+        "highlight_keyword": "行くまいか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～まい・～（よう）か～まいか, giải thích cấu trúc và sắc thái."
+  },
+  {
+    "id": "N2-L24-G06",
+    "domain": "grammar",
+    "pattern": "～ものか",
+    "meaning": "Đời nào…; nhất định không…",
+    "connection": {
+      "formula": "普通形 + ものか（もんか）",
+      "note": "Thân mật, cảm xúc mạnh."
+    },
+    "core_nuance": "Thân mật, cảm xúc mạnh.",
+    "mnemonic": {
+      "concept": "Nhớ sắc thái ～ものか",
+      "kanji_link": "Chú ý cách kết hợp của ～ものか.",
+      "story": "Tình huống: Chuyện như thế này thì đời nào tôi chịu thua."
+    },
+    "examples": [
+      {
+        "japanese": "こんなことで負けるものか。",
+        "reading": "こんなことでまけるものか。",
+        "romaji": "Konna koto de makeru mono ka.",
+        "vietnamese": "Chuyện như thế này thì đời nào tôi chịu thua.",
+        "highlight_keyword": "ものか"
+      },
+      {
+        "japanese": "あんな人に謝るものか。",
+        "reading": "あんなひとにあやまるものか。",
+        "romaji": "Anna hito ni ayamaru mono ka.",
+        "vietnamese": "Tôi đời nào xin lỗi người như thế.",
+        "highlight_keyword": "ものか"
+      }
+    ],
+    "ai_ollama_prompt_hint": "Tạo câu N2 tự nhiên dùng ～ものか, giải thích cấu trúc và sắc thái."
+  }
+]
