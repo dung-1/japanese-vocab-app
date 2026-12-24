@@ -31,6 +31,7 @@ export class KanjiSprintComponent implements OnInit {
   readonly totalDays = 15;
   readonly questionsPerDay = 40;
   readonly lessonCount = 48;
+  readonly days = Array.from({ length: 15 }, (_, i) => i + 1);
   allKanji: KanjiEntry[] = [];
   dailyKanji: KanjiEntry[][] = [];
   progress: SprintProgress | null = null;
@@ -95,6 +96,10 @@ export class KanjiSprintComponent implements OnInit {
 
   get currentQuestion(): SprintQuestion | null {
     return this.questions[this.questionIndex] ?? null;
+  }
+
+  get dueReviewCount(): number {
+    return this.reviewStats.filter(stat => stat.next_review_day <= this.selectedDay).length;
   }
 
   get selectedDayKanjiCount(): number {
