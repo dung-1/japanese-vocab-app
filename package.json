@@ -27,12 +27,15 @@
     "@capacitor/android": "^7.1.0",
     "@capacitor/cli": "^7.1.0",
     "@capacitor/core": "^7.1.0",
+    "@modelcontextprotocol/server": "^2.6.0",
     "@supabase/supabase-js": "^2.40.0",
     "express": "^4.18.2",
     "japanese-vocab-app": "file:",
+    "mcp-handler": "^2.6.0",
     "openai": "^4.86.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
+    "zod4": "npm:zod@^4.6.7",
     "zone.js": "~0.15.0"
   },
   "devDependencies": {

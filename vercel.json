@@ -41,5 +41,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/mcp.ts": {
+      "includeFiles": "src/assets/{vocab-data,grammar,kanji-words-data,adverb-data}/**/*.json"
+    }
+  }
 }
