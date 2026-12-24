@@ -120,8 +120,13 @@ export class KanjiSprintComponent implements OnInit {
       .map(stat => this.allKanji.find(k => k.kanji === stat.kanji))
       .filter((item): item is KanjiEntry => !!item);
     const reviewSet = dueReviews.slice(0, 10);
-    const freshSet = this.shuffle([...source]).slice(0, this.questionsPerDay - reviewSet.length);
-    const questionPool = this.shuffle([...new Map([...reviewSet, ...freshSet].map(k => [k.kanji, k])).values()]);
+    const reviewKeys = new Set(reviewSet.map(item => item.kanji));
+    const freshSet = this.shuffle(source.filter(item => !reviewKeys.has(item.kanji)))
+      .slice(0, this.questionsPerDay - reviewSet.length);
+    const selectedKeys = new Set([...reviewSet, ...freshSet].map(item => item.kanji));
+    const fallbackSet = this.shuffle(this.allKanji.filter(item => !selectedKeys.has(item.kanji)))
+      .slice(0, this.questionsPerDay - reviewSet.length - freshSet.length);
+    const questionPool = this.shuffle([...reviewSet, ...freshSet, ...fallbackSet]);
     const types: (keyof KanjiEntry)[] = ['nghia', 'amHan', 'onyomi', 'kunyomi'];
     this.questions = questionPool.slice(0, this.questionsPerDay).map((kanji, index) => {
       const type = types[index % types.length];
