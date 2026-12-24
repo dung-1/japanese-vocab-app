@@ -1,4 +1,5 @@
 import { createMcpHandler, withMcpAuth } from 'mcp-handler';
+import type { AuthInfo } from '@modelcontextprotocol/server';
 import { z } from 'zod4';
 import {
   getLearningCatalog,
