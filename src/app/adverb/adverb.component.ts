@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { LearningAdditionsService } from '../services/learning-additions.service';
 
 export interface AdverbExample { sentence: string; reading: string; meaning: string; }
 export interface AdverbEntry {
@@ -25,8 +26,10 @@ export class AdverbComponent implements OnInit {
   selectedAnswer: string | null = null;
   answers: { word: string; selected: string; correct: string; ok: boolean }[] = [];
   quizFinished = false;
+  private stopRealtime: (() => void) | null = null;
+  private lessonRequestId = 0;
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient, private additions: LearningAdditionsService) {}
   ngOnInit(): void { this.loadManifest(); }
   loadManifest(): void {
     this.http.get<LevelManifest>(`assets/adverb-data/${this.selectedLevel}/manifest.json`).subscribe({
@@ -38,14 +41,28 @@ export class AdverbComponent implements OnInit {
   selectLesson(value: string): void {
     if (!value) { this.selectedLesson = null; this.entries = []; return; }
     const lesson = Number(value); this.selectedLesson = lesson; this.loading = true; this.error = '';
+    const requestId = ++this.lessonRequestId;
+    this.stopRealtime?.();
+    this.stopRealtime = this.additions.subscribeToLesson('adverb', this.selectedLevel, lesson, entry => {
+      if (requestId !== this.lessonRequestId) return;
+      this.entries = this.additions.mergeEntries(this.entries as unknown as Record<string, unknown>[], [entry], 'word') as unknown as AdverbEntry[];
+    });
     this.http.get<AdverbEntry[]>(`assets/adverb-data/${this.selectedLevel}/lesson${lesson}.json`).subscribe({
       next: data => {
         if (data.length !== 10) { this.error = `Lesson này có ${data.length} từ; quy tắc hiện tại yêu cầu đúng 10 từ.`; }
-        this.entries = data; this.index = 0; this.flipped = false; this.loading = false; this.resetQuiz();
+        void this.applyAdditions(data, this.selectedLevel, lesson, requestId);
+        this.index = 0; this.flipped = false; this.loading = false; this.resetQuiz();
       },
       error: () => { this.entries = []; this.loading = false; this.error = 'Không tải được dữ liệu bài học. Hãy kiểm tra file JSON.'; }
     });
   }
+  private async applyAdditions(data: AdverbEntry[], level: string, lesson: number, requestId: number): Promise<void> {
+    const additions = await this.additions.getLessonAdditions('adverb', level, lesson);
+    if (requestId === this.lessonRequestId) {
+      this.entries = this.additions.mergeEntries(data as unknown as Record<string, unknown>[], additions, 'word') as unknown as AdverbEntry[];
+    }
+  }
+
   get current(): AdverbEntry | null { return this.entries[this.index] || null; }
   next(): void { if (this.entries.length) { this.index = (this.index + 1) % this.entries.length; this.flipped = false; } }
   previous(): void { if (this.entries.length) { this.index = (this.index - 1 + this.entries.length) % this.entries.length; this.flipped = false; } }
