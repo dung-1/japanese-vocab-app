@@ -2,6 +2,7 @@ import { HttpClient } from '@angular/common/http';
 import { Inject, Injectable, PLATFORM_ID } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
 import { GrammarItem, GrammarQuizQuestion, GrammarQuizResult } from '../models/grammar.model';
+import { LearningAdditionsService } from '../../services/learning-additions.service';
 
 export interface GrammarSectionConfig {
   id: string;
@@ -79,7 +80,8 @@ export class GrammarService {
 
   constructor(
     private http: HttpClient,
-    @Inject(PLATFORM_ID) private platformId: object
+    @Inject(PLATFORM_ID) private platformId: object,
+    private additions: LearningAdditionsService
   ) {}
 
   // ─── Data Loading ─────────────────────────────────────────────────────────
@@ -107,18 +109,30 @@ export class GrammarService {
 
       const key = this.cacheKey(level, lesson);
       const cached = localStorage.getItem(key);
-      if (cached) { resolve(this.shuffle(JSON.parse(cached))); return; }
+      if (cached) {
+        void this.mergeGrammarAdditions(JSON.parse(cached), level, lesson).then(items => resolve(this.shuffle(items)));
+        return;
+      }
 
       this.http
         .get<GrammarItem[]>(`assets/grammar/${level}/lesson${lesson}.json`)
         .subscribe({
           next: (data) => {
             localStorage.setItem(key, JSON.stringify(data));
-            resolve(this.shuffle([...data]));
+            void this.mergeGrammarAdditions(data, level, lesson).then(items => resolve(this.shuffle(items)));
           },
           error: () => resolve([]),
         });
     });
+  }
+
+  subscribeToLessonAdditions(level: string, lesson: number, onInsert: (entry: GrammarItem) => void): () => void {
+    return this.additions.subscribeToLesson('grammar', level, lesson, entry => onInsert(entry as unknown as GrammarItem));
+  }
+
+  private async mergeGrammarAdditions(data: GrammarItem[], level: string, lesson: number): Promise<GrammarItem[]> {
+    const additions = await this.additions.getLessonAdditions('grammar', level, lesson);
+    return this.additions.mergeEntries(data as unknown as Record<string, unknown>[], additions, 'pattern') as unknown as GrammarItem[];
   }
 
   // ─── Quiz Generation ──────────────────────────────────────────────────────
