@@ -1,4 +1,3 @@
-import type { AuthInfo } from '@modelcontextprotocol/server';
 import { createMcpHandler, withMcpAuth } from 'mcp-handler';
 import { z } from 'zod4';
 import {
