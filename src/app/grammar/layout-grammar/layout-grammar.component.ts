@@ -51,14 +51,25 @@ export class LayoutGrammarComponent implements OnInit, OnDestroy {
     this.currentLesson = sel.lesson;
     const requestId = ++this.lessonRequestId;
     this.stopRealtime?.();
+    const liveEntries: GrammarItem[] = [];
+    let initialLoadFinished = false;
     this.stopRealtime = this.grammarService.subscribeToLessonAdditions(sel.level, sel.lesson, entry => {
       if (requestId !== this.lessonRequestId) return;
-      const key = entry.pattern?.normalize('NFKC').trim().toLocaleLowerCase();
-      if (!key || this.selectedItems.some(item => item.pattern.normalize('NFKC').trim().toLocaleLowerCase() === key)) return;
-      this.selectedItems = [...this.selectedItems, entry];
+      if (!initialLoadFinished) { liveEntries.push(entry); return; }
+      this.appendUnique(entry);
     });
-    this.selectedItems = await this.grammarService.loadLesson(sel.level, sel.lesson);
+    const loaded = await this.grammarService.loadLesson(sel.level, sel.lesson);
+    if (requestId !== this.lessonRequestId) return;
+    this.selectedItems = loaded;
+    initialLoadFinished = true;
+    liveEntries.forEach(entry => this.appendUnique(entry));
     this.loading = false;
+  }
+
+  private appendUnique(entry: GrammarItem): void {
+    const key = entry.pattern?.normalize('NFKC').trim().toLocaleLowerCase();
+    if (!key || this.selectedItems.some(item => item.pattern.normalize('NFKC').trim().toLocaleLowerCase() === key)) return;
+    this.selectedItems = [...this.selectedItems, entry];
   }
 
   onQuizDone(results: GrammarQuizResult[]): void {
