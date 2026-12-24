@@ -1,6 +1,7 @@
 import { Component, Inject, PLATFORM_ID } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { isPlatformBrowser } from '@angular/common';
+import { LearningAdditionsService } from '../../services/learning-additions.service';
 
 @Component({
   selector: 'app-layout-kanji-words',
@@ -11,10 +12,13 @@ import { isPlatformBrowser } from '@angular/common';
 export class LayoutKanjiWordsComponent {
   selectedLessonVocab: any[] = [];
   studyMode: 'flashcard' | 'quiz' = 'flashcard';
+  private stopRealtime: (() => void) | null = null;
+  private lessonRequestId = 0;
 
   constructor(
     private http: HttpClient,
     @Inject(PLATFORM_ID) private platformId: Object,
+    private additions: LearningAdditionsService,
   ) {
     if (isPlatformBrowser(this.platformId)) {
       this.preloadVocabData();
@@ -58,6 +62,12 @@ export class LayoutKanjiWordsComponent {
 
   onLessonSelected(payload: { level: string; lessonNumber: number }) {
     const { level, lessonNumber } = payload;
+    const requestId = ++this.lessonRequestId;
+    this.stopRealtime?.();
+    this.stopRealtime = this.additions.subscribeToLesson('kanji', level, lessonNumber, entry => {
+      if (requestId !== this.lessonRequestId) return;
+      this.selectedLessonVocab = this.additions.mergeEntries(this.selectedLessonVocab, [entry], 'kanji');
+    });
     if (isPlatformBrowser(this.platformId)) {
       // Always fetch fresh data from HTTP to ensure latest updates
       // Use cache-busting timestamp to prevent browser HTTP cache
@@ -69,7 +79,7 @@ export class LayoutKanjiWordsComponent {
         >(`assets/kanji-words-data/${level}/lesson${lessonNumber}.json${cacheBuster}`)
         .subscribe({
           next: (data) => {
-            this.selectedLessonVocab = this.shuffleArray([...data]);
+            void this.applyAdditions(data, level, lessonNumber, requestId);
             // Update localStorage with fresh data
             localStorage.setItem(cacheKey, JSON.stringify(data));
           },
@@ -77,9 +87,7 @@ export class LayoutKanjiWordsComponent {
             // Fallback to cached data if HTTP fetch fails
             const cachedData = localStorage.getItem(cacheKey);
             if (cachedData) {
-              this.selectedLessonVocab = this.shuffleArray(
-                JSON.parse(cachedData),
-              );
+              void this.applyAdditions(JSON.parse(cachedData), level, lessonNumber, requestId);
             } else {
               this.selectedLessonVocab = [];
             }
@@ -87,6 +95,13 @@ export class LayoutKanjiWordsComponent {
         });
     } else {
       this.selectedLessonVocab = [];
+    }
+  }
+
+  private async applyAdditions(data: any[], level: string, lesson: number, requestId: number): Promise<void> {
+    const additions = await this.additions.getLessonAdditions('kanji', level, lesson);
+    if (requestId === this.lessonRequestId) {
+      this.selectedLessonVocab = this.shuffleArray(this.additions.mergeEntries(data, additions, 'kanji'));
     }
   }
 
