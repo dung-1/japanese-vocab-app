@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import type { AuthInfo } from '@modelcontextprotocol/server';
 import {
   hasLearningWriteScope,
   requireLearningWriteScope,
@@ -36,13 +37,13 @@ test('scope guard rejects anonymous and read-only contexts', () => {
 });
 
 test('scope guard accepts a context with learning:write', () => {
-  const ctx = { http: { authInfo: { token: 'secret', scopes: ['learning:write'] } } };
+  const ctx = { http: { authInfo: { token: 'secret', scopes: ['learning:write'] } as AuthInfo } };
   assert.equal(hasLearningWriteScope(ctx), true);
   assert.doesNotThrow(() => requireLearningWriteScope(ctx));
 });
 
 test('scope guard does not accept an unrelated scope', () => {
-  const ctx = { http: { authInfo: { token: 'secret', scopes: ['profile:read'] } } };
+  const ctx = { http: { authInfo: { token: 'secret', scopes: ['profile:read'] } as AuthInfo } };
   assert.equal(hasLearningWriteScope(ctx), false);
   assert.throws(() => requireLearningWriteScope(ctx), /Forbidden/);
 });
