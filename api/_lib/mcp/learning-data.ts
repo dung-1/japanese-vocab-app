@@ -15,7 +15,7 @@ const ALLOWED_LEVELS: Record<LearningDataset, readonly LearningLevel[]> = {
   vocabulary: ['N2', 'N3', 'N4', 'N5', 'N6'],
   grammar: ['N2', 'N3'],
   kanji: ['N2', 'N3', 'N4'],
-  adverb: ['N1', 'N2', 'N3', 'N4', 'N5'],
+  adverb: ['N3'],
 };
 
 export interface LearningEntry {
