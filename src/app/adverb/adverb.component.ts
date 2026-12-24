@@ -3,7 +3,7 @@ import { HttpClient } from '@angular/common/http';
 import { LearningAdditionsService } from '../services/learning-additions.service';
 
 export interface AdverbExample { sentence: string; reading: string; meaning: string; }
-export interface AdverbEntry {
+export interface AdverbEntry extends Record<string, unknown> {
   word: string; hiragana: string; hanViet?: string; meaning: string; level: string;
   examples: AdverbExample[]; note?: string;
 }
@@ -70,8 +70,8 @@ export class AdverbComponent implements OnInit, OnDestroy {
       'adverb', this.selectedLevel, lesson,
       addition => {
         this.entries = this.learningAdditions.mergeEntries(
-          this.entries, [addition], 'word',
-        ) as AdverbEntry[];
+          this.entries, [addition], 'word'
+        ) as unknown as AdverbEntry[];
         this.updateLessonCountWarning();
       },
     );
