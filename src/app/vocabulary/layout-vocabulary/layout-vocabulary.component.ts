@@ -1,6 +1,7 @@
 import { Component, Inject, PLATFORM_ID } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { isPlatformBrowser } from '@angular/common';
+import { LearningAdditionsService } from '../../services/learning-additions.service';
 
 @Component({
   selector: 'app-layout-vocabulary',
@@ -12,10 +13,12 @@ export class LayoutVocabularyComponent {
   selectedLessonVocab: any[] = [];
   studyMode: 'flashcard' | 'quiz' = 'flashcard';
   private lessonRequestId = 0;
+  private stopRealtime: (() => void) | null = null;
 
   constructor(
     private http: HttpClient,
-    @Inject(PLATFORM_ID) private platformId: Object
+    @Inject(PLATFORM_ID) private platformId: Object,
+    private additions: LearningAdditionsService
   ) {}
 
   setStudyMode(mode: 'flashcard' | 'quiz'): void {
@@ -29,13 +32,18 @@ export class LayoutVocabularyComponent {
     }
 
     const requestId = ++this.lessonRequestId;
+    this.stopRealtime?.();
+    this.stopRealtime = this.additions.subscribeToLesson('vocabulary', selection.level, selection.lesson, entry => {
+      if (requestId !== this.lessonRequestId) return;
+      this.selectedLessonVocab = this.additions.mergeEntries(this.selectedLessonVocab, [entry], 'kanji');
+    });
     const cacheKey = `${selection.level}-lesson${selection.lesson}`;
 
     // localStorage can be unavailable or full in private/restricted browsing modes.
     try {
       const cachedData = localStorage.getItem(cacheKey);
       if (cachedData) {
-        this.selectedLessonVocab = this.shuffleArray(JSON.parse(cachedData));
+        void this.applyAdditions(JSON.parse(cachedData), selection.level, selection.lesson, requestId);
         return;
       }
     } catch (error) {
@@ -50,6 +58,7 @@ export class LayoutVocabularyComponent {
         }
 
         this.selectedLessonVocab = this.shuffleArray([...data]);
+        void this.applyAdditions(data, selection.level, selection.lesson, requestId);
 
         try {
           localStorage.setItem(cacheKey, JSON.stringify(data));
@@ -64,6 +73,13 @@ export class LayoutVocabularyComponent {
         }
       }
     });
+  }
+
+  private async applyAdditions(data: any[], level: string, lesson: number, requestId: number): Promise<void> {
+    const additions = await this.additions.getLessonAdditions('vocabulary', level, lesson);
+    if (requestId === this.lessonRequestId) {
+      this.selectedLessonVocab = this.shuffleArray(this.additions.mergeEntries(data, additions, 'kanji'));
+    }
   }
 
   private shuffleArray(array: any[]): any[] {
