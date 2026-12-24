@@ -1,4 +1,4 @@
-import { Component, Inject, PLATFORM_ID } from '@angular/core';
+import { Component, Inject, OnDestroy, PLATFORM_ID } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { isPlatformBrowser } from '@angular/common';
 import { LearningAdditionsService } from '../../services/learning-additions.service';
@@ -9,7 +9,7 @@ import { LearningAdditionsService } from '../../services/learning-additions.serv
   templateUrl: './layout-vocabulary.component.html',
   styleUrl: './layout-vocabulary.component.css'
 })
-export class LayoutVocabularyComponent {
+export class LayoutVocabularyComponent implements OnDestroy {
   selectedLessonVocab: any[] = [];
   studyMode: 'flashcard' | 'quiz' = 'flashcard';
   private lessonRequestId = 0;
@@ -20,6 +20,8 @@ export class LayoutVocabularyComponent {
     @Inject(PLATFORM_ID) private platformId: Object,
     private additions: LearningAdditionsService
   ) {}
+
+  ngOnDestroy(): void { this.stopRealtime?.(); }
 
   setStudyMode(mode: 'flashcard' | 'quiz'): void {
     this.studyMode = mode;
