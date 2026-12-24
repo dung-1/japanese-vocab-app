@@ -71,10 +71,11 @@ export class LearningAdditionsService {
           event: 'INSERT',
           schema: 'public',
           table: 'learning_entry_additions',
-          filter: `domain=eq.${domain},level=eq.${level},lesson=eq.${lesson}`,
+          filter: `domain=eq.${domain}`,
         },
         (payload) => {
-          const row = payload.new as LearningAdditionRow;
+          const row = payload.new as LearningAdditionRow & { domain?: string; level?: string; lesson?: number };
+          if (row.domain !== domain || row.level !== level || Number(row.lesson) !== lesson) return;
           if (!row?.payload || typeof row.payload !== 'object') return;
           onInsert({ ...row.payload, id: row.entry_id, _source: 'supabase' });
         },
