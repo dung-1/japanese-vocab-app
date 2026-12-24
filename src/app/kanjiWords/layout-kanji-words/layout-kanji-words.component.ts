@@ -10,7 +10,7 @@ import { isPlatformBrowser } from '@angular/common';
 })
 export class LayoutKanjiWordsComponent {
   selectedLessonVocab: any[] = [];
-  studyMode: 'flashcard' | 'quiz' = 'flashcard';
+  studyMode: 'flashcard' | 'quiz' | 'sprint' = 'flashcard';
 
   constructor(
     private http: HttpClient,
@@ -52,7 +52,7 @@ export class LayoutKanjiWordsComponent {
     }
   }
 
-  setStudyMode(mode: 'flashcard' | 'quiz') {
+  setStudyMode(mode: 'flashcard' | 'quiz' | 'sprint') {
     this.studyMode = mode;
   }
 
