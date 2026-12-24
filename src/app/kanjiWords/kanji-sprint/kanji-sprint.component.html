@@ -1,0 +1,71 @@
+<section class="sprint">
+  <header class="sprint-header">
+    <div>
+      <p class="eyebrow">JLPT N2 · 15 NGÀY</p>
+      <h2>Kanji Sprint</h2>
+      <p>768 Kanji · 40 câu kiểm tra mỗi ngày · Ôn tập thích ứng</p>
+    </div>
+    <div class="progress-summary" *ngIf="progress">
+      <strong>{{ completedCount }}/15</strong>
+      <span>ngày hoàn thành</span>
+    </div>
+  </header>
+
+  <div *ngIf="loading" class="state-message">Đang xác thực và tải dữ liệu Sprint…</div>
+  <div *ngIf="error" class="error-message">{{ error }}</div>
+
+  <ng-container *ngIf="!loading && !error">
+    <div *ngIf="!quizStarted && !quizFinished" class="day-picker">
+      <button *ngFor="let day of [].constructor(15); let i = index"
+        type="button" class="day-card"
+        [class.active]="selectedDay === i + 1"
+        [class.completed]="progress?.completed_days?.includes(i + 1)"
+        (click)="selectDay(i + 1)">
+        <span>Ngày {{ i + 1 }}</span>
+        <strong>{{ dailyKanji[i]?.length ?? 0 }} chữ</strong>
+        <small>{{ progress?.completed_days?.includes(i + 1) ? 'Đã hoàn thành' : '40 câu hỏi' }}</small>
+      </button>
+    </div>
+
+    <div *ngIf="!quizStarted && !quizFinished" class="start-panel">
+      <div>
+        <h3>Ngày {{ selectedDay }}</h3>
+        <p>{{ selectedDayKanjiCount }} Kanji mới · 40 câu trắc nghiệm · 4 lựa chọn</p>
+        <p *ngIf="reviewStats.length">Có {{ reviewStats.filter(s => s.next_review_day <= selectedDay).length }} mục đến hạn ôn tập.</p>
+      </div>
+      <button type="button" (click)="startQuiz()" [disabled]="selectedDayKanjiCount < 4">Bắt đầu ngày {{ selectedDay }}</button>
+    </div>
+
+    <div *ngIf="quizStarted && currentQuestion && !quizFinished" class="quiz-panel">
+      <div class="quiz-meta">
+        <span>Ngày {{ selectedDay }}</span>
+        <strong>Câu {{ questionIndex + 1 }}/{{ questions.length }}</strong>
+      </div>
+      <div class="bar"><span [style.width.%]="(questionIndex + 1) / questions.length * 100"></span></div>
+      <p class="question-prompt">{{ currentQuestion.prompt }}</p>
+      <div class="kanji-display">{{ currentQuestion.kanji.kanji }}</div>
+      <div class="options">
+        <button type="button" *ngFor="let option of currentQuestion.options"
+          [disabled]="answered || saving"
+          [class.correct]="answered && option === currentQuestion.answer"
+          [class.incorrect]="answered && option === selectedAnswer && option !== currentQuestion.answer"
+          (click)="chooseAnswer(option)">{{ option }}</button>
+      </div>
+      <p *ngIf="answered" class="feedback" [class.good]="selectedAnswer === currentQuestion.answer">
+        {{ selectedAnswer === currentQuestion.answer ? 'Chính xác!' : 'Chưa đúng. Đáp án: ' + currentQuestion.answer }}
+      </p>
+      <button *ngIf="answered" class="next-button" type="button" [disabled]="saving" (click)="nextQuestion()">
+        {{ questionIndex === questions.length - 1 ? 'Hoàn thành ngày học' : 'Câu tiếp theo' }}
+      </button>
+      <small *ngIf="saving">Đang lưu kết quả…</small>
+    </div>
+
+    <div *ngIf="quizFinished" class="result-panel">
+      <h3>Hoàn thành ngày {{ selectedDay }}!</h3>
+      <strong>{{ correctCount }}/{{ questions.length }}</strong>
+      <p>{{ (correctCount / questions.length * 100) | number:'1.0-0' }}% câu trả lời chính xác</p>
+      <p>Tiến độ đã được lưu. Những chữ trả lời sai sẽ được ưu tiên ôn lại trong các ngày tiếp theo.</p>
+      <button type="button" (click)="restartDay()">Quay lại lịch 15 ngày</button>
+    </div>
+  </ng-container>
+</section>
