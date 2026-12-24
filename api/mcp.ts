@@ -1,4 +1,3 @@
-import { timingSafeEqual } from 'node:crypto';
 import type { AuthInfo } from '@modelcontextprotocol/server';
 import { createMcpHandler, withMcpAuth } from 'mcp-handler';
 import { z } from 'zod4';
@@ -9,6 +8,7 @@ import {
   type LearningDataset,
 } from './_lib/mcp/learning-data';
 import { insertLearningEntry } from './_lib/mcp/insert-learning-entry';
+import { requireLearningWriteScope, verifyLearningWriteToken } from './_lib/mcp/learning-write-auth';
 
 const levelSchema = z.enum(['N2', 'N3', 'N4', 'N5', 'N6']);
 const datasetDescriptions: Record<LearningDataset, string> = {
@@ -33,16 +33,6 @@ function errorResult(error: unknown) {
     isError: true as const,
     content: [{ type: 'text' as const, text: JSON.stringify({ success: false, error: message }) }],
   };
-}
-
-function hasLearningWriteScope(ctx: { http?: { authInfo?: AuthInfo } }): boolean {
-  return ctx.http?.authInfo?.scopes.includes('learning:write') ?? false;
-}
-
-function requireLearningWriteScope(ctx: { http?: { authInfo?: AuthInfo } }) {
-  if (!hasLearningWriteScope(ctx)) {
-    throw new Error('Forbidden: this tool requires the learning:write scope.');
-  }
 }
 
 async function runInsert(
@@ -235,27 +225,6 @@ const handler = createMcpHandler((server) => {
     }),
   );
 }, { serverInfo: { name: 'japanese-vocab-public', version: '1.0.0' } });
-
-async function verifyLearningWriteToken(
-  _request: Request,
-  bearerToken?: string,
-): Promise<AuthInfo | undefined> {
-  const expectedToken = process.env.MCP_LEARNING_WRITE_TOKEN;
-  if (!expectedToken || !bearerToken) return undefined;
-
-  const supplied = Buffer.from(bearerToken, 'utf8');
-  const expected = Buffer.from(expectedToken, 'utf8');
-  if (supplied.length !== expected.length || !timingSafeEqual(supplied, expected)) {
-    return undefined;
-  }
-
-  return {
-    token: bearerToken,
-    scopes: ['learning:write'],
-    clientId: 'japanese-vocab-learning-writer',
-    extra: { authMethod: 'static-bearer-token' },
-  };
-}
 
 // Authentication is optional at the endpoint level to preserve public reads.
 // A verified bearer token receives learning:write; write handlers enforce it.
