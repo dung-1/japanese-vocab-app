@@ -5,7 +5,7 @@ import { normalizeEntryKey, validateLearningEntry } from './entry-schemas';
 test('validates vocabulary entries and creates normalized identity keys', () => {
   const entry = { kanji: ' 求職 ', hiragana: 'きゅうしょく', hanViet: 'CẦU CHỨC', meaning: 'tìm việc' };
   assert.equal(normalizeEntryKey('vocabulary', entry), '求職');
-  assert.equal(validateLearningEntry('vocabulary', entry).kanji, '求職');
+  assert.equal((validateLearningEntry('vocabulary', entry) as { kanji: string }).kanji, '求職');
 });
 
 test('rejects incomplete vocabulary entries', () => {
