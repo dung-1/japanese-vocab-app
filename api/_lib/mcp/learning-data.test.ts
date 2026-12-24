@@ -9,6 +9,7 @@ test('catalog lists only levels with actual lesson data', () => {
   assert.deepEqual(catalog.kanji.map((item) => item.level), ['N2', 'N3', 'N4']);
   assert.deepEqual(catalog.adverb.map((item) => item.level), ['N3']);
   assert.equal(listLevels('adverb').includes('N1'), false);
+  assert.throws(() => getLesson('adverb', 'N2', 1), /not available/);
 });
 
 test('searches vocabulary and nested grammar examples', () => {
