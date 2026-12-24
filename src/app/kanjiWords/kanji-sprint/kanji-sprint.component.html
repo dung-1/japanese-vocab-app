@@ -16,7 +16,7 @@
 
   <ng-container *ngIf="!loading && !error">
     <div *ngIf="!quizStarted && !quizFinished" class="day-picker">
-      <button *ngFor="let day of [].constructor(15); let i = index"
+      <button *ngFor="let day of days; let i = index"
         type="button" class="day-card"
         [class.active]="selectedDay === i + 1"
         [class.completed]="progress?.completed_days?.includes(i + 1)"
@@ -31,7 +31,7 @@
       <div>
         <h3>Ngày {{ selectedDay }}</h3>
         <p>{{ selectedDayKanjiCount }} Kanji mới · 40 câu trắc nghiệm · 4 lựa chọn</p>
-        <p *ngIf="reviewStats.length">Có {{ reviewStats.filter(s => s.next_review_day <= selectedDay).length }} mục đến hạn ôn tập.</p>
+        <p *ngIf="reviewStats.length">Có {{ dueReviewCount }} mục đến hạn ôn tập.</p>
       </div>
       <button type="button" (click)="startQuiz()" [disabled]="selectedDayKanjiCount < 4">Bắt đầu ngày {{ selectedDay }}</button>
     </div>
