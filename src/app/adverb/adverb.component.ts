@@ -1,5 +1,6 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnDestroy, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { LearningAdditionsService } from '../services/learning-additions.service';
 
 export interface AdverbExample { sentence: string; reading: string; meaning: string; }
 export interface AdverbEntry {
@@ -9,7 +10,7 @@ export interface AdverbEntry {
 interface LevelManifest { lessons: number[]; }
 
 @Component({ selector: 'app-adverb', standalone: false, templateUrl: './adverb.component.html', styleUrl: './adverb.component.css' })
-export class AdverbComponent implements OnInit {
+export class AdverbComponent implements OnInit, OnDestroy {
   readonly levels = ['N5', 'N4', 'N3', 'N2', 'N1'];
   selectedLevel = 'N5';
   lessons: number[] = [];
@@ -25,27 +26,89 @@ export class AdverbComponent implements OnInit {
   selectedAnswer: string | null = null;
   answers: { word: string; selected: string; correct: string; ok: boolean }[] = [];
   quizFinished = false;
+  private unsubscribeAdditions: (() => void) | null = null;
 
-  constructor(private http: HttpClient) {}
+  constructor(
+    private http: HttpClient,
+    private learningAdditions: LearningAdditionsService,
+  ) {}
+
   ngOnInit(): void { this.loadManifest(); }
+
+  ngOnDestroy(): void {
+    this.unsubscribeAdditions?.();
+    this.unsubscribeAdditions = null;
+  }
+
   loadManifest(): void {
+    this.unsubscribeAdditions?.();
+    this.unsubscribeAdditions = null;
     this.http.get<LevelManifest>(`assets/adverb-data/${this.selectedLevel}/manifest.json`).subscribe({
       next: data => { this.lessons = data.lessons || []; this.selectedLesson = null; this.entries = []; },
       error: () => { this.lessons = []; this.selectedLesson = null; this.entries = []; }
     });
   }
-  changeLevel(level: string): void { this.selectedLevel = level; this.error = ''; this.loadManifest(); }
+
+  changeLevel(level: string): void {
+    this.selectedLevel = level;
+    this.error = '';
+    this.loadManifest();
+  }
+
   selectLesson(value: string): void {
+    this.unsubscribeAdditions?.();
+    this.unsubscribeAdditions = null;
     if (!value) { this.selectedLesson = null; this.entries = []; return; }
-    const lesson = Number(value); this.selectedLesson = lesson; this.loading = true; this.error = '';
-    this.http.get<AdverbEntry[]>(`assets/adverb-data/${this.selectedLevel}/lesson${lesson}.json`).subscribe({
-      next: data => {
-        if (data.length !== 10) { this.error = `Lesson này có ${data.length} từ; quy tắc hiện tại yêu cầu đúng 10 từ.`; }
-        this.entries = data; this.index = 0; this.flipped = false; this.loading = false; this.resetQuiz();
+
+    const lesson = Number(value);
+    this.selectedLesson = lesson;
+    this.loading = true;
+    this.error = '';
+
+    // Subscribe first so inserts occurring while the initial SELECT is in flight are not missed.
+    this.unsubscribeAdditions = this.learningAdditions.subscribeToLesson(
+      'adverb', this.selectedLevel, lesson,
+      addition => {
+        this.entries = this.learningAdditions.mergeEntries(
+          this.entries, [addition], 'word',
+        ) as AdverbEntry[];
+        this.updateLessonCountWarning();
       },
-      error: () => { this.entries = []; this.loading = false; this.error = 'Không tải được dữ liệu bài học. Hãy kiểm tra file JSON.'; }
+    );
+
+    this.http.get<AdverbEntry[]>(`assets/adverb-data/${this.selectedLevel}/lesson${lesson}.json`).subscribe({
+      next: async baseline => {
+        const additions = await this.learningAdditions.getLessonAdditions('adverb', this.selectedLevel, lesson);
+        // Merge with any Realtime inserts that arrived while the SELECT was running.
+        const currentLiveEntries = this.entries.filter(entry => (entry as AdverbEntry & { _source?: string })._source === 'supabase');
+        const merged = this.learningAdditions.mergeEntries(
+          baseline,
+          [...additions, ...currentLiveEntries],
+          'word',
+        ) as AdverbEntry[];
+        this.entries = merged;
+        this.index = 0;
+        this.flipped = false;
+        this.loading = false;
+        this.resetQuiz();
+        this.updateLessonCountWarning();
+      },
+      error: () => {
+        this.entries = [];
+        this.loading = false;
+        this.error = 'Không tải được dữ liệu bài học. Hãy kiểm tra file JSON.';
+      }
     });
   }
+
+  private updateLessonCountWarning(): void {
+    if (this.entries.length !== 10) {
+      this.error = `Bài này hiện có ${this.entries.length} từ (bao gồm dữ liệu bổ sung từ Supabase); quy tắc hiện tại yêu cầu đúng 10 từ.`;
+    } else {
+      this.error = '';
+    }
+  }
+
   get current(): AdverbEntry | null { return this.entries[this.index] || null; }
   next(): void { if (this.entries.length) { this.index = (this.index + 1) % this.entries.length; this.flipped = false; } }
   previous(): void { if (this.entries.length) { this.index = (this.index - 1 + this.entries.length) % this.entries.length; this.flipped = false; } }
