@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnDestroy, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { LearningAdditionsService } from '../services/learning-additions.service';
 
@@ -10,7 +10,7 @@ export interface AdverbEntry {
 interface LevelManifest { lessons: number[]; }
 
 @Component({ selector: 'app-adverb', standalone: false, templateUrl: './adverb.component.html', styleUrl: './adverb.component.css' })
-export class AdverbComponent implements OnInit {
+export class AdverbComponent implements OnInit, OnDestroy {
   readonly levels = ['N5', 'N4', 'N3', 'N2', 'N1'];
   selectedLevel = 'N5';
   lessons: number[] = [];
@@ -31,26 +31,32 @@ export class AdverbComponent implements OnInit {
 
   constructor(private http: HttpClient, private additions: LearningAdditionsService) {}
   ngOnInit(): void { this.loadManifest(); }
+  ngOnDestroy(): void { this.stopRealtime?.(); }
   loadManifest(): void {
     this.http.get<LevelManifest>(`assets/adverb-data/${this.selectedLevel}/manifest.json`).subscribe({
       next: data => { this.lessons = data.lessons || []; this.selectedLesson = null; this.entries = []; },
       error: () => { this.lessons = []; this.selectedLesson = null; this.entries = []; }
     });
   }
-  changeLevel(level: string): void { this.selectedLevel = level; this.error = ''; this.loadManifest(); }
+  changeLevel(level: string): void {
+    this.lessonRequestId++;
+    this.stopRealtime?.();
+    this.stopRealtime = null;
+    this.selectedLevel = level; this.error = ''; this.loadManifest();
+  }
   selectLesson(value: string): void {
-    if (!value) { this.selectedLesson = null; this.entries = []; return; }
-    const lesson = Number(value); this.selectedLesson = lesson; this.loading = true; this.error = '';
+    if (!value) { this.lessonRequestId++; this.stopRealtime?.(); this.stopRealtime = null; this.selectedLesson = null; this.entries = []; return; }
+    const lesson = Number(value); const level = this.selectedLevel; this.selectedLesson = lesson; this.loading = true; this.error = '';
     const requestId = ++this.lessonRequestId;
     this.stopRealtime?.();
-    this.stopRealtime = this.additions.subscribeToLesson('adverb', this.selectedLevel, lesson, entry => {
+    this.stopRealtime = this.additions.subscribeToLesson('adverb', level, lesson, entry => {
       if (requestId !== this.lessonRequestId) return;
       this.entries = this.additions.mergeEntries(this.entries as unknown as Record<string, unknown>[], [entry], 'word') as unknown as AdverbEntry[];
     });
-    this.http.get<AdverbEntry[]>(`assets/adverb-data/${this.selectedLevel}/lesson${lesson}.json`).subscribe({
+    this.http.get<AdverbEntry[]>(`assets/adverb-data/${level}/lesson${lesson}.json`).subscribe({
       next: data => {
         if (data.length !== 10) { this.error = `Lesson này có ${data.length} từ; quy tắc hiện tại yêu cầu đúng 10 từ.`; }
-        void this.applyAdditions(data, this.selectedLevel, lesson, requestId);
+        void this.applyAdditions(data, level, lesson, requestId);
         this.index = 0; this.flipped = false; this.loading = false; this.resetQuiz();
       },
       error: () => { this.entries = []; this.loading = false; this.error = 'Không tải được dữ liệu bài học. Hãy kiểm tra file JSON.'; }
