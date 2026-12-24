@@ -1,4 +1,4 @@
-import { Component, Inject, PLATFORM_ID } from '@angular/core';
+import { Component, Inject, OnDestroy, PLATFORM_ID } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { isPlatformBrowser } from '@angular/common';
 import { LearningAdditionsService } from '../../services/learning-additions.service';
@@ -9,7 +9,7 @@ import { LearningAdditionsService } from '../../services/learning-additions.serv
   templateUrl: './layout-kanji-words.component.html',
   styleUrl: './layout-kanji-words.component.css',
 })
-export class LayoutKanjiWordsComponent {
+export class LayoutKanjiWordsComponent implements OnDestroy {
   selectedLessonVocab: any[] = [];
   studyMode: 'flashcard' | 'quiz' = 'flashcard';
   private stopRealtime: (() => void) | null = null;
@@ -24,6 +24,8 @@ export class LayoutKanjiWordsComponent {
       this.preloadVocabData();
     }
   }
+
+  ngOnDestroy(): void { this.stopRealtime?.(); }
 
   preloadVocabData() {
     if (!isPlatformBrowser(this.platformId)) {
